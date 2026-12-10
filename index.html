@@ -356,8 +356,8 @@
         </div>
       </header>
 
-      <!-- PAGE CONTENT CONTAINER (Extra bottom padding on mobile for bottom nav) -->
-      <main id="main-content" class="flex-1 p-3.5 sm:p-5 lg:p-6 pb-24 md:pb-8 max-w-[1440px] w-full mx-auto space-y-4 sm:space-y-5"></main>
+      <!-- PAGE CONTENT CONTAINER (Full-width fluid on PC, extra bottom padding on mobile) -->
+      <main id="main-content" class="flex-1 p-3.5 sm:p-5 lg:p-6 xl:px-7 pb-24 md:pb-8 w-full space-y-4 sm:space-y-5"></main>
     </div>
   </div>
 
@@ -1514,7 +1514,7 @@
                       return `
                         <tr onclick="openTaskDetail('${t.id}')" class="${vs.rowCls} cursor-pointer transition">
                           <td class="py-3 px-3 font-bold text-blue-700 whitespace-nowrap">${t.id}</td>
-                          <td class="py-3 px-3 max-w-xs">
+                          <td class="py-3 px-3 min-w-[240px]">
                             <div class="font-semibold text-slate-900 line-clamp-2">${t.title}</div>
                             ${t.hasBlocker ? `<span class="inline-block mt-0.5 text-[11px] font-semibold text-rose-600">⚠ Có vướng mắc</span>` : ''}
                           </td>
@@ -1640,7 +1640,7 @@
                       <td class="py-3 px-3 whitespace-nowrap">
                         ${isOwner ? `<span class="px-2.5 py-0.5 rounded-full bg-blue-600 text-white font-semibold text-[11px]">Chủ trì</span>` : `<span class="px-2.5 py-0.5 rounded-full bg-white text-blue-700 border border-blue-400 font-semibold text-[11px]">Phối hợp</span>`}
                       </td>
-                      <td onclick="openTaskDetail('${t.id}')" class="py-3 px-3 font-semibold text-slate-900 cursor-pointer max-w-sm">${t.title}</td>
+                      <td onclick="openTaskDetail('${t.id}')" class="py-3 px-3 font-semibold text-slate-900 cursor-pointer min-w-[240px]">${t.title}</td>
                       <td class="py-3 px-3 text-slate-600 whitespace-nowrap">${tm ? tm.name : '-'}</td>
                       <td class="py-3 px-3 whitespace-nowrap">
                         <div class="flex items-center gap-2"><div class="w-14 h-1.5 bg-slate-200 rounded-full overflow-hidden"><div class="h-full bg-blue-600" style="width:${t.progress}%"></div></div><span class="font-semibold">${t.progress}%</span></div>
@@ -2106,7 +2106,7 @@
                     <tr class="${r.status==='Nghi trùng' ? 'bg-slate-100/80 opacity-75' : r.status==='Thiếu hạn' ? 'bg-amber-50/60' : ''}">
                       <td class="p-2.5"><input type="checkbox" ${r.selected?'checked':''} onchange="state.eofficeRows[${i}].selected=this.checked" class="accent-blue-600" /></td>
                       <td class="p-2.5 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold ${r.status==='Mới'?'bg-emerald-100 text-emerald-700':r.status==='Nghi trùng'?'bg-slate-200 text-slate-600':'bg-amber-100 text-amber-800'}">${r.status}</span></td>
-                      <td class="p-2.5 max-w-xs"><div class="font-bold text-slate-900">${r.docNo}</div><div class="text-slate-700">${r.title}</div></td>
+                      <td class="p-2.5 min-w-[260px]"><div class="font-bold text-slate-900">${r.docNo}</div><div class="text-slate-700">${r.title}</div></td>
                       <td class="p-2.5"><select onchange="state.eofficeRows[${i}].ownerId=this.value" class="px-2 py-1 rounded-lg border border-slate-200 bg-white">${USERS.filter(u=>u.role!=='lds').map(u => `<option value="${u.id}" ${u.id===r.ownerId?'selected':''}>${u.name}</option>`).join('')}</select></td>
                       <td class="p-2.5"><select onchange="state.eofficeRows[${i}].teamId=this.value" class="px-2 py-1 rounded-lg border border-slate-200 bg-white"><option value="">-</option>${TEAMS.map(tm => `<option value="${tm.id}" ${tm.id===r.teamId?'selected':''}>${tm.name}</option>`).join('')}</select></td>
                       <td class="p-2.5"><input type="date" value="${r.due || '2026-12-26'}" onchange="state.eofficeRows[${i}].due=this.value" class="px-2 py-1 rounded-lg border border-slate-200 bg-white" /></td>
