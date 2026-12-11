@@ -139,6 +139,245 @@
       opacity: 1;
       transform: translateY(0);
     }
+
+    /* =====================================================================
+       DARK MODE THEME (Obsidian Charcoal & Electric Lime – Ref UI)
+       ===================================================================== */
+    html.dark, html.dark body {
+      background-color: #0B0E11 !important;
+      color: #E2E8F0 !important;
+    }
+    html.dark #sidebar,
+    html.dark header,
+    html.dark #mobile-bottom-nav {
+      background-color: #11151A !important;
+      border-color: #1F262E !important;
+    }
+    html.dark #login-screen {
+      background-color: #0B0E11 !important;
+    }
+    html.dark .bg-white,
+    html.dark .bg-white\/95 {
+      background-color: #161B22 !important;
+    }
+    html.dark .bg-slate-50,
+    html.dark .bg-slate-50\/70,
+    html.dark .bg-slate-50\/80,
+    html.dark .bg-slate-50\/90,
+    html.dark .bg-slate-50\/40 {
+      background-color: #11161D !important;
+    }
+    html.dark .bg-slate-100,
+    html.dark .bg-slate-100\/90,
+    html.dark .bg-slate-100\/80 {
+      background-color: #1B222C !important;
+    }
+    html.dark .bg-slate-200 {
+      background-color: #26303D !important;
+    }
+    html.dark .hover\:bg-slate-50:hover,
+    html.dark .hover\:bg-slate-50\/80:hover,
+    html.dark .hover\:bg-slate-100:hover,
+    html.dark .hover\:bg-slate-200:hover {
+      background-color: #1E2733 !important;
+    }
+    html.dark .border-slate-100,
+    html.dark .border-slate-200,
+    html.dark .border-slate-200\/60,
+    html.dark .border-slate-200\/70,
+    html.dark .border-slate-200\/80,
+    html.dark .border-slate-200\/90,
+    html.dark .border-slate-300,
+    html.dark .border-slate-300\/80 {
+      border-color: #232C37 !important;
+    }
+    html.dark .divide-slate-100 > * + *,
+    html.dark .divide-slate-200\/60 > * + *,
+    html.dark .divide-slate-200\/70 > * + * {
+      border-color: #202934 !important;
+    }
+    html.dark .shadow-soft {
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.35), 0 1px 2px rgba(0, 0, 0, 0.25);
+    }
+
+    /* Typography on Dark */
+    html.dark .text-slate-900,
+    html.dark .text-slate-800 { color: #F1F5F9 !important; }
+    html.dark .text-slate-700 { color: #CBD5E1 !important; }
+    html.dark .text-slate-600 { color: #94A3B8 !important; }
+    html.dark .text-slate-500,
+    html.dark .text-slate-400 { color: #7C8B9E !important; }
+
+    /* Signature Electric Lime Active Menu & Accents */
+    html.dark .sidebar-item.active {
+      background-color: #A3E635 !important;
+      color: #0B0E11 !important;
+      font-weight: 700;
+      box-shadow: 0 4px 16px rgba(163, 230, 53, 0.22);
+    }
+    html.dark .sidebar-item:not(.active) {
+      color: #CBD5E1 !important;
+    }
+    html.dark .sidebar-item:not(.active):hover {
+      background-color: #1B222C !important;
+      color: #FFFFFF !important;
+    }
+    html.dark .tab-pill.active {
+      background-color: #A3E635 !important;
+      color: #0B0E11 !important;
+      border-color: #A3E635 !important;
+      font-weight: 700;
+    }
+    html.dark .tab-pill:not(.active) {
+      background-color: #161B22 !important;
+      color: #94A3B8 !important;
+      border-color: #242E3A !important;
+    }
+    html.dark .tab-pill:not(.active):hover {
+      background-color: #1E2733 !important;
+      color: #F1F5F9 !important;
+    }
+    html.dark .blue-gradient-card {
+      background: linear-gradient(145deg, #132A1B 0%, #0D1B13 100%) !important;
+      border: 1px solid rgba(163, 230, 53, 0.35);
+    }
+    html.dark .blue-gradient-card .text-blue-100 {
+      color: #A7F3D0 !important;
+    }
+    html.dark .blue-gradient-card select {
+      background-color: #A3E635 !important;
+      color: #0B0E11 !important;
+      font-weight: 700;
+    }
+    html.dark #btn-top-create,
+    html.dark .brand-badge {
+      background-color: #A3E635 !important;
+      color: #0B0E11 !important;
+    }
+    html.dark #btn-top-create:hover {
+      background-color: #BEF264 !important;
+    }
+    html.dark .text-blue-600,
+    html.dark .text-blue-700 {
+      color: #A3E635 !important;
+    }
+    html.dark .text-emerald-700,
+    html.dark .text-emerald-600 {
+      color: #4ADE80 !important;
+    }
+    html.dark .text-amber-700,
+    html.dark .text-amber-800 {
+      color: #FCD34D !important;
+    }
+    html.dark .text-rose-600,
+    html.dark .text-rose-700,
+    html.dark .text-red-700 {
+      color: #FB7185 !important;
+    }
+    html.dark .text-purple-700,
+    html.dark .text-purple-800 {
+      color: #C084FC !important;
+    }
+    html.dark .text-teal-800 {
+      color: #2DD4BF !important;
+    }
+
+    /* Soft Tinted Containers in Dark Mode */
+    html.dark .bg-blue-50,
+    html.dark .bg-blue-50\/70,
+    html.dark .bg-blue-50\/50,
+    html.dark .bg-blue-50\/40,
+    html.dark .bg-blue-50\/30 {
+      background-color: rgba(163, 230, 53, 0.10) !important;
+      border-color: rgba(163, 230, 53, 0.25) !important;
+    }
+    html.dark .text-blue-800,
+    html.dark .text-blue-900 {
+      color: #D9F99D !important;
+    }
+    html.dark .bg-amber-50,
+    html.dark .bg-amber-50\/70,
+    html.dark .bg-amber-50\/60 {
+      background-color: rgba(245, 158, 11, 0.12) !important;
+      border-color: rgba(245, 158, 11, 0.28) !important;
+    }
+    html.dark .bg-rose-50,
+    html.dark .bg-rose-50\/70 {
+      background-color: rgba(244, 63, 94, 0.12) !important;
+      border-color: rgba(244, 63, 94, 0.28) !important;
+    }
+    html.dark .bg-emerald-50,
+    html.dark .bg-emerald-50\/70 {
+      background-color: rgba(16, 185, 129, 0.12) !important;
+      border-color: rgba(16, 185, 129, 0.28) !important;
+    }
+    html.dark .text-emerald-800,
+    html.dark .text-emerald-900 {
+      color: #6EE7B7 !important;
+    }
+    html.dark .bg-teal-50\/60 {
+      background-color: rgba(20, 184, 166, 0.12) !important;
+      border-color: rgba(20, 184, 166, 0.28) !important;
+    }
+    html.dark .bg-purple-50,
+    html.dark .bg-purple-50\/50 {
+      background-color: rgba(168, 85, 247, 0.13) !important;
+      border-color: rgba(168, 85, 247, 0.30) !important;
+    }
+
+    /* Status Badges in Dark Mode */
+    html.dark .bg-emerald-100 { background-color: rgba(16, 185, 129, 0.20) !important; border-color: rgba(16, 185, 129, 0.38) !important; color: #6EE7B7 !important; }
+    html.dark .bg-amber-100 { background-color: rgba(245, 158, 11, 0.20) !important; border-color: rgba(245, 158, 11, 0.38) !important; color: #FCD34D !important; }
+    html.dark .bg-red-100, html.dark .bg-rose-100 { background-color: rgba(239, 68, 68, 0.22) !important; border-color: rgba(239, 68, 68, 0.40) !important; color: #FCA5A5 !important; }
+    html.dark .bg-teal-100 { background-color: rgba(20, 184, 166, 0.20) !important; border-color: rgba(20, 184, 166, 0.38) !important; color: #5EEAD4 !important; }
+    html.dark .bg-purple-100 { background-color: rgba(168, 85, 247, 0.22) !important; border-color: rgba(168, 85, 247, 0.40) !important; color: #D8B4FE !important; }
+    html.dark .bg-blue-100 { background-color: rgba(59, 130, 246, 0.22) !important; border-color: rgba(59, 130, 246, 0.40) !important; color: #93C5FD !important; }
+
+    /* 7-Color PRD Status Rows in Dark Mode */
+    html.dark .row-ontime { background-color: rgba(16, 185, 129, 0.11) !important; }
+    html.dark .row-soon { background-color: rgba(245, 158, 11, 0.13) !important; }
+    html.dark .row-overdue { background-color: rgba(239, 68, 68, 0.14) !important; }
+    html.dark .row-paused { background-color: rgba(148, 163, 184, 0.11) !important; }
+    html.dark .row-wait-tt { background-color: rgba(20, 184, 166, 0.13) !important; }
+    html.dark .row-wait-tp { background-color: rgba(168, 85, 247, 0.14) !important; }
+    html.dark .row-done { background-color: rgba(59, 130, 246, 0.12) !important; }
+
+    html.dark .row-ontime:hover { background-color: rgba(16, 185, 129, 0.18) !important; }
+    html.dark .row-soon:hover { background-color: rgba(245, 158, 11, 0.20) !important; }
+    html.dark .row-overdue:hover { background-color: rgba(239, 68, 68, 0.22) !important; }
+    html.dark .row-paused:hover { background-color: rgba(148, 163, 184, 0.18) !important; }
+    html.dark .row-wait-tt:hover { background-color: rgba(20, 184, 166, 0.20) !important; }
+    html.dark .row-wait-tp:hover { background-color: rgba(168, 85, 247, 0.22) !important; }
+    html.dark .row-done:hover { background-color: rgba(59, 130, 246, 0.20) !important; }
+
+    /* Kanban Columns in Dark Mode */
+    html.dark .kanban-col {
+      background-color: #11161D !important;
+      border-color: #222B36 !important;
+    }
+
+    /* Inputs & Selects in Dark Mode */
+    html.dark input,
+    html.dark select,
+    html.dark textarea {
+      background-color: #11161D !important;
+      color: #F1F5F9 !important;
+      border-color: #283240 !important;
+    }
+    html.dark input::placeholder,
+    html.dark textarea::placeholder {
+      color: #64748B !important;
+    }
+    html.dark #smart-tooltip {
+      background: #A3E635;
+      color: #0B0E11;
+      font-weight: 600;
+      border-color: #BEF264;
+    }
+    html.dark .theme-switch-track {
+      background-color: #1B222C;
+      border-color: #283240;
+    }
   </style>
 </head>
 <body class="min-h-screen flex flex-col">
@@ -236,7 +475,7 @@
         <!-- Brand -->
         <div class="h-16 px-4 sm:px-5 flex items-center justify-between border-b border-slate-100 shrink-0">
           <div class="flex items-center gap-2.5 cursor-pointer" onclick="navigate('dashboard')">
-            <div class="w-9 h-9 rounded-xl bg-blue-600 flex items-center justify-center text-white shadow-sm shrink-0">
+            <div class="brand-badge w-9 h-9 rounded-xl bg-blue-600 flex items-center justify-center text-white shadow-sm shrink-0">
               <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0112 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 01-3.296-1.043 3.745 3.745 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.746 3.746 0 013.296-1.043A3.746 3.746 0 0112 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 013.296 1.043 3.746 3.746 0 011.043 3.296A3.745 3.745 0 0121 12z"/></svg>
             </div>
             <div>
@@ -251,8 +490,20 @@
         <nav id="sidebar-nav" class="flex-1 overflow-y-auto px-3 py-3 space-y-1 text-[13px]"></nav>
       </div>
 
-      <!-- Bottom Royal Blue Card: Role Switcher -->
-      <div class="p-3 shrink-0 border-t border-slate-100">
+      <!-- Theme Switcher (Sáng / Tối) in Sidebar Menu -->
+      <div class="px-3 pt-2.5 pb-1 border-t border-slate-100 shrink-0">
+        <div class="theme-switch-track grid grid-cols-2 gap-1 p-1 rounded-xl bg-slate-100 border border-slate-200/80 text-xs font-semibold">
+          <button id="btn-theme-light" onclick="setTheme('light')" class="py-1.5 rounded-lg flex items-center justify-center gap-1.5 transition">
+            <span>☀️</span> <span>Bản Sáng</span>
+          </button>
+          <button id="btn-theme-dark" onclick="setTheme('dark')" class="py-1.5 rounded-lg flex items-center justify-center gap-1.5 transition">
+            <span>🌙</span> <span>Bản Tối</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Bottom Card: Role Switcher -->
+      <div class="p-3 pt-2 shrink-0">
         <div class="blue-gradient-card rounded-2xl p-3.5 text-white shadow-md">
           <div class="flex items-center justify-between mb-1.5">
             <span class="text-xs font-bold flex items-center gap-1.5">
@@ -285,7 +536,7 @@
 
             <!-- Compact Brand on Mobile (< sm) -->
             <div class="sm:hidden flex items-center gap-2 min-w-0" onclick="navigate('dashboard')">
-              <div class="w-7 h-7 rounded-lg bg-blue-600 text-white flex items-center justify-center font-bold text-xs shrink-0">ĐC</div>
+              <div class="brand-badge w-7 h-7 rounded-lg bg-blue-600 text-white flex items-center justify-center font-bold text-xs shrink-0">ĐC</div>
               <span class="font-bold text-sm text-slate-900 truncate">QLCV ĐCKS</span>
             </div>
 
@@ -309,6 +560,11 @@
 
             <button id="btn-top-create" onclick="openCreateTaskModal()" class="inline-flex items-center gap-1.5 px-3 sm:px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold shadow-sm transition">
               <span class="text-sm leading-none">+</span> <span class="hidden sm:inline">Tạo nhiệm vụ</span>
+            </button>
+
+            <!-- Quick Theme Toggle Icon -->
+            <button id="btn-header-theme" onclick="toggleTheme()" class="p-2 rounded-xl text-slate-600 hover:bg-slate-100 transition" title="Chuyển chế độ Sáng / Tối" aria-label="Chuyển chế độ Sáng / Tối">
+              <span id="header-theme-icon" class="text-base leading-none">🌙</span>
             </button>
 
             <!-- Notification Bell -->
@@ -1317,7 +1573,7 @@
               { title: 'Chờ xác nhận (TT / TP)', bg: '#FEF9E7', list: scopedTasks.filter(t => t.status.startsWith('Chờ')).slice(0, 3) },
               { title: 'Đã hoàn thành', bg: '#ECFDF5', list: scopedTasks.filter(t => t.status === 'Hoàn thành').slice(0, 3) }
             ].map(col => `
-              <div class="w-[82vw] sm:w-[300px] md:w-auto shrink-0 snap-start rounded-2xl p-3 space-y-2.5" style="background:${col.bg}">
+              <div class="kanban-col w-[82vw] sm:w-[300px] md:w-auto shrink-0 snap-start rounded-2xl p-3 space-y-2.5 border border-transparent" style="background:${col.bg}">
                 <div class="flex items-center justify-between px-1">
                   <span class="text-xs font-bold text-slate-800">${col.title}</span>
                   <span class="px-2 py-0.5 rounded-full bg-white text-slate-700 text-[11px] font-bold shadow-sm">${col.list.length}</span>
@@ -1760,7 +2016,7 @@
           ${proc.steps.map((step, idx) => {
             const colTasks = procTasks.filter(t => t.stepIndex === idx && t.status !== 'Hoàn thành');
             return `
-              <div class="w-[82vw] sm:w-72 shrink-0 snap-start rounded-2xl p-3 flex flex-col gap-2.5 border border-slate-200/60" style="background:${colColors[idx % colColors.length]}">
+              <div class="kanban-col w-[82vw] sm:w-72 shrink-0 snap-start rounded-2xl p-3 flex flex-col gap-2.5 border border-slate-200/60" style="background:${colColors[idx % colColors.length]}">
                 <div class="flex items-center justify-between px-1">
                   <div>
                     <div class="text-xs font-bold text-slate-800">${idx+1}. ${step.name}</div>
@@ -3203,7 +3459,44 @@
       document.addEventListener('touchstart', hideTooltip, { passive: true });
     })();
 
+    // =========================================================================
+    // THEME SWITCHER (BẢN SÁNG / BẢN TỐI)
+    // =========================================================================
+    let currentTheme = (function() {
+      try { return localStorage.getItem('qlcv_theme') || 'light'; } catch (e) { return 'light'; }
+    })();
+
+    function applyThemeUI() {
+      const isDark = currentTheme === 'dark';
+      document.documentElement.classList.toggle('dark', isDark);
+      const btnLight = document.getElementById('btn-theme-light');
+      const btnDark = document.getElementById('btn-theme-dark');
+      const headerIcon = document.getElementById('header-theme-icon');
+      if (btnLight && btnDark) {
+        if (isDark) {
+          btnLight.className = 'py-1.5 rounded-lg flex items-center justify-center gap-1.5 transition text-slate-400 hover:text-white';
+          btnDark.className = 'py-1.5 rounded-lg flex items-center justify-center gap-1.5 transition bg-[#A3E635] text-[#0B0E11] font-bold shadow-sm';
+        } else {
+          btnLight.className = 'py-1.5 rounded-lg flex items-center justify-center gap-1.5 transition bg-white text-blue-600 font-bold shadow-sm';
+          btnDark.className = 'py-1.5 rounded-lg flex items-center justify-center gap-1.5 transition text-slate-500 hover:text-slate-800';
+        }
+      }
+      if (headerIcon) headerIcon.textContent = isDark ? '☀️' : '🌙';
+    }
+
+    function setTheme(mode) {
+      currentTheme = mode === 'dark' ? 'dark' : 'light';
+      try { localStorage.setItem('qlcv_theme', currentTheme); } catch (e) {}
+      applyThemeUI();
+      showToast(currentTheme === 'dark' ? 'Đã chuyển sang Bản Tối (Dark Mode)' : 'Đã chuyển sang Bản Sáng (Light Mode)', 'info');
+    }
+
+    function toggleTheme() {
+      setTheme(currentTheme === 'dark' ? 'light' : 'dark');
+    }
+
     // INITIALIZE
+    applyThemeUI();
     renderShell();
     renderPage();
   </script>
