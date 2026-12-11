@@ -4,18 +4,56 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>QLCV – Phòng Địa chất và Khoáng sản | Sở Công Thương Thanh Hóa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
     html, body {
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
       background-color: #F4F7FE;
       color: #1E293B;
       margin: 0;
       padding: 0;
       font-size: 14px;
-      line-height: 1.5;
+      line-height: 1.55;
       overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    button, input, select, textarea {
+      font-family: inherit;
+    }
+
+    /* =====================================================================
+       RESPONSIVE TYPOGRAPHY SCALE (Mobile >=13-15px, Tablet, PC)
+       ===================================================================== */
+    /* PC & Default (>=1024px): minimum readable 12.5px */
+    .text-xs { font-size: 12.5px !important; line-height: 1.5 !important; }
+    .text-sm { font-size: 14px !important; line-height: 1.5 !important; }
+    .text-base { font-size: 15.5px !important; line-height: 1.5 !important; }
+
+    /* Tablet (640px – 1023px) */
+    @media (min-width: 640px) and (max-width: 1023px) {
+      html, body { font-size: 14.5px; }
+      .text-xs { font-size: 13px !important; line-height: 1.5 !important; }
+      .text-sm { font-size: 14.5px !important; line-height: 1.55 !important; }
+      input, select, textarea { font-size: 14.5px !important; }
+    }
+
+    /* Mobile (<640px): Chữ to, rõ, dễ đọc – tuyệt đối không bé quá */
+    @media (max-width: 639px) {
+      html, body { font-size: 15px; line-height: 1.6; }
+      .text-xs { font-size: 14px !important; line-height: 1.55 !important; }
+      .text-sm { font-size: 15px !important; line-height: 1.55 !important; }
+      .text-base { font-size: 16px !important; line-height: 1.5 !important; }
+      .text-lg { font-size: 18px !important; line-height: 1.4 !important; }
+      .text-xl { font-size: 20px !important; line-height: 1.35 !important; }
+      input, select, textarea { font-size: 16px !important; }
+      /* Keep bottom nav labels compact yet crisp (12px) */
+      #mobile-bottom-nav span { font-size: 12px !important; line-height: 1.25 !important; }
+      /* Compact status pills on mobile stay crisp at 12.5px */
+      .rounded-full.text-xs, .rounded-md.text-xs { font-size: 12.5px !important; line-height: 1.35 !important; }
     }
     .shadow-soft {
       box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04), 0 1px 3px rgba(15, 23, 42, 0.02);
@@ -480,14 +518,14 @@
             </div>
             <div>
               <div class="font-bold text-[15px] text-slate-900 leading-tight">QLCV ĐCKS</div>
-              <div class="text-[11px] text-slate-500 font-medium">Sở Công Thương TH</div>
+              <div class="text-xs text-slate-500 font-medium">Sở Công Thương TH</div>
             </div>
           </div>
           <button onclick="toggleMobileSidebar(false)" class="lg:hidden w-8 h-8 rounded-xl text-slate-500 hover:bg-slate-100 flex items-center justify-center"><svg class="w-4 h-4 inline-block shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg></button>
         </div>
 
         <!-- Navigation Links -->
-        <nav id="sidebar-nav" class="flex-1 overflow-y-auto px-3 py-3 space-y-1 text-[13px]"></nav>
+        <nav id="sidebar-nav" class="flex-1 overflow-y-auto px-3 py-3 space-y-1 text-sm"></nav>
       </div>
 
       <!-- Theme Switcher (Sáng / Tối) in Sidebar Menu -->
@@ -509,9 +547,9 @@
             <span class="text-xs font-bold flex items-center gap-1.5">
               <svg class="w-3.5 h-3.5 inline-block shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19.128a9.38 9.38 0 002.625.372 9.337 9.337 0 004.121-.952 4.125 4.125 0 00-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 018.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0111.964-3.07M12 6.375a3.375 3.375 0 11-6.75 0 3.375 3.375 0 016.75 0zm8.25 2.25a2.625 2.625 0 11-5.25 0 2.625 2.625 0 015.25 0z"/></svg> Chuyển vai trò thử
             </span>
-            <span class="text-[11px] bg-white/20 px-1.5 py-0.5 rounded-md">6 góc nhìn</span>
+            <span class="text-xs bg-white/20 px-1.5 py-0.5 rounded-md">6 góc nhìn</span>
           </div>
-          <p class="text-[11px] text-blue-100 mb-2.5 leading-snug">Xem giao diện & phân quyền thực tế từng vị trí trong phòng.</p>
+          <p class="text-xs text-blue-100 mb-2.5 leading-snug">Xem giao diện & phân quyền thực tế từng vị trí trong phòng.</p>
           <select id="role-switcher" onchange="switchRole(this.value)" class="w-full bg-white text-slate-800 text-xs font-semibold rounded-xl px-2.5 py-2 focus:outline-none cursor-pointer shadow-sm">
             <option value="tp">Trưởng phòng (Nguyễn Văn Minh)</option>
             <option value="pp">Phó phòng (Trần Thị Lan)</option>
@@ -571,7 +609,7 @@
             <div class="relative">
               <button onclick="toggleNotifications()" class="relative p-2 rounded-xl text-slate-600 hover:bg-slate-100 transition" title="Thông báo">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14.857 17.082a23.848 23.848 0 005.454-1.31A8.967 8.967 0 0118 9.75v-.7V9A6 6 0 006 9v.75a8.967 8.967 0 01-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 01-5.714 0m5.714 0a3 3 0 11-5.714 0"/></svg>
-                <span id="notif-badge" class="absolute top-1 right-1 w-4 h-4 rounded-full bg-rose-500 text-white text-[10px] font-bold flex items-center justify-center">4</span>
+                <span id="notif-badge" class="absolute top-1 right-1 w-4 h-4 rounded-full bg-rose-500 text-white text-xs font-bold flex items-center justify-center">4</span>
               </button>
               <div id="notif-popover" class="hidden fixed sm:absolute left-3 right-3 sm:left-auto sm:right-0 top-16 sm:top-full sm:mt-2 sm:w-96 bg-white rounded-2xl shadow-xl border border-slate-200 z-50 overflow-hidden">
                 <div class="px-4 py-3 border-b border-slate-100 flex items-center justify-between">
@@ -588,14 +626,14 @@
                 <div id="header-avatar" class="w-8 h-8 rounded-full bg-blue-600 text-white font-bold text-xs flex items-center justify-center shrink-0">NM</div>
                 <div class="hidden xl:block text-left">
                   <div id="header-user-name" class="text-xs font-bold text-slate-800 leading-tight">Nguyễn Văn Minh</div>
-                  <div id="header-user-role" class="text-[11px] text-slate-500 leading-tight">Trưởng phòng</div>
+                  <div id="header-user-role" class="text-xs text-slate-500 leading-tight">Trưởng phòng</div>
                 </div>
                 <svg class="w-3.5 h-3.5 text-slate-400 hidden xl:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
               </button>
               <div id="user-menu" class="hidden absolute right-0 top-full mt-2 w-56 bg-white rounded-2xl shadow-xl border border-slate-200 z-50 py-1.5 text-xs">
                 <div class="px-4 py-2 border-b border-slate-100 xl:hidden">
                   <div id="menu-user-name" class="font-bold text-slate-800">Nguyễn Văn Minh</div>
-                  <div id="menu-user-role" class="text-[11px] text-slate-500">Trưởng phòng</div>
+                  <div id="menu-user-role" class="text-xs text-slate-500">Trưởng phòng</div>
                 </div>
                 <button onclick="toggleUserMenu(); navigate('account')" class="w-full text-left px-4 py-2.5 hover:bg-slate-50 text-slate-700 font-medium flex items-center gap-2"><svg class="w-4 h-4 inline-block shrink-0" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z"/></svg> Tài khoản & Zalo</button>
                 <button onclick="toggleUserMenu(); navigate('quick_update')" class="md:hidden w-full text-left px-4 py-2.5 hover:bg-slate-50 text-amber-700 font-medium flex items-center gap-2"><svg class="w-4 h-4 inline-block shrink-0" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z"/></svg> Cập nhật nhanh 16h30</button>
@@ -1102,7 +1140,7 @@
             ${svgIcon(item.icon)}
             <span class="truncate">${item.label}</span>
           </span>
-          ${item.badge ? `<span class="px-1.5 py-0.5 rounded-full text-[11px] font-bold bg-purple-100 text-purple-700">${item.badge}</span>` : ''}
+          ${item.badge ? `<span class="px-1.5 py-0.5 rounded-full text-xs font-bold bg-purple-100 text-purple-700">${item.badge}</span>` : ''}
         </button>
       `).join('');
 
@@ -1118,14 +1156,14 @@
         <button onclick="navigate('${tab.id}')" class="flex flex-col items-center justify-center gap-0.5 px-2 py-1 rounded-xl min-w-[60px] transition ${state.page === tab.id ? 'text-blue-600 font-bold' : 'text-slate-500 font-medium'}">
           <div class="relative">
             ${svgIcon(tab.icon, 'w-5 h-5')}
-            ${tab.badge ? `<span class="absolute -top-1 -right-2 w-4 h-4 rounded-full bg-purple-600 text-white text-[9px] font-bold flex items-center justify-center">${tab.badge}</span>` : ''}
+            ${tab.badge ? `<span class="absolute -top-1 -right-2 w-4 h-4 rounded-full bg-purple-600 text-white text-xs font-bold flex items-center justify-center">${tab.badge}</span>` : ''}
           </div>
-          <span class="text-[11px] leading-tight truncate">${tab.shortLabel}</span>
+          <span class="text-xs leading-tight truncate">${tab.shortLabel}</span>
         </button>
       `).join('') + `
         <button onclick="toggleMobileSidebar(true)" class="flex flex-col items-center justify-center gap-0.5 px-2 py-1 rounded-xl min-w-[60px] text-slate-500 font-medium">
           ${svgIcon('menu', 'w-5 h-5')}
-          <span class="text-[11px] leading-tight">Thêm</span>
+          <span class="text-xs leading-tight">Thêm</span>
         </button>
       `;
 
@@ -1142,7 +1180,7 @@
           <div class="w-2 h-2 rounded-full mt-1.5 shrink-0 ${n.type === 'danger' ? 'bg-red-500' : n.type === 'purple' ? 'bg-purple-500' : n.type === 'teal' ? 'bg-teal-500' : n.type === 'warning' ? 'bg-amber-500' : 'bg-blue-500'}"></div>
           <div class="text-xs">
             <div class="text-slate-800 ${n.read ? '' : 'font-semibold'}">${n.text}</div>
-            <div class="text-[11px] text-slate-400 mt-0.5">${n.time}</div>
+            <div class="text-xs text-slate-400 mt-0.5">${n.time}</div>
           </div>
         </div>
       `).join('');
@@ -1218,9 +1256,9 @@
           return `<div onclick="openTaskDetail('${t.id}'); document.getElementById('${targetId}').classList.add('hidden');" class="p-2.5 rounded-xl hover:bg-slate-50 cursor-pointer flex items-center justify-between gap-2">
             <div class="min-w-0">
               <div class="text-xs font-bold text-blue-600 truncate">${t.id} <span class="text-slate-800 font-medium">· ${t.title}</span></div>
-              <div class="text-[11px] text-slate-500">Chủ trì: ${getUser(t.ownerId).name} · Hạn: ${fmtDate(t.dueDate)}</div>
+              <div class="text-xs text-slate-500">Chủ trì: ${getUser(t.ownerId).name} · Hạn: ${fmtDate(t.dueDate)}</div>
             </div>
-            <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold border shrink-0 ${vs.badgeCls}">${vs.label}</span>
+            <span class="px-2 py-0.5 rounded-full text-xs font-semibold border shrink-0 ${vs.badgeCls}">${vs.label}</span>
           </div>`;
         }).join('');
       }
@@ -1308,9 +1346,9 @@
             ${TASKS.filter(t => t.type === 'UBND tỉnh giao' || t.type === 'LĐ Sở giao').map(t => {
               const vs = getTaskVisualStatus(t);
               return `<div onclick="openTaskDetail('${t.id}')" class="p-3.5 rounded-xl border border-slate-200/80 ${vs.rowCls} space-y-1.5">
-                <div class="flex justify-between items-center text-xs"><span class="font-bold text-blue-700">${t.id}</span><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold border ${vs.badgeCls}">${vs.label}</span></div>
+                <div class="flex justify-between items-center text-xs"><span class="font-bold text-blue-700">${t.id}</span><span class="px-2 py-0.5 rounded-full text-xs font-semibold border ${vs.badgeCls}">${vs.label}</span></div>
                 <div class="text-xs font-bold text-slate-900">${t.title}</div>
-                <div class="flex justify-between items-center text-[11px] text-slate-600 pt-1">
+                <div class="flex justify-between items-center text-xs text-slate-600 pt-1">
                   <span>Chủ trì: ${getUser(t.ownerId).name}</span>
                   <span class="font-bold text-blue-600">Ghi chỉ đạo →</span>
                 </div>
@@ -1364,9 +1402,9 @@
               <div class="text-xs text-slate-500 font-medium truncate">Đang xử lý</div>
               <div class="flex flex-wrap items-baseline gap-1.5">
                 <span class="text-xl sm:text-2xl font-bold text-slate-900 tabular-nums">${inProgCount}</span>
-                <span class="text-[11px] font-semibold text-blue-600 bg-blue-50 px-1.5 py-0.5 rounded-md">${pausedCount} dừng</span>
+                <span class="text-xs font-semibold text-blue-600 bg-blue-50 px-1.5 py-0.5 rounded-md">${pausedCount} dừng</span>
               </div>
-              <div class="text-[11px] text-slate-400 hidden sm:block">Tổng ${total} nhiệm vụ</div>
+              <div class="text-xs text-slate-400 hidden sm:block">Tổng ${total} nhiệm vụ</div>
             </div>
           </div>
 
@@ -1378,9 +1416,9 @@
               <div class="text-xs text-slate-500 font-medium truncate">Đã hoàn thành</div>
               <div class="flex flex-wrap items-baseline gap-1.5">
                 <span class="text-xl sm:text-2xl font-bold text-slate-900 tabular-nums">${doneCount + 142}</span>
-                <span class="text-[11px] font-semibold text-emerald-600">↑ 94%</span>
+                <span class="text-xs font-semibold text-emerald-600">↑ 94%</span>
               </div>
-              <div class="text-[11px] text-slate-400 hidden sm:block">Lũy kế năm 2026</div>
+              <div class="text-xs text-slate-400 hidden sm:block">Lũy kế năm 2026</div>
             </div>
           </div>
 
@@ -1392,9 +1430,9 @@
               <div class="text-xs text-slate-500 font-medium truncate">Sắp & Quá hạn</div>
               <div class="flex flex-wrap items-baseline gap-1.5">
                 <span class="text-xl sm:text-2xl font-bold text-slate-900 tabular-nums">${soonCount + overdueCount}</span>
-                <span class="text-[11px] font-semibold text-rose-600 bg-rose-50 px-1.5 py-0.5 rounded-md">${overdueCount} trễ</span>
+                <span class="text-xs font-semibold text-rose-600 bg-rose-50 px-1.5 py-0.5 rounded-md">${overdueCount} trễ</span>
               </div>
-              <div class="text-[11px] text-slate-400 hidden sm:block">${soonCount} việc ≤ 3 ngày</div>
+              <div class="text-xs text-slate-400 hidden sm:block">${soonCount} việc ≤ 3 ngày</div>
             </div>
           </div>
 
@@ -1406,9 +1444,9 @@
               <div class="text-xs text-slate-500 font-medium truncate">Chờ xác nhận</div>
               <div class="flex flex-wrap items-baseline gap-1.5">
                 <span class="text-xl sm:text-2xl font-bold text-slate-900 tabular-nums">${waitCount}</span>
-                <span class="text-[11px] font-semibold text-purple-600 bg-purple-50 px-1.5 py-0.5 rounded-md">${TASKS.filter(t=>t.status==='Chờ Trưởng phòng xác nhận').length} chờ TP</span>
+                <span class="text-xs font-semibold text-purple-600 bg-purple-50 px-1.5 py-0.5 rounded-md">${TASKS.filter(t=>t.status==='Chờ Trưởng phòng xác nhận').length} chờ TP</span>
               </div>
-              <div class="text-[11px] text-slate-400 hidden sm:block">${TASKS.filter(t=>t.status==='Chờ Tổ trưởng xác nhận').length} chờ Tổ trưởng</div>
+              <div class="text-xs text-slate-400 hidden sm:block">${TASKS.filter(t=>t.status==='Chờ Tổ trưởng xác nhận').length} chờ Tổ trưởng</div>
             </div>
           </div>
         </div>
@@ -1430,19 +1468,19 @@
               <div onclick="openTaskDetail('${t.id}')" class="p-3.5 rounded-xl bg-rose-50/70 border border-rose-200/70 hover:bg-rose-50 cursor-pointer transition">
                 <div class="flex items-center justify-between gap-2 mb-1">
                   <span class="text-xs font-bold text-rose-700">${t.id} · Vướng mắc</span>
-                  <span class="text-[11px] text-slate-500 truncate">${getUser(t.ownerId).name}</span>
+                  <span class="text-xs text-slate-500 truncate">${getUser(t.ownerId).name}</span>
                 </div>
                 <div class="text-xs font-semibold text-slate-800 line-clamp-1">${t.title}</div>
-                <div class="text-[11px] text-rose-700/90 mt-1 line-clamp-2">${uiIcon('alert')} ${t.blockerNote}</div>
+                <div class="text-xs text-rose-700/90 mt-1 line-clamp-2">${uiIcon('alert')} ${t.blockerNote}</div>
               </div>
             `).join('')}
             <div onclick="navigate('mines')" class="p-3.5 rounded-xl bg-amber-50/70 border border-amber-200/70 hover:bg-amber-50 cursor-pointer transition">
               <div class="flex items-center justify-between gap-2 mb-1">
                 <span class="text-xs font-bold text-amber-800">CSDL Mỏ · Cảnh báo GP</span>
-                <span class="text-[11px] font-bold text-amber-700">${expiringMines.length} mỏ</span>
+                <span class="text-xs font-bold text-amber-700">${expiringMines.length} mỏ</span>
               </div>
               <div class="text-xs font-semibold text-slate-800">Mỏ đá Hà Lĩnh (hết hạn) & Mỏ cát sông Mã (còn 3 tháng)</div>
-              <div class="text-[11px] text-amber-700 mt-1">Bấm tạo nhanh nhiệm vụ rà soát →</div>
+              <div class="text-xs text-amber-700 mt-1">Bấm tạo nhanh nhiệm vụ rà soát →</div>
             </div>
           </div>
         </div>` : ''}
@@ -1489,7 +1527,7 @@
               </svg>
               <div class="absolute inset-0 flex flex-col items-center justify-center">
                 <span class="text-2xl font-bold text-slate-900 tabular-nums">${total}</span>
-                <span class="text-[11px] text-slate-500">Nhiệm vụ</span>
+                <span class="text-xs text-slate-500">Nhiệm vụ</span>
               </div>
             </div>
             <div class="w-full space-y-1.5 text-xs pt-2 border-t border-slate-100">
@@ -1509,7 +1547,7 @@
               <div class="grid grid-cols-7 gap-1 text-center mb-3.5">
                 ${['T2','T3','T4','T5','T6','T7','CN'].map((d, idx) => `
                   <div class="py-1.5 rounded-xl ${idx === 3 ? 'bg-blue-600 text-white shadow-sm' : 'text-slate-600'}">
-                    <div class="text-[10px] ${idx === 3 ? 'text-blue-100' : 'text-slate-400'}">${d}</div>
+                    <div class="text-xs ${idx === 3 ? 'text-blue-100' : 'text-slate-400'}">${d}</div>
                     <div class="text-xs font-bold">${7 + idx}</div>
                   </div>
                 `).join('')}
@@ -1520,13 +1558,13 @@
                     <span class="w-2 h-2 rounded-full mt-1.5 shrink-0 ${s.type==='Họp'?'bg-blue-500':s.type==='Thực địa'?'bg-emerald-500':'bg-amber-500'}"></span>
                     <div class="min-w-0">
                       <div class="text-xs font-semibold text-slate-800 truncate">${s.text}</div>
-                      <div class="text-[11px] text-slate-500 truncate">${['T2','T3','T4','T5','T6','T7','CN'][s.day]} · ${s.slot} · ${getUser(s.userId).name}</div>
+                      <div class="text-xs text-slate-500 truncate">${['T2','T3','T4','T5','T6','T7','CN'][s.day]} · ${s.slot} · ${getUser(s.userId).name}</div>
                     </div>
                   </div>
                 `).join('')}
               </div>
             </div>
-            <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between text-[11px] text-amber-700">
+            <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between text-xs text-amber-700">
               <span class="inline-flex items-center gap-1">${uiIcon('clock')} Hạn lập lịch: 17h00 T6</span>
               <span class="font-bold">13/15 đã lập</span>
             </div>
@@ -1550,12 +1588,12 @@
                       <div class="w-8 h-8 rounded-full text-white text-xs font-bold flex items-center justify-center shrink-0" style="background:${u.color}">${u.short}</div>
                       <div class="min-w-0">
                         <div class="text-xs font-bold text-slate-800 truncate">${u.name}</div>
-                        <div class="text-[11px] text-slate-500 truncate">${u.title}</div>
+                        <div class="text-xs text-slate-500 truncate">${u.title}</div>
                       </div>
                     </div>
                     <div class="flex items-center gap-1.5 shrink-0">
-                      ${ov ? `<span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-rose-100 text-rose-700">${ov} trễ</span>` : ''}
-                      <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-50 text-emerald-700">${cnt} việc</span>
+                      ${ov ? `<span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-rose-100 text-rose-700">${ov} trễ</span>` : ''}
+                      <span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700">${cnt} việc</span>
                     </div>
                   </div>
                 `;
@@ -1567,7 +1605,7 @@
             <div class="flex items-center justify-between gap-2 mb-3">
               <div>
                 <h3 class="font-bold text-slate-900 text-sm">Hoạt động xử lý 7 ngày qua</h3>
-                <p class="text-[11px] text-slate-500">Cập nhật tiến độ hằng ngày, hoàn thành và văn bản eOffice</p>
+                <p class="text-xs text-slate-500">Cập nhật tiến độ hằng ngày, hoàn thành và văn bản eOffice</p>
               </div>
               <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-600 text-xs font-medium shrink-0">7 ngày</span>
             </div>
@@ -1612,7 +1650,7 @@
               <div class="kanban-col w-[82vw] sm:w-[300px] md:w-auto shrink-0 snap-start rounded-2xl p-3 space-y-2.5 border border-transparent" style="background:${col.bg}">
                 <div class="flex items-center justify-between px-1">
                   <span class="text-xs font-bold text-slate-800">${col.title}</span>
-                  <span class="px-2 py-0.5 rounded-full bg-white text-slate-700 text-[11px] font-bold shadow-sm">${col.list.length}</span>
+                  <span class="px-2 py-0.5 rounded-full bg-white text-slate-700 text-xs font-bold shadow-sm">${col.list.length}</span>
                 </div>
                 ${col.list.map(t => {
                   const vs = getTaskVisualStatus(t);
@@ -1620,13 +1658,13 @@
                   return `
                     <div onclick="openTaskDetail('${t.id}')" class="bg-white rounded-xl p-3 shadow-sm border border-slate-200/60 hover:border-blue-300 cursor-pointer transition">
                       <div class="flex items-center justify-between gap-1 mb-1">
-                        <span class="text-[11px] font-bold text-blue-600">${t.id}</span>
-                        <span class="px-1.5 py-0.5 rounded-md text-[10px] font-semibold border ${vs.badgeCls}">${vs.label}</span>
+                        <span class="text-xs font-bold text-blue-600">${t.id}</span>
+                        <span class="px-1.5 py-0.5 rounded-md text-xs font-semibold border ${vs.badgeCls}">${vs.label}</span>
                       </div>
                       <div class="text-xs font-semibold text-slate-800 line-clamp-2 mb-2">${t.title}</div>
-                      <div class="flex items-center justify-between text-[11px] text-slate-500">
+                      <div class="flex items-center justify-between text-xs text-slate-500">
                         <span class="inline-flex items-center gap-1">${uiIcon('calendar','w-3 h-3')} ${fmtDate(t.dueDate)}</span>
-                        <div class="w-6 h-6 rounded-full text-white text-[10px] font-bold flex items-center justify-center" style="background:${ow.color}" title="${ow.name}">${ow.short}</div>
+                        <div class="w-6 h-6 rounded-full text-white text-xs font-bold flex items-center justify-center" style="background:${ow.color}" title="${ow.name}">${ow.short}</div>
                       </div>
                     </div>
                   `;
@@ -1700,10 +1738,10 @@
                 return `
                   <button onclick="state.selectedMemberFilter='${m.id}'; renderPage()" class="w-full text-left px-2.5 py-2 rounded-xl text-xs flex items-center justify-between gap-2 ${state.selectedMemberFilter===m.id ? 'bg-blue-50 text-blue-700 font-semibold' : 'text-slate-700 hover:bg-slate-50'}">
                     <span class="flex items-center gap-2 truncate">
-                      <span class="w-6 h-6 rounded-full text-white text-[10px] font-bold flex items-center justify-center shrink-0" style="background:${m.color}">${m.short}</span>
+                      <span class="w-6 h-6 rounded-full text-white text-xs font-bold flex items-center justify-center shrink-0" style="background:${m.color}">${m.short}</span>
                       <span class="truncate">${m.name}</span>
                     </span>
-                    <span class="text-[11px] shrink-0 tabular-nums">
+                    <span class="text-xs shrink-0 tabular-nums">
                       <span class="text-rose-600 font-bold">${ov}</span>·<span class="text-amber-600 font-bold">${sn}</span>·<span class="text-blue-600">${ip}</span>
                     </span>
                   </button>
@@ -1767,15 +1805,15 @@
                   <div onclick="openTaskDetail('${t.id}')" class="rounded-2xl p-3.5 shadow-soft border border-slate-200/80 ${vs.rowCls} space-y-2 cursor-pointer" style="border-left: 4px solid ${vs.dot}">
                     <div class="flex items-center justify-between gap-2">
                       <span class="font-bold text-blue-700 text-xs">${t.id} <span class="font-normal text-slate-500">· ${t.type}</span></span>
-                      <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold border ${vs.badgeCls}">${vs.label}</span>
+                      <span class="px-2 py-0.5 rounded-full text-xs font-semibold border ${vs.badgeCls}">${vs.label}</span>
                     </div>
                     <div class="text-xs font-bold text-slate-900 leading-snug">${t.title}</div>
-                    ${t.hasBlocker ? `<div class="text-[11px] font-semibold text-rose-600">${uiIcon('alert')} Có vướng mắc cần xử lý</div>` : ''}
-                    <div class="flex items-center justify-between text-[11px] text-slate-600 pt-1.5 border-t border-slate-200/60">
+                    ${t.hasBlocker ? `<div class="text-xs font-semibold text-rose-600">${uiIcon('alert')} Có vướng mắc cần xử lý</div>` : ''}
+                    <div class="flex items-center justify-between text-xs text-slate-600 pt-1.5 border-t border-slate-200/60">
                       <span class="inline-flex items-center gap-1">${uiIcon('user','w-3 h-3')} ${getUser(t.ownerId).name}</span>
                       <span class="inline-flex items-center gap-1">${uiIcon('calendar','w-3 h-3')} Hạn: <strong>${fmtDate(t.dueDate)}</strong></span>
                     </div>
-                    <div class="text-[11px] text-slate-500 flex justify-between">
+                    <div class="text-xs text-slate-500 flex justify-between">
                       <span>Tổ: ${tm ? tm.name : '-'}</span>
                       <span>Nguồn: ${t.source}</span>
                     </div>
@@ -1808,16 +1846,16 @@
                           <td class="py-3 px-3 font-bold text-blue-700 whitespace-nowrap">${t.id}</td>
                           <td class="py-3 px-3 min-w-[240px]">
                             <div class="font-semibold text-slate-900 line-clamp-2">${t.title}</div>
-                            ${t.hasBlocker ? `<span class="inline-block mt-0.5 text-[11px] font-semibold text-rose-600">${uiIcon('alert')} Có vướng mắc</span>` : ''}
+                            ${t.hasBlocker ? `<span class="inline-block mt-0.5 text-xs font-semibold text-rose-600">${uiIcon('alert')} Có vướng mắc</span>` : ''}
                           </td>
                           <td class="py-3 px-3 whitespace-nowrap">
                             <div class="font-medium text-slate-700">${t.type}</div>
-                            <div class="text-[11px] text-slate-500">${t.source}</div>
+                            <div class="text-xs text-slate-500">${t.source}</div>
                           </td>
                           <td class="py-3 px-3 whitespace-nowrap font-medium text-slate-800">${getUser(t.ownerId).name}</td>
                           <td class="py-3 px-3 whitespace-nowrap text-slate-600">${tm ? tm.name : '-'}</td>
                           <td class="py-3 px-3 whitespace-nowrap font-semibold text-slate-800">${fmtDate(t.dueDate)}</td>
-                          <td class="py-3 px-3 whitespace-nowrap"><span class="px-2.5 py-1 rounded-full text-[11px] font-semibold border ${vs.badgeCls}">${vs.label}</span></td>
+                          <td class="py-3 px-3 whitespace-nowrap"><span class="px-2.5 py-1 rounded-full text-xs font-semibold border ${vs.badgeCls}">${vs.label}</span></td>
                         </tr>
                       `;
                     }).join('') || `<tr><td colspan="7" class="py-8 text-center text-slate-400">Không có nhiệm vụ nào phù hợp bộ lọc.</td></tr>`}
@@ -1889,19 +1927,19 @@
                   <div class="flex items-center gap-1.5">
                     <span class="font-bold text-blue-700 text-xs">${t.id}</span>
                     ${isOwner
-                      ? `<span class="px-2 py-0.5 rounded-full bg-blue-600 text-white font-semibold text-[10px]">Chủ trì</span>`
-                      : `<span class="px-2 py-0.5 rounded-full bg-white text-blue-700 border border-blue-400 font-semibold text-[10px]">Phối hợp</span>`}
+                      ? `<span class="px-2 py-0.5 rounded-full bg-blue-600 text-white font-semibold text-xs">Chủ trì</span>`
+                      : `<span class="px-2 py-0.5 rounded-full bg-white text-blue-700 border border-blue-400 font-semibold text-xs">Phối hợp</span>`}
                   </div>
-                  <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold border ${vs.badgeCls}">${vs.label}</span>
+                  <span class="px-2 py-0.5 rounded-full text-xs font-semibold border ${vs.badgeCls}">${vs.label}</span>
                 </div>
                 <div onclick="openTaskDetail('${t.id}')" class="text-xs font-bold text-slate-900 leading-snug cursor-pointer">${t.title}</div>
-                <div class="flex items-center justify-between text-[11px] text-slate-600">
+                <div class="flex items-center justify-between text-xs text-slate-600">
                   <span>Tổ: ${tm ? tm.name : '-'}</span>
                   <span class="inline-flex items-center gap-1">${uiIcon('calendar','w-3 h-3')} Hạn: <strong>${fmtDate(t.dueDate)}</strong></span>
                 </div>
                 <div class="flex items-center gap-2">
                   <div class="flex-1 h-1.5 bg-white/80 rounded-full overflow-hidden"><div class="h-full bg-blue-600" style="width:${t.progress}%"></div></div>
-                  <span class="text-[11px] font-bold text-slate-700">${t.progress}%</span>
+                  <span class="text-xs font-bold text-slate-700">${t.progress}%</span>
                 </div>
                 <div class="flex gap-2 pt-1">
                   <button onclick="openTaskDetail('${t.id}')" class="flex-1 py-2 rounded-xl bg-white border border-slate-200 text-slate-700 text-xs font-semibold">Chi tiết</button>
@@ -1930,7 +1968,7 @@
                     <tr class="${vs.rowCls} transition">
                       <td onclick="openTaskDetail('${t.id}')" class="py-3 px-3 font-bold text-blue-700 cursor-pointer whitespace-nowrap">${t.id}</td>
                       <td class="py-3 px-3 whitespace-nowrap">
-                        ${isOwner ? `<span class="px-2.5 py-0.5 rounded-full bg-blue-600 text-white font-semibold text-[11px]">Chủ trì</span>` : `<span class="px-2.5 py-0.5 rounded-full bg-white text-blue-700 border border-blue-400 font-semibold text-[11px]">Phối hợp</span>`}
+                        ${isOwner ? `<span class="px-2.5 py-0.5 rounded-full bg-blue-600 text-white font-semibold text-xs">Chủ trì</span>` : `<span class="px-2.5 py-0.5 rounded-full bg-white text-blue-700 border border-blue-400 font-semibold text-xs">Phối hợp</span>`}
                       </td>
                       <td onclick="openTaskDetail('${t.id}')" class="py-3 px-3 font-semibold text-slate-900 cursor-pointer min-w-[240px]">${t.title}</td>
                       <td class="py-3 px-3 text-slate-600 whitespace-nowrap">${tm ? tm.name : '-'}</td>
@@ -1938,7 +1976,7 @@
                         <div class="flex items-center gap-2"><div class="w-14 h-1.5 bg-slate-200 rounded-full overflow-hidden"><div class="h-full bg-blue-600" style="width:${t.progress}%"></div></div><span class="font-semibold">${t.progress}%</span></div>
                       </td>
                       <td class="py-3 px-3 font-semibold whitespace-nowrap">${fmtDate(t.dueDate)}</td>
-                      <td class="py-3 px-3 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold border ${vs.badgeCls}">${vs.label}</span></td>
+                      <td class="py-3 px-3 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-xs font-semibold border ${vs.badgeCls}">${vs.label}</span></td>
                       <td class="py-3 px-3 text-right whitespace-nowrap">
                         ${isOwner && t.status === 'Đang xử lý' ? `<button onclick="openReportCompleteModal('${t.id}')" class="px-2.5 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white font-semibold">Báo cáo xong</button>` : `<button onclick="openTaskDetail('${t.id}')" class="px-2.5 py-1 rounded-lg bg-white border border-slate-200 hover:bg-slate-50 text-slate-700 font-semibold">Chi tiết</button>`}
                       </td>
@@ -1977,15 +2015,15 @@
                     <span class="font-bold text-blue-600 text-xs">${t.id}</span>
                     <span class="font-bold text-slate-900 text-xs sm:text-sm ml-1">${t.title}</span>
                   </div>
-                  <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold border shrink-0 ${vs.badgeCls}">Hạn ${fmtDate(t.dueDate)}</span>
+                  <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold border shrink-0 ${vs.badgeCls}">Hạn ${fmtDate(t.dueDate)}</span>
                 </div>
                 <div class="grid grid-cols-1 md:grid-cols-12 gap-3 items-center">
                   <div class="md:col-span-6">
-                    <label class="block text-[11px] font-semibold text-slate-500 mb-1">Đã làm gì hôm nay / vướng mắc gì?</label>
+                    <label class="block text-xs font-semibold text-slate-500 mb-1">Đã làm gì hôm nay / vướng mắc gì?</label>
                     <input type="text" class="qu-note w-full px-3 py-2.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white text-xs" placeholder="Nhập 1–2 dòng tiến độ hôm nay..." />
                   </div>
                   <div class="md:col-span-3">
-                    <label class="block text-[11px] font-semibold text-slate-500 mb-1">Tiến độ: <span class="qu-pct-label font-bold text-blue-600">${t.progress}%</span></label>
+                    <label class="block text-xs font-semibold text-slate-500 mb-1">Tiến độ: <span class="qu-pct-label font-bold text-blue-600">${t.progress}%</span></label>
                     <input type="range" min="0" max="100" step="5" value="${t.progress}" oninput="this.previousElementSibling.querySelector('.qu-pct-label').textContent=this.value+'%'" class="qu-pct w-full accent-blue-600" />
                   </div>
                   <div class="md:col-span-3 flex items-center pt-1 md:pt-4">
@@ -2056,7 +2094,7 @@
                 <div class="flex items-center justify-between px-1">
                   <div>
                     <div class="text-xs font-bold text-slate-800">${idx+1}. ${step.name}</div>
-                    <div class="text-[11px] text-slate-500">Định mức: ${step.days} ngày LV</div>
+                    <div class="text-xs text-slate-500">Định mức: ${step.days} ngày LV</div>
                   </div>
                   <span class="px-2 py-0.5 rounded-full bg-white text-slate-700 text-xs font-bold shadow-sm">${colTasks.length}</span>
                 </div>
@@ -2067,18 +2105,18 @@
                     <div class="bg-white rounded-xl p-3 shadow-sm border border-slate-200/80 space-y-2">
                       <div class="flex items-center justify-between gap-1">
                         <span onclick="openTaskDetail('${t.id}')" class="text-xs font-bold text-blue-600 cursor-pointer hover:underline">${t.id}</span>
-                        <span class="px-2 py-0.5 rounded-full text-[10px] font-semibold border ${vs.badgeCls}">${vs.label}</span>
+                        <span class="px-2 py-0.5 rounded-full text-xs font-semibold border ${vs.badgeCls}">${vs.label}</span>
                       </div>
                       <div onclick="openTaskDetail('${t.id}')" class="text-xs font-semibold text-slate-900 cursor-pointer">${t.title}</div>
-                      ${t.oneStopCode ? `<div class="text-[10px] text-slate-400 font-mono truncate">Một cửa: ${t.oneStopCode}</div>` : ''}
+                      ${t.oneStopCode ? `<div class="text-xs text-slate-400 font-mono truncate">Một cửa: ${t.oneStopCode}</div>` : ''}
                       <div class="flex items-center justify-between pt-1.5 border-t border-slate-100">
-                        <span class="text-[11px] text-slate-600 flex items-center gap-1.5">
-                          <span class="w-5 h-5 rounded-full text-white text-[9px] font-bold flex items-center justify-center" style="background:${ow.color}">${ow.short}</span>
+                        <span class="text-xs text-slate-600 flex items-center gap-1.5">
+                          <span class="w-5 h-5 rounded-full text-white text-xs font-bold flex items-center justify-center" style="background:${ow.color}">${ow.short}</span>
                           ${fmtDate(t.dueDate)}
                         </span>
                         ${idx < proc.steps.length - 1 && state.role !== 'lds' && t.status === 'Đang xử lý'
-                          ? `<button onclick="advanceStep('${t.id}')" class="px-2.5 py-1 rounded-lg bg-blue-50 hover:bg-blue-600 hover:text-white text-blue-700 text-[11px] font-semibold transition">Chuyển bước →</button>`
-                          : `<button onclick="openTaskDetail('${t.id}')" class="text-[11px] font-semibold text-slate-500 hover:text-blue-600">Chi tiết</button>`}
+                          ? `<button onclick="advanceStep('${t.id}')" class="px-2.5 py-1 rounded-lg bg-blue-50 hover:bg-blue-600 hover:text-white text-blue-700 text-xs font-semibold transition">Chuyển bước →</button>`
+                          : `<button onclick="openTaskDetail('${t.id}')" class="text-xs font-semibold text-slate-500 hover:text-blue-600">Chi tiết</button>`}
                       </div>
                     </div>
                   `;
@@ -2124,7 +2162,7 @@
                       <div class="w-8 h-8 rounded-full text-white text-xs font-bold flex items-center justify-center shrink-0" style="background:${m.color}">${m.short}</div>
                       <div class="min-w-0">
                         <div class="text-xs font-bold text-slate-900 truncate">${m.name}</div>
-                        <div class="text-[11px] text-slate-500">${m.id === team.leaderId ? `${uiIcon('star','w-3 h-3 text-amber-500')} Tổ trưởng` : 'Thành viên Tổ'}</div>
+                        <div class="text-xs text-slate-500">${m.id === team.leaderId ? `${uiIcon('star','w-3 h-3 text-amber-500')} Tổ trưởng` : 'Thành viên Tổ'}</div>
                       </div>
                     </div>
                     <span class="px-2 py-0.5 rounded-full bg-blue-50 text-blue-700 text-xs font-bold shrink-0">${mTasks.length}</span>
@@ -2133,9 +2171,9 @@
                     const vs = getTaskVisualStatus(t);
                     return `
                       <div onclick="openTaskDetail('${t.id}')" class="p-3 rounded-xl border border-slate-200/70 cursor-pointer transition ${vs.rowCls}">
-                        <div class="flex justify-between text-[11px] mb-1"><span class="font-bold text-blue-700">${t.id}</span><span class="font-semibold">${fmtDate(t.dueDate)}</span></div>
+                        <div class="flex justify-between text-xs mb-1"><span class="font-bold text-blue-700">${t.id}</span><span class="font-semibold">${fmtDate(t.dueDate)}</span></div>
                         <div class="text-xs font-semibold text-slate-800 line-clamp-2">${t.title}</div>
-                        <div class="mt-2 flex items-center justify-between"><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold border ${vs.badgeCls}">${vs.label}</span><span class="text-[11px] font-bold text-slate-600">${t.progress}%</span></div>
+                        <div class="mt-2 flex items-center justify-between"><span class="px-1.5 py-0.5 rounded text-xs font-semibold border ${vs.badgeCls}">${vs.label}</span><span class="text-xs font-bold text-slate-600">${t.progress}%</span></div>
                       </div>
                     `;
                   }).join('') || '<div class="text-xs text-slate-400 text-center py-5">Chưa giao việc tuần này</div>'}
@@ -2160,7 +2198,7 @@
             ` : ''}
             <div class="overflow-x-auto pb-2">
               <div class="min-w-[640px] space-y-2.5">
-                <div class="grid grid-cols-12 text-[11px] font-semibold text-slate-400 border-b border-slate-100 pb-2">
+                <div class="grid grid-cols-12 text-xs font-semibold text-slate-400 border-b border-slate-100 pb-2">
                   <div class="col-span-4">Nhiệm vụ / Chủ trì</div>
                   <div class="col-span-2 text-center">Tuần 1 (Th11)</div>
                   <div class="col-span-2 text-center">Tuần 3 (Th11)</div>
@@ -2175,10 +2213,10 @@
                     <div onclick="openTaskDetail('${t.id}')" class="grid grid-cols-12 items-center gap-2 py-2 hover:bg-slate-50 rounded-xl px-1 cursor-pointer">
                       <div class="col-span-4 pr-2">
                         <div class="text-xs font-bold text-slate-800 truncate"><span class="text-blue-600">${t.id}</span> · ${t.title}</div>
-                        <div class="text-[11px] text-slate-500">${getUser(t.ownerId).name} · Hạn ${fmtDate(t.dueDate)}</div>
+                        <div class="text-xs text-slate-500">${getUser(t.ownerId).name} · Hạn ${fmtDate(t.dueDate)}</div>
                       </div>
                       <div class="col-span-8 relative h-7 bg-slate-100 rounded-lg overflow-hidden">
-                        <div class="absolute top-1 bottom-1 rounded-md flex items-center px-2 text-[10px] font-bold text-white shadow-sm truncate" style="left:${leftPct}%; width:${widthPct}%; background:${vs.dot}">
+                        <div class="absolute top-1 bottom-1 rounded-md flex items-center px-2 text-xs font-bold text-white shadow-sm truncate" style="left:${leftPct}%; width:${widthPct}%; background:${vs.dot}">
                           ${t.progress}% · ${vs.label}
                         </div>
                       </div>
@@ -2219,9 +2257,9 @@
             ${teamTasks.map(t => {
               const vs = getTaskVisualStatus(t);
               return `<div onclick="openTaskDetail('${t.id}')" class="p-3.5 rounded-2xl border border-slate-200/80 ${vs.rowCls} space-y-1.5" style="border-left:4px solid ${vs.dot}">
-                <div class="flex justify-between text-xs"><span class="font-bold text-blue-700">${t.id}</span><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold border ${vs.badgeCls}">${vs.label}</span></div>
+                <div class="flex justify-between text-xs"><span class="font-bold text-blue-700">${t.id}</span><span class="px-2 py-0.5 rounded-full text-xs font-semibold border ${vs.badgeCls}">${vs.label}</span></div>
                 <div class="text-xs font-bold text-slate-900">${t.title}</div>
-                <div class="flex justify-between text-[11px] text-slate-600"><span>${getUser(t.ownerId).name}</span><span>Hạn: ${fmtDate(t.dueDate)}</span></div>
+                <div class="flex justify-between text-xs text-slate-600"><span>${getUser(t.ownerId).name}</span><span>Hạn: ${fmtDate(t.dueDate)}</span></div>
               </div>`;
             }).join('')}
           </div>
@@ -2233,7 +2271,7 @@
               <tbody class="divide-y divide-slate-200/60">
                 ${teamTasks.map(t => {
                   const vs = getTaskVisualStatus(t);
-                  return `<tr onclick="openTaskDetail('${t.id}')" class="${vs.rowCls} cursor-pointer"><td class="py-3 px-3 font-bold text-blue-700">${t.id}</td><td class="py-3 px-3 font-semibold text-slate-900">${t.title}</td><td class="py-3 px-3">${getUser(t.ownerId).name}</td><td class="py-3 px-3 font-semibold">${fmtDate(t.dueDate)}</td><td class="py-3 px-3"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold border ${vs.badgeCls}">${vs.label}</span></td></tr>`;
+                  return `<tr onclick="openTaskDetail('${t.id}')" class="${vs.rowCls} cursor-pointer"><td class="py-3 px-3 font-bold text-blue-700">${t.id}</td><td class="py-3 px-3 font-semibold text-slate-900">${t.title}</td><td class="py-3 px-3">${getUser(t.ownerId).name}</td><td class="py-3 px-3 font-semibold">${fmtDate(t.dueDate)}</td><td class="py-3 px-3"><span class="px-2 py-0.5 rounded-full text-xs font-semibold border ${vs.badgeCls}">${vs.label}</span></td></tr>`;
                 }).join('')}
               </tbody>
             </table>
@@ -2374,7 +2412,7 @@
                 <div class="p-3.5 rounded-2xl border border-slate-200 space-y-2.5 text-xs ${r.status==='Nghi trùng' ? 'bg-slate-100/80 opacity-80' : r.status==='Thiếu hạn' ? 'bg-amber-50/60' : 'bg-white'}">
                   <div class="flex items-center justify-between">
                     <label class="flex items-center gap-2 font-bold text-slate-900"><input type="checkbox" ${r.selected?'checked':''} onchange="state.eofficeRows[${i}].selected=this.checked" class="accent-blue-600 w-4 h-4" /> ${r.docNo}</label>
-                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold ${r.status==='Mới'?'bg-emerald-100 text-emerald-700':r.status==='Nghi trùng'?'bg-slate-200 text-slate-600':'bg-amber-100 text-amber-800'}">${r.status}</span>
+                    <span class="px-2 py-0.5 rounded-full text-xs font-semibold ${r.status==='Mới'?'bg-emerald-100 text-emerald-700':r.status==='Nghi trùng'?'bg-slate-200 text-slate-600':'bg-amber-100 text-amber-800'}">${r.status}</span>
                   </div>
                   <div class="text-slate-700">${r.title}</div>
                   <div class="grid grid-cols-1 gap-2">
@@ -2397,7 +2435,7 @@
                   ${state.eofficeRows.map((r, i) => `
                     <tr class="${r.status==='Nghi trùng' ? 'bg-slate-100/80 opacity-75' : r.status==='Thiếu hạn' ? 'bg-amber-50/60' : ''}">
                       <td class="p-2.5"><input type="checkbox" ${r.selected?'checked':''} onchange="state.eofficeRows[${i}].selected=this.checked" class="accent-blue-600" /></td>
-                      <td class="p-2.5 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold ${r.status==='Mới'?'bg-emerald-100 text-emerald-700':r.status==='Nghi trùng'?'bg-slate-200 text-slate-600':'bg-amber-100 text-amber-800'}">${r.status}</span></td>
+                      <td class="p-2.5 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-xs font-semibold ${r.status==='Mới'?'bg-emerald-100 text-emerald-700':r.status==='Nghi trùng'?'bg-slate-200 text-slate-600':'bg-amber-100 text-amber-800'}">${r.status}</span></td>
                       <td class="p-2.5 min-w-[260px]"><div class="font-bold text-slate-900">${r.docNo}</div><div class="text-slate-700">${r.title}</div></td>
                       <td class="p-2.5"><select onchange="state.eofficeRows[${i}].ownerId=this.value" class="px-2 py-1 rounded-lg border border-slate-200 bg-white">${USERS.filter(u=>u.role!=='lds').map(u => `<option value="${u.id}" ${u.id===r.ownerId?'selected':''}>${u.name}</option>`).join('')}</select></td>
                       <td class="p-2.5"><select onchange="state.eofficeRows[${i}].teamId=this.value" class="px-2 py-1 rounded-lg border border-slate-200 bg-white"><option value="">-</option>${TEAMS.map(tm => `<option value="${tm.id}" ${tm.id===r.teamId?'selected':''}>${tm.name}</option>`).join('')}</select></td>
@@ -2505,7 +2543,7 @@
           <div class="grid grid-cols-7 gap-1 bg-white p-2 rounded-2xl shadow-soft border border-slate-200/70">
             ${dayShort.map((d, idx) => `
               <button onclick="state.mobileScheduleDay=${idx}; renderPage()" class="py-2 rounded-xl text-center transition ${state.mobileScheduleDay===idx ? 'bg-blue-600 text-white shadow-sm' : 'text-slate-600 hover:bg-slate-50'}">
-                <div class="text-[10px] ${state.mobileScheduleDay===idx ? 'text-blue-100' : 'text-slate-400'}">${d}</div>
+                <div class="text-xs ${state.mobileScheduleDay===idx ? 'text-blue-100' : 'text-slate-400'}">${d}</div>
                 <div class="text-xs font-bold">${7 + idx}</div>
               </button>
             `).join('')}
@@ -2520,9 +2558,9 @@
                   <div class="flex-1 min-w-0 space-y-1">
                     <div class="flex items-center justify-between gap-2">
                       <span class="text-xs font-bold text-slate-900 truncate">${u.name}</span>
-                      <span class="px-2 py-0.5 rounded-full text-[10px] font-bold border ${typeColors[it.type]}">${it.slot} · ${it.type}</span>
+                      <span class="px-2 py-0.5 rounded-full text-xs font-bold border ${typeColors[it.type]}">${it.slot} · ${it.type}</span>
                     </div>
-                    <div class="text-xs text-slate-700">${it.text} ${it.isNew ? '<span class="ml-1 px-1.5 py-0.5 rounded bg-rose-500 text-white text-[9px] font-bold">MỚI</span>' : ''}</div>
+                    <div class="text-xs text-slate-700">${it.text} ${it.isNew ? '<span class="ml-1 px-1.5 py-0.5 rounded bg-rose-500 text-white text-xs font-bold">MỚI</span>' : ''}</div>
                   </div>
                 </div>
               `;
@@ -2544,7 +2582,7 @@
                 <tr>
                   <td class="p-3 sticky left-0 bg-white z-10 border-r border-slate-100">
                     <div class="font-bold text-slate-800">${m.name}</div>
-                    <div class="text-[11px] text-slate-400">${m.title.split('(')[0]}</div>
+                    <div class="text-xs text-slate-400">${m.title.split('(')[0]}</div>
                   </td>
                   ${[0,1,2,3,4,5,6].map(dayIdx => {
                     const items = SCHEDULE.filter(s => s.userId === m.id && s.day === dayIdx);
@@ -2552,10 +2590,10 @@
                       <td class="p-2 align-top border-l border-slate-100 ${dayIdx>=5 ? 'bg-slate-50/40' : ''}">
                         <div class="space-y-1.5">
                           ${items.map(it => `
-                            <div class="p-1.5 rounded-lg border text-[11px] leading-snug ${typeColors[it.type] || 'bg-slate-50'}">
+                            <div class="p-1.5 rounded-lg border text-xs leading-snug ${typeColors[it.type] || 'bg-slate-50'}">
                               <div class="flex items-center justify-between gap-1 font-bold">
                                 <span>${it.slot} · ${it.type}</span>
-                                ${it.isNew ? `<span class="px-1 rounded bg-rose-500 text-white text-[9px]">MỚI</span>` : ''}
+                                ${it.isNew ? `<span class="px-1 rounded bg-rose-500 text-white text-xs">MỚI</span>` : ''}
                               </div>
                               <div class="mt-0.5">${it.text}</div>
                             </div>
@@ -2621,14 +2659,14 @@
               <div class="bg-white rounded-2xl p-3.5 shadow-soft border ${expWarn ? 'border-amber-300' : 'border-slate-200/80'} space-y-2 text-xs">
                 <div class="flex items-start justify-between gap-2">
                   <div onclick="openMineDetail('${m.id}')" class="font-bold text-blue-700 cursor-pointer">${m.name}</div>
-                  <span class="px-2 py-0.5 rounded-full text-[10px] font-semibold shrink-0 ${m.status==='Đang hoạt động'?'bg-emerald-100 text-emerald-800':m.status==='Giấy phép hết hạn'?'bg-rose-100 text-rose-700':'bg-slate-200 text-slate-700'}">${m.status}</span>
+                  <span class="px-2 py-0.5 rounded-full text-xs font-semibold shrink-0 ${m.status==='Đang hoạt động'?'bg-emerald-100 text-emerald-800':m.status==='Giấy phép hết hạn'?'bg-rose-100 text-rose-700':'bg-slate-200 text-slate-700'}">${m.status}</span>
                 </div>
                 <div class="text-slate-600">${m.company} · <strong>${m.licenseNo}</strong></div>
-                <div class="flex justify-between text-[11px] text-slate-500">
+                <div class="flex justify-between text-xs text-slate-500">
                   <span>${m.mineral} (${m.area} ha)</span>
                   <span class="${expWarn ? 'text-rose-600 font-bold' : ''}">Hạn GP: ${fmtDate(m.expiryDate)}</span>
                 </div>
-                <div class="text-[11px] text-slate-400 pt-1 border-t border-slate-100">Cập nhật: ${m.updatedBy} (${m.updatedAt})</div>
+                <div class="text-xs text-slate-400 pt-1 border-t border-slate-100">Cập nhật: ${m.updatedBy} (${m.updatedAt})</div>
                 <div class="flex gap-2 pt-1">
                   <button onclick="openMineDetail('${m.id}')" class="flex-1 py-2 rounded-xl border border-slate-200 text-slate-700 font-semibold">Chi tiết mỏ</button>
                   ${isTPOrDelegated() && expWarn ? `<button onclick="createReviewTaskFromMine('${m.id}')" class="flex-1 py-2 rounded-xl bg-amber-500 text-white font-semibold">+ Tạo NV rà soát</button>` : ''}
@@ -2649,12 +2687,12 @@
                 const expWarn = m.status === 'Giấy phép hết hạn' || (m.status === 'Đang hoạt động' && daysDiff(m.expiryDate) <= 180);
                 return `
                   <tr class="hover:bg-slate-50/80">
-                    <td onclick="openMineDetail('${m.id}')" class="p-3 cursor-pointer"><div class="font-bold text-blue-700 hover:underline">${m.name}</div><div class="text-[11px] text-slate-500">${m.location} · ${m.area} ha</div></td>
-                    <td class="p-3 font-medium">${m.mineral}<div class="text-[11px] text-slate-400">${m.method}</div></td>
-                    <td class="p-3"><div class="font-semibold text-slate-800">${m.company}</div><div class="text-[11px] text-slate-500">${m.licenseNo}</div></td>
-                    <td class="p-3 whitespace-nowrap font-semibold ${expWarn ? 'text-rose-600' : 'text-slate-700'}">${fmtDate(m.expiryDate)}${expWarn ? `<div class="text-[10px] font-bold text-amber-700">${uiIcon('alert','w-3 h-3')} Cần rà soát</div>` : ''}</td>
-                    <td class="p-3 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold ${m.status==='Đang hoạt động'?'bg-emerald-100 text-emerald-800':m.status==='Giấy phép hết hạn'?'bg-rose-100 text-rose-700':'bg-slate-200 text-slate-700'}">${m.status}</span></td>
-                    <td class="p-3 whitespace-nowrap text-[11px] text-slate-600"><div class="font-semibold text-slate-800">${m.updatedBy}</div><div>${m.updatedAt}</div></td>
+                    <td onclick="openMineDetail('${m.id}')" class="p-3 cursor-pointer"><div class="font-bold text-blue-700 hover:underline">${m.name}</div><div class="text-xs text-slate-500">${m.location} · ${m.area} ha</div></td>
+                    <td class="p-3 font-medium">${m.mineral}<div class="text-xs text-slate-400">${m.method}</div></td>
+                    <td class="p-3"><div class="font-semibold text-slate-800">${m.company}</div><div class="text-xs text-slate-500">${m.licenseNo}</div></td>
+                    <td class="p-3 whitespace-nowrap font-semibold ${expWarn ? 'text-rose-600' : 'text-slate-700'}">${fmtDate(m.expiryDate)}${expWarn ? `<div class="text-xs font-bold text-amber-700">${uiIcon('alert','w-3 h-3')} Cần rà soát</div>` : ''}</td>
+                    <td class="p-3 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-xs font-semibold ${m.status==='Đang hoạt động'?'bg-emerald-100 text-emerald-800':m.status==='Giấy phép hết hạn'?'bg-rose-100 text-rose-700':'bg-slate-200 text-slate-700'}">${m.status}</span></td>
+                    <td class="p-3 whitespace-nowrap text-xs text-slate-600"><div class="font-semibold text-slate-800">${m.updatedBy}</div><div>${m.updatedAt}</div></td>
                     <td class="p-3 text-right whitespace-nowrap space-x-1">
                       <button onclick="openMineDetail('${m.id}')" class="px-2.5 py-1 rounded-lg border border-slate-200 hover:bg-slate-100 font-semibold text-slate-700">Chi tiết</button>
                       ${isTPOrDelegated() && expWarn ? `<button onclick="createReviewTaskFromMine('${m.id}')" class="px-2.5 py-1 rounded-lg bg-amber-500 hover:bg-amber-600 text-white font-semibold">+ NV rà soát</button>` : ''}
@@ -2723,17 +2761,17 @@
               <div class="flex items-center justify-between">
                 <div class="flex items-center gap-2.5">
                   <div class="w-8 h-8 rounded-full text-white text-xs font-bold flex items-center justify-center" style="background:${r.u.color}">${r.u.short}</div>
-                  <div><div class="font-bold text-slate-900">${r.u.name}</div><div class="text-[11px] text-slate-400">${r.u.title}</div></div>
+                  <div><div class="font-bold text-slate-900">${r.u.name}</div><div class="text-xs text-slate-400">${r.u.title}</div></div>
                 </div>
                 <span class="font-bold text-amber-500 text-sm">${r.stars} ${uiIcon('star','w-3.5 h-3.5')}</span>
               </div>
               <div class="grid grid-cols-3 gap-2 text-center bg-slate-50 rounded-xl p-2">
-                <div><div class="text-[10px] text-slate-500">Giao</div><div class="font-bold text-slate-800">${r.assigned}</div></div>
-                <div><div class="text-[10px] text-slate-500">Hoàn thành</div><div class="font-bold text-blue-700">${r.done}</div></div>
-                <div><div class="text-[10px] text-slate-500">Trả lại</div><div class="font-bold ${r.returned?'text-amber-700':'text-emerald-700'}">${r.returned}</div></div>
+                <div><div class="text-xs text-slate-500">Giao</div><div class="font-bold text-slate-800">${r.assigned}</div></div>
+                <div><div class="text-xs text-slate-500">Hoàn thành</div><div class="font-bold text-blue-700">${r.done}</div></div>
+                <div><div class="text-xs text-slate-500">Trả lại</div><div class="font-bold ${r.returned?'text-amber-700':'text-emerald-700'}">${r.returned}</div></div>
               </div>
               <div class="flex items-center gap-2">
-                <span class="text-[11px] text-slate-500 shrink-0">Đúng hạn:</span>
+                <span class="text-xs text-slate-500 shrink-0">Đúng hạn:</span>
                 <div class="flex-1 h-2 bg-slate-100 rounded-full overflow-hidden"><div class="h-full bg-emerald-500" style="width:${r.ontime}%"></div></div>
                 <span class="font-bold text-emerald-700">${r.ontime}%</span>
               </div>
@@ -2750,7 +2788,7 @@
             <tbody class="divide-y divide-slate-100">
               ${evalData.map(r => `
                 <tr class="hover:bg-slate-50">
-                  <td class="p-3 flex items-center gap-2.5"><div class="w-7 h-7 rounded-full text-white text-[11px] font-bold flex items-center justify-center" style="background:${r.u.color}">${r.u.short}</div><div><div class="font-bold text-slate-900">${r.u.name}</div><div class="text-[11px] text-slate-400">${r.u.title}</div></div></td>
+                  <td class="p-3 flex items-center gap-2.5"><div class="w-7 h-7 rounded-full text-white text-xs font-bold flex items-center justify-center" style="background:${r.u.color}">${r.u.short}</div><div><div class="font-bold text-slate-900">${r.u.name}</div><div class="text-xs text-slate-400">${r.u.title}</div></div></td>
                   <td class="p-3 text-center font-semibold">${r.assigned}</td>
                   <td class="p-3 text-center font-bold text-blue-700">${r.done}</td>
                   <td class="p-3"><div class="flex items-center gap-2"><div class="w-24 h-2 bg-slate-100 rounded-full overflow-hidden"><div class="h-full bg-emerald-500" style="width:${r.ontime}%"></div></div><span class="font-bold text-emerald-700">${r.ontime}%</span></div></td>
@@ -2848,9 +2886,9 @@
               <div class="min-w-0"><div class="font-bold text-slate-900 text-sm truncate">${me.name}</div><div class="text-slate-500 truncate">${me.email}</div></div>
             </div>
             <div class="p-3.5 rounded-xl bg-blue-50 border border-blue-200 space-y-1.5">
-              <div class="flex items-center justify-between font-bold text-blue-900"><span>${uiIcon('chat')} Zalo cá nhân (ZBS)</span><span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700 text-[11px]">${uiIcon('check')} Đã xác thực</span></div>
+              <div class="flex items-center justify-between font-bold text-blue-900"><span>${uiIcon('chat')} Zalo cá nhân (ZBS)</span><span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700 text-xs">${uiIcon('check')} Đã xác thực</span></div>
               <div class="text-slate-700">SĐT Zalo: <strong>${me.phone}</strong></div>
-              <div class="text-[11px] text-slate-500">Không gửi từ 21h00–06h30 trừ việc Khẩn.</div>
+              <div class="text-xs text-slate-500">Không gửi từ 21h00–06h30 trừ việc Khẩn.</div>
             </div>
             <div class="space-y-2 pt-2 border-t border-slate-100">
               <div class="font-bold text-slate-800">Đổi mật khẩu</div>
@@ -2897,7 +2935,7 @@
           ${state.adminTab === 'users' ? `
             <div class="space-y-2.5 md:hidden">
               ${USERS.map(u => `<div class="p-3 rounded-xl border border-slate-200 flex items-center justify-between gap-2 text-xs">
-                <div class="min-w-0"><div class="font-bold text-slate-900 truncate">${u.name}</div><div class="text-[11px] text-slate-500 truncate">${u.title}</div></div>
+                <div class="min-w-0"><div class="font-bold text-slate-900 truncate">${u.name}</div><div class="text-xs text-slate-500 truncate">${u.title}</div></div>
                 <button onclick="showToast('Đã gửi mật khẩu tạm tới ${u.email}', 'info')" class="px-2.5 py-1.5 rounded-lg bg-blue-50 text-blue-700 font-semibold shrink-0">Cấp MK</button>
               </div>`).join('')}
             </div>
@@ -2905,7 +2943,7 @@
               <table class="w-full text-xs text-left">
                 <thead class="bg-slate-50 border-b border-slate-200 font-semibold text-slate-600"><tr><th class="p-2.5">Họ tên</th><th class="p-2.5">Chức danh</th><th class="p-2.5">Email</th><th class="p-2.5">Zalo</th><th class="p-2.5 text-right">Thao tác</th></tr></thead>
                 <tbody class="divide-y divide-slate-100">
-                  ${USERS.map(u => `<tr><td class="p-2.5 font-bold text-slate-800">${u.name}</td><td class="p-2.5 text-slate-600">${u.title}</td><td class="p-2.5 font-mono text-[11px]">${u.email}</td><td class="p-2.5">${u.zaloVerified ? `<span class="text-emerald-600 font-semibold inline-flex items-center gap-1">${uiIcon('check')} Đã xác thực</span>` : '<span class="text-amber-600">Chưa</span>'}</td><td class="p-2.5 text-right"><button onclick="showToast('Đã gửi mật khẩu tạm tới ${u.email}', 'info')" class="text-blue-600 hover:underline font-semibold">Cấp lại MK</button></td></tr>`).join('')}
+                  ${USERS.map(u => `<tr><td class="p-2.5 font-bold text-slate-800">${u.name}</td><td class="p-2.5 text-slate-600">${u.title}</td><td class="p-2.5 font-mono text-xs">${u.email}</td><td class="p-2.5">${u.zaloVerified ? `<span class="text-emerald-600 font-semibold inline-flex items-center gap-1">${uiIcon('check')} Đã xác thực</span>` : '<span class="text-amber-600">Chưa</span>'}</td><td class="p-2.5 text-right"><button onclick="showToast('Đã gửi mật khẩu tạm tới ${u.email}', 'info')" class="text-blue-600 hover:underline font-semibold">Cấp lại MK</button></td></tr>`).join('')}
                 </tbody>
               </table>
             </div>
@@ -2983,7 +3021,7 @@
                 </div>
                 <div class="flex flex-wrap gap-1.5">
                   ${proc.steps.map((s, idx) => `
-                    <div class="px-2.5 py-1.5 rounded-xl border text-[11px] font-semibold ${idx < t.stepIndex ? 'bg-emerald-50 border-emerald-200 text-emerald-700' : idx === t.stepIndex ? 'bg-blue-600 border-blue-600 text-white' : 'bg-white border-slate-200 text-slate-400'}">
+                    <div class="px-2.5 py-1.5 rounded-xl border text-xs font-semibold ${idx < t.stepIndex ? 'bg-emerald-50 border-emerald-200 text-emerald-700' : idx === t.stepIndex ? 'bg-blue-600 border-blue-600 text-white' : 'bg-white border-slate-200 text-slate-400'}">
                       ${idx < t.stepIndex ? uiIcon('check','w-3 h-3') + ' ' : `${idx+1}. `}${s.name}
                     </div>
                   `).join('')}
@@ -3028,7 +3066,7 @@
                 <button onclick="addTaskComment('${t.id}')" class="px-4 py-2.5 rounded-xl bg-blue-600 text-white font-semibold shrink-0">${state.role==='lds' ? 'Chỉ đạo' : 'Gửi'}</button>
               </div>
               <div class="space-y-2 pt-1">
-                ${t.logs.map(l => `<div class="p-2.5 rounded-xl bg-slate-50 border border-slate-100"><div class="flex justify-between text-[11px] gap-2"><strong class="text-slate-800">${l.by}</strong><span class="text-slate-400 shrink-0">${l.at}</span></div><div class="text-slate-700 mt-0.5">${l.text}</div></div>`).join('')}
+                ${t.logs.map(l => `<div class="p-2.5 rounded-xl bg-slate-50 border border-slate-100"><div class="flex justify-between text-xs gap-2"><strong class="text-slate-800">${l.by}</strong><span class="text-slate-400 shrink-0">${l.at}</span></div><div class="text-slate-700 mt-0.5">${l.text}</div></div>`).join('')}
               </div>
             </div>
           </div>
