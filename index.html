@@ -668,26 +668,26 @@
     const TODAY = '2026-12-10';
 
     const USERS = [
-      { id: 'u1', name: 'Nguyễn Văn Minh', short: 'NM', role: 'tp', title: 'Trưởng phòng', email: 'minhnv@sct.thanhhoa.gov.vn', phone: '0912345001', zaloVerified: true, color: '#2563EB', status: 'Online' },
-      { id: 'u2', name: 'Trần Thị Lan', short: 'TL', role: 'pp', title: 'Phó phòng (Cấp phép & Đấu giá)', email: 'lantt@sct.thanhhoa.gov.vn', phone: '0912345002', zaloVerified: true, color: '#7C3AED', status: 'Online' },
-      { id: 'u3', name: 'Vũ Quốc Tuấn', short: 'VT', role: 'pp', title: 'Phó phòng (Tài chính & Kiểm tra)', email: 'tuanvq@sct.thanhhoa.gov.vn', phone: '0912345003', zaloVerified: true, color: '#0891B2', status: 'Đang họp' },
-      { id: 'u4', name: 'Lê Hoàng Nam', short: 'LN', role: 'tt', title: 'Tổ trưởng Tổ Cấp phép', email: 'namlh@sct.thanhhoa.gov.vn', phone: '0912345004', zaloVerified: true, color: '#059669', status: 'Online', team: 't1' },
-      { id: 'u5', name: 'Phạm Minh Tuấn', short: 'PT', role: 'cv', title: 'Chuyên viên chính', email: 'tuanpm@sct.thanhhoa.gov.vn', phone: '0912345005', zaloVerified: true, color: '#D97706', status: 'Online', team: 't1' },
-      { id: 'u6', name: 'Nguyễn Thị Hương', short: 'NH', role: 'cv', title: 'Chuyên viên', email: 'huongnt@sct.thanhhoa.gov.vn', phone: '0912345006', zaloVerified: true, color: '#DB2777', status: 'Thực địa', team: 't1' },
-      { id: 'u7', name: 'Hoàng Văn Đức', short: 'HD', role: 'tt', title: 'Tổ trưởng Tổ Tài chính KS', email: 'duchv@sct.thanhhoa.gov.vn', phone: '0912345007', zaloVerified: true, color: '#4F46E5', status: 'Online', team: 't2' },
-      { id: 'u8', name: 'Bùi Thị Mai', short: 'BM', role: 'cv', title: 'Chuyên viên', email: 'maibt@sct.thanhhoa.gov.vn', phone: '0912345008', zaloVerified: false, color: '#EA580C', status: 'Online', team: 't2' },
-      { id: 'u9', name: 'Đặng Xuân Hùng', short: 'DH', role: 'tt', title: 'Tổ trưởng Tổ Kiểm tra – Xử lý', email: 'hungdx@sct.thanhhoa.gov.vn', phone: '0912345009', zaloVerified: true, color: '#0D9488', status: 'Thực địa', team: 't3' },
-      { id: 'u10', name: 'Trịnh Văn Kiên', short: 'TK', role: 'cv', title: 'Chuyên viên', email: 'kientv@sct.thanhhoa.gov.vn', phone: '0912345010', zaloVerified: true, color: '#6366F1', status: 'Online', team: 't3' },
-      { id: 'u11', name: 'Lê Thị Thu Hà', short: 'LH', role: 'cv', title: 'Chuyên viên', email: 'haltt@sct.thanhhoa.gov.vn', phone: '0912345011', zaloVerified: true, color: '#EC4899', status: 'Online', team: 't4' },
-      { id: 'u12', name: 'Nguyễn Đức Anh', short: 'NA', role: 'cv', title: 'Chuyên viên', email: 'anhnd@sct.thanhhoa.gov.vn', phone: '0912345012', zaloVerified: true, color: '#16A34A', status: 'Nghỉ phép', team: 't4' },
-      { id: 'lds1', name: 'Đỗ Quang Hùng', short: 'QH', role: 'lds', title: 'Phó Giám đốc Sở Công Thương', email: 'hungdq@sct.thanhhoa.gov.vn', phone: '0912345099', zaloVerified: true, color: '#1E3A8A', status: 'Online' }
+      { id: 'u1', name: 'Nguyễn Văn Minh', short: 'NM', role: 'tp', title: 'Trưởng phòng', officialTitle: 'Trưởng phòng', email: 'minhnv@sct.thanhhoa.gov.vn', phone: '0912345001', zaloVerified: true, color: '#2563EB', status: 'Online' },
+      { id: 'u2', name: 'Trần Thị Lan', short: 'TL', role: 'pp', title: 'Phó trưởng phòng', officialTitle: 'Phó trưởng phòng', email: 'lantt@sct.thanhhoa.gov.vn', phone: '0912345002', zaloVerified: true, color: '#7C3AED', status: 'Online' },
+      { id: 'u3', name: 'Vũ Quốc Tuấn', short: 'VT', role: 'pp', title: 'Phó trưởng phòng', officialTitle: 'Phó trưởng phòng', email: 'tuanvq@sct.thanhhoa.gov.vn', phone: '0912345003', zaloVerified: true, color: '#0891B2', status: 'Đang họp' },
+      { id: 'u4', name: 'Lê Hoàng Nam', short: 'LN', role: 'tt', title: 'Tổ trưởng Tổ Cấp phép', officialTitle: 'Chuyên viên', email: 'namlh@sct.thanhhoa.gov.vn', phone: '0912345004', zaloVerified: true, color: '#059669', status: 'Online', team: 't1' },
+      { id: 'u5', name: 'Phạm Minh Tuấn', short: 'PT', role: 'cv', title: 'Chuyên viên', officialTitle: 'Chuyên viên', email: 'tuanpm@sct.thanhhoa.gov.vn', phone: '0912345005', zaloVerified: true, color: '#D97706', status: 'Online', team: 't1' },
+      { id: 'u6', name: 'Nguyễn Thị Hương', short: 'NH', role: 'cv', title: 'Chuyên viên', officialTitle: 'Chuyên viên', email: 'huongnt@sct.thanhhoa.gov.vn', phone: '0912345006', zaloVerified: true, color: '#DB2777', status: 'Thực địa', team: 't1' },
+      { id: 'u7', name: 'Hoàng Văn Đức', short: 'HD', role: 'tt', title: 'Tổ trưởng Tổ Tài chính KS', officialTitle: 'Chuyên viên', email: 'duchv@sct.thanhhoa.gov.vn', phone: '0912345007', zaloVerified: true, color: '#4F46E5', status: 'Online', team: 't2' },
+      { id: 'u8', name: 'Bùi Thị Mai', short: 'BM', role: 'cv', title: 'Chuyên viên', officialTitle: 'Chuyên viên', email: 'maibt@sct.thanhhoa.gov.vn', phone: '0912345008', zaloVerified: false, color: '#EA580C', status: 'Online', team: 't2' },
+      { id: 'u9', name: 'Đặng Xuân Hùng', short: 'DH', role: 'tt', title: 'Tổ trưởng Tổ Kiểm tra – Xử lý', officialTitle: 'Chuyên viên', email: 'hungdx@sct.thanhhoa.gov.vn', phone: '0912345009', zaloVerified: true, color: '#0D9488', status: 'Thực địa', team: 't3' },
+      { id: 'u10', name: 'Trịnh Văn Kiên', short: 'TK', role: 'cv', title: 'Chuyên viên', officialTitle: 'Chuyên viên', email: 'kientv@sct.thanhhoa.gov.vn', phone: '0912345010', zaloVerified: true, color: '#6366F1', status: 'Online', team: 't3' },
+      { id: 'u11', name: 'Lê Thị Thu Hà', short: 'LH', role: 'cv', title: 'Chuyên viên', officialTitle: 'Chuyên viên', email: 'haltt@sct.thanhhoa.gov.vn', phone: '0912345011', zaloVerified: true, color: '#EC4899', status: 'Online', team: 't4' },
+      { id: 'u12', name: 'Nguyễn Đức Anh', short: 'NA', role: 'cv', title: 'Chuyên viên', officialTitle: 'Chuyên viên', email: 'anhnd@sct.thanhhoa.gov.vn', phone: '0912345012', zaloVerified: true, color: '#16A34A', status: 'Nghỉ phép', team: 't4' },
+      { id: 'lds1', name: 'Đỗ Quang Hùng', short: 'QH', role: 'lds', title: 'Phó Giám đốc Sở Công Thương', officialTitle: 'Lãnh đạo Sở', email: 'hungdq@sct.thanhhoa.gov.vn', phone: '0912345099', zaloVerified: true, color: '#1E3A8A', status: 'Online' }
     ];
 
-    const TEAMS = [
-      { id: 't1', name: 'Tổ Cấp phép', type: 'Thường xuyên', leaderId: 'u4', ppId: 'u2', members: ['u4', 'u5', 'u6'], progress: 78, color: '#3B82F6', bg: '#EFF6FF' },
-      { id: 't2', name: 'Tổ Tài chính khoáng sản', type: 'Thường xuyên', leaderId: 'u7', ppId: 'u3', members: ['u7', 'u8'], progress: 65, color: '#8B5CF6', bg: '#F5F3FF' },
-      { id: 't3', name: 'Tổ Kiểm tra – Xử lý', type: 'Thường xuyên', leaderId: 'u9', ppId: 'u3', members: ['u9', 'u10'], progress: 52, color: '#10B981', bg: '#ECFDF5' },
-      { id: 't4', name: 'Tổ Đấu giá QKT đợt 2', type: 'Theo nhiệm vụ', leaderId: 'u4', ppId: 'u2', members: ['u4', 'u5', 'u11', 'u12'], startDate: '2026-11-01', endDate: '2026-12-30', progress: 84, color: '#F59E0B', bg: '#FFFBEB',
+    let TEAMS = [
+      { id: 't1', name: 'Tổ Cấp phép', type: 'Thường xuyên', desc: 'Tiếp nhận, thẩm định hồ sơ cấp phép, gia hạn, phê duyệt trữ lượng khoáng sản.', leaderId: 'u4', ppId: 'u2', members: ['u4', 'u5', 'u6'], progress: 78, color: '#3B82F6', bg: '#EFF6FF' },
+      { id: 't2', name: 'Tổ Tài chính khoáng sản', type: 'Thường xuyên', desc: 'Tính tiền cấp quyền khai thác khoáng sản và theo dõi nghĩa vụ tài chính.', leaderId: 'u7', ppId: 'u3', members: ['u7', 'u8'], progress: 65, color: '#8B5CF6', bg: '#F5F3FF' },
+      { id: 't3', name: 'Tổ Kiểm tra – Xử lý', type: 'Thường xuyên', desc: 'Kiểm tra thực địa, xử lý vi phạm và thẩm định đề án đóng cửa mỏ.', leaderId: 'u9', ppId: 'u3', members: ['u9', 'u10'], progress: 52, color: '#10B981', bg: '#ECFDF5' },
+      { id: 't4', name: 'Tổ Đấu giá QKT đợt 2', type: 'Theo nhiệm vụ', desc: 'Chuẩn bị hồ sơ, giá khởi điểm và tổ chức đấu giá quyền khai thác 06 mỏ đợt 2/2026.', leaderId: 'u2', ppId: 'u2', members: ['u2', 'u5', 'u11', 'u12'], startDate: '2026-11-01', endDate: '2026-12-30', progress: 84, color: '#F59E0B', bg: '#FFFBEB',
         milestones: [
           { date: '2026-11-15', label: 'Chốt danh mục mỏ đấu giá' },
           { date: '2026-12-05', label: 'Phê duyệt giá khởi điểm' },
@@ -986,6 +986,51 @@
       return state.role === 'tp' || (state.role === 'pp_delegated' && DELEGATION.active);
     }
 
+    function getLeaderTeams(user = getCurrentUser()) {
+      return TEAMS.filter(tm => tm.leaderId === user.id);
+    }
+
+    function isLeaderOfTeam(team, user = getCurrentUser()) {
+      if (!team || state.role === 'lds') return false;
+      return team.leaderId === user.id;
+    }
+
+    function isAnyTeamLeader(user = getCurrentUser()) {
+      if (state.role === 'lds') return false;
+      return TEAMS.some(tm => tm.leaderId === user.id);
+    }
+
+    // Strict visibility scoping per role (Yêu cầu 1, 2, 3)
+    function getVisibleTeams() {
+      const me = getCurrentUser();
+      if (isTPOrDelegated() || state.role === 'pp' || state.role === 'lds') return TEAMS;
+      if (state.role === 'tt') return TEAMS.filter(tm => tm.leaderId === me.id || tm.members.includes(me.id));
+      // Chuyên viên: chỉ hiển thị Tổ công tác có chuyên viên là thành viên
+      return TEAMS.filter(tm => tm.members.includes(me.id));
+    }
+
+    function getVisibleTasks() {
+      const me = getCurrentUser();
+      if (isTPOrDelegated() || state.role === 'pp' || state.role === 'lds') return TASKS;
+      if (state.role === 'tt') {
+        const myTeamIds = new Set(getLeaderTeams(me).map(tm => tm.id));
+        return TASKS.filter(t => myTeamIds.has(t.teamId) || t.ownerId === me.id || t.coOwners.includes(me.id) || t.watchers.includes(me.id));
+      }
+      // Chuyên viên: chỉ hiển thị việc do chuyên viên chủ trì và phối hợp
+      return TASKS.filter(t => t.ownerId === me.id || t.coOwners.includes(me.id));
+    }
+
+    function getVisibleMembers() {
+      const me = getCurrentUser();
+      if (isTPOrDelegated() || state.role === 'pp' || state.role === 'lds') return USERS.filter(u => u.role !== 'lds');
+      if (state.role === 'tt') {
+        const ids = new Set([me.id]);
+        getLeaderTeams(me).forEach(tm => tm.members.forEach(m => ids.add(m)));
+        return USERS.filter(u => ids.has(u.id));
+      }
+      return [me];
+    }
+
     function getUser(id) {
       return USERS.find(u => u.id === id) || { name: '—', short: '?', color: '#94A3B8', title: '' };
     }
@@ -1037,15 +1082,18 @@
     // NAVIGATION & SHELL RENDERING
     // =========================================================================
     function getNavItems() {
+      const me = getCurrentUser();
+      const myLeaderTeamIds = new Set(getLeaderTeams(me).map(tm => tm.id));
       const waitTP = TASKS.filter(t => t.status === 'Chờ Trưởng phòng xác nhận').length;
-      const waitTT = TASKS.filter(t => t.status === 'Chờ Tổ trưởng xác nhận').length;
+      const waitTT = TASKS.filter(t => t.status === 'Chờ Tổ trưởng xác nhận' && myLeaderTeamIds.has(t.teamId)).length;
+      const canSeeApprovals = isTPOrDelegated() || isAnyTeamLeader(me);
       const items = [
-        { id: 'dashboard', label: state.role === 'pp' ? 'Lĩnh vực phụ trách' : state.role === 'lds' ? 'Tổng hợp phòng' : 'Bảng điều hành', shortLabel: 'Tổng quan', icon: 'home', roles: ['tp','pp','pp_delegated','tt','cv','lds'] },
-        { id: 'tasks', label: 'Danh sách nhiệm vụ', shortLabel: 'Nhiệm vụ', icon: 'list', roles: ['tp','pp','pp_delegated','tt','lds'] },
+        { id: 'dashboard', label: state.role === 'lds' ? 'Tổng hợp phòng' : 'Bảng điều hành', shortLabel: 'Tổng quan', icon: 'home', roles: ['tp','pp','pp_delegated','tt','cv','lds'] },
+        { id: 'tasks', label: state.role === 'tt' ? 'Nhiệm vụ Tổ & của tôi' : 'Danh sách nhiệm vụ', shortLabel: 'Nhiệm vụ', icon: 'list', roles: ['tp','pp','pp_delegated','tt','lds'] },
         { id: 'my_tasks', label: 'Việc của tôi', shortLabel: 'Việc tôi', icon: 'check', roles: ['tp','pp','pp_delegated','tt','cv'] },
         { id: 'tthc', label: 'Hồ sơ TTHC (Kanban)', shortLabel: 'TTHC', icon: 'kanban', roles: ['tp','pp','pp_delegated','tt','cv','lds'] },
-        { id: 'teams', label: 'Tổ công tác', shortLabel: 'Tổ CT', icon: 'users', badge: state.role === 'tt' && waitTT ? waitTT : 0, roles: ['tp','pp','pp_delegated','tt','cv','lds'] },
-        { id: 'approvals', label: 'Chờ xác nhận hoàn thành', shortLabel: 'Duyệt', icon: 'badge', badge: isTPOrDelegated() ? waitTP : (state.role === 'tt' ? waitTT : 0), roles: ['tp','pp_delegated','tt'] },
+        { id: 'teams', label: 'Tổ công tác', shortLabel: 'Tổ CT', icon: 'users', badge: !isTPOrDelegated() && waitTT ? waitTT : 0, roles: ['tp','pp','pp_delegated','tt','cv','lds'] },
+        ...(canSeeApprovals ? [{ id: 'approvals', label: isTPOrDelegated() ? 'Chờ TP xác nhận' : 'Chờ Tổ trưởng duyệt', shortLabel: 'Duyệt', icon: 'badge', badge: isTPOrDelegated() ? waitTP : waitTT, roles: ['tp','pp','pp_delegated','tt'] }] : []),
         { id: 'eoffice', label: 'Nhập từ eOffice', shortLabel: 'eOffice', icon: 'upload', roles: ['tp','pp_delegated'] },
         { id: 'schedule', label: 'Lịch công tác tuần', shortLabel: 'Lịch tuần', icon: 'calendar', roles: ['tp','pp','pp_delegated','tt','cv','lds'] },
         { id: 'mines', label: 'CSDL Mỏ khoáng sản', shortLabel: 'CSDL Mỏ', icon: 'db', roles: ['tp','pp','pp_delegated','tt','cv','lds'] },
@@ -1126,7 +1174,10 @@
       if (state.role === 'pp_delegated' && DELEGATION.active) delBanner.classList.remove('hidden');
       else delBanner.classList.add('hidden');
 
-      document.getElementById('btn-top-create').style.display = state.role === 'lds' ? 'none' : 'inline-flex';
+      const btnTopCreate = document.getElementById('btn-top-create');
+      btnTopCreate.style.display = state.role === 'lds' ? 'none' : 'inline-flex';
+      const topCreateSpan = btnTopCreate.querySelector('span:last-child');
+      if (topCreateSpan) topCreateSpan.textContent = (state.role === 'cv' || (state.role === 'pp' && !isTPOrDelegated())) ? 'Tự thêm việc' : 'Tạo nhiệm vụ';
       document.getElementById('btn-top-quick-update').style.display = state.role === 'lds' ? 'none' : '';
 
       const items = getNavItems();
@@ -1243,7 +1294,7 @@
       const box = document.getElementById(targetId);
       const term = q.trim().toLowerCase();
       if (!term) { box.classList.add('hidden'); return; }
-      const matched = TASKS.filter(t =>
+      const matched = getVisibleTasks().filter(t =>
         t.id.toLowerCase().includes(term) ||
         t.title.toLowerCase().includes(term) ||
         (t.docIn && t.docIn.toLowerCase().includes(term))
@@ -1293,7 +1344,9 @@
     // =========================================================================
     function renderDashboard() {
       const user = getCurrentUser();
-      const scopedTasks = state.role === 'pp' ? TASKS.filter(t => t.teamId === 't1' || t.teamId === 't4') : TASKS;
+      const scopedTasks = getVisibleTasks();
+      const visibleTeams = getVisibleTeams();
+      const visibleMembers = getVisibleMembers();
 
       const total = scopedTasks.length;
       const doneCount = scopedTasks.filter(t => t.status === 'Hoàn thành').length;
@@ -1308,13 +1361,21 @@
       const greetingTitle = state.role === 'lds'
         ? `Tổng hợp Phòng Địa chất & Khoáng sản`
         : state.role === 'pp'
-        ? `Lĩnh vực phụ trách – ${user.name}`
+        ? `Bảng điều hành toàn phòng – Phó trưởng phòng ${user.name}`
+        : state.role === 'tt'
+        ? `Điều hành Tổ công tác – ${user.name}`
+        : state.role === 'cv'
+        ? `Tổng quan công việc của tôi – ${user.name}`
         : `Chào buổi sáng, ${user.name}`;
 
       const greetingSub = state.role === 'lds'
         ? `Chế độ chỉ xem cho Lãnh đạo Sở · Ghi ý kiến chỉ đạo trực tiếp trên từng nhiệm vụ.`
         : state.role === 'pp'
-        ? `Phạm vi: Tổ Cấp phép & Tổ Đấu giá QKT đợt 2 · Giao việc và đôn đốc chuyên viên.`
+        ? `Xem đầy đủ thông tin toàn phòng · Thực hiện quyền Chuyên viên và quyền Tổ trưởng tại các Tổ được giao.`
+        : state.role === 'tt'
+        ? `Phạm vi hiển thị: Các nhiệm vụ thuộc Tổ phụ trách (${getLeaderTeams(user).map(t=>t.name).join(', ')}) và việc cá nhân.`
+        : state.role === 'cv'
+        ? `Phạm vi hiển thị: Chỉ các việc bạn chủ trì, phối hợp và Tổ công tác bạn tham gia.`
         : `Tổng quan hồ sơ TTHC, văn bản điều hành và các tổ công tác hôm nay (10/12/2026).`;
 
       const r = 46, circ = 2 * Math.PI * r;
@@ -1444,9 +1505,9 @@
               <div class="text-xs text-slate-500 font-medium truncate">Chờ xác nhận</div>
               <div class="flex flex-wrap items-baseline gap-1.5">
                 <span class="text-xl sm:text-2xl font-bold text-slate-900 tabular-nums">${waitCount}</span>
-                <span class="text-xs font-semibold text-purple-600 bg-purple-50 px-1.5 py-0.5 rounded-md">${TASKS.filter(t=>t.status==='Chờ Trưởng phòng xác nhận').length} chờ TP</span>
+                <span class="text-xs font-semibold text-purple-600 bg-purple-50 px-1.5 py-0.5 rounded-md">${scopedTasks.filter(t=>t.status==='Chờ Trưởng phòng xác nhận').length} chờ TP</span>
               </div>
-              <div class="text-xs text-slate-400 hidden sm:block">${TASKS.filter(t=>t.status==='Chờ Tổ trưởng xác nhận').length} chờ Tổ trưởng</div>
+              <div class="text-xs text-slate-400 hidden sm:block">${scopedTasks.filter(t=>t.status==='Chờ Tổ trưởng xác nhận').length} chờ Tổ trưởng</div>
             </div>
           </div>
         </div>
@@ -1494,7 +1555,7 @@
               <button onclick="navigate('teams')" class="text-xs font-semibold text-blue-600 hover:underline">Xem tất cả →</button>
             </div>
             <div class="space-y-3.5">
-              ${TEAMS.map(tm => `
+              ${visibleTeams.map(tm => `
                 <div onclick="state.selectedTeamId='${tm.id}'; navigate('teams')" class="flex items-center gap-3 cursor-pointer group">
                   <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0 font-bold text-xs" style="background:${tm.bg}; color:${tm.color}">
                     ${tm.name.split(' ')[1]?.slice(0,2).toUpperCase() || 'TỔ'}
@@ -1579,9 +1640,9 @@
               <button onclick="navigate('tasks')" class="text-xs font-semibold text-blue-600 hover:underline">Xem theo người →</button>
             </div>
             <div class="space-y-2">
-              ${USERS.filter(u => ['u4','u5','u6','u7','u8','u11'].includes(u.id)).map(u => {
-                const cnt = TASKS.filter(t => t.ownerId === u.id && t.status !== 'Hoàn thành').length;
-                const ov = TASKS.filter(t => t.ownerId === u.id && getTaskVisualStatus(t).key === 'overdue').length;
+              ${visibleMembers.slice(0, 6).map(u => {
+                const cnt = scopedTasks.filter(t => t.ownerId === u.id && t.status !== 'Hoàn thành').length;
+                const ov = scopedTasks.filter(t => t.ownerId === u.id && getTaskVisualStatus(t).key === 'overdue').length;
                 return `
                   <div onclick="state.selectedMemberFilter='${u.id}'; navigate('tasks')" class="flex items-center justify-between gap-2 p-2 rounded-xl hover:bg-slate-50 cursor-pointer transition">
                     <div class="flex items-center gap-2.5 min-w-0">
@@ -1681,39 +1742,59 @@
     // =========================================================================
     function renderAllTasks() {
       const f = state.taskFilters;
-      let list = TASKS.filter(t => {
-        if (state.role === 'pp' && t.teamId !== 't1' && t.teamId !== 't4') return false;
-        if (state.role === 'tt' && t.teamId !== 't1') return false;
+      const baseTasks = getVisibleTasks();
+      const visibleTeams = getVisibleTeams();
+      const members = getVisibleMembers();
+
+      // Base list before status filter (so 1-click status counts stay accurate for current member/type/team/query)
+      const preStatusList = baseTasks.filter(t => {
         if (state.selectedMemberFilter !== 'all' && t.ownerId !== state.selectedMemberFilter) return false;
         if (f.type !== 'all' && t.type !== f.type) return false;
         if (f.team !== 'all' && (f.team === 'none' ? t.teamId !== null : t.teamId !== f.team)) return false;
-        if (f.status !== 'all' && getTaskVisualStatus(t).key !== f.status) return false;
         if (f.q && !(t.id.toLowerCase().includes(f.q.toLowerCase()) || t.title.toLowerCase().includes(f.q.toLowerCase()))) return false;
         return true;
       });
 
-      const members = USERS.filter(u => u.role !== 'lds');
+      const list = preStatusList.filter(t => {
+        if (f.status !== 'all' && getTaskVisualStatus(t).key !== f.status) return false;
+        return true;
+      });
+
       const selectedMem = state.selectedMemberFilter !== 'all' ? getUser(state.selectedMemberFilter) : null;
+
+      // 1-click Status buttons in EXACT requested order
+      const statusButtons = [
+        { key: 'all', label: 'Tất cả', dot: '#64748B', activeCls: 'bg-slate-800 text-white border-slate-800', idleCls: 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50' },
+        { key: 'ontime', label: 'Trong hạn', dot: '#10B981', activeCls: 'bg-emerald-600 text-white border-emerald-600', idleCls: 'bg-emerald-50/70 text-emerald-800 border-emerald-200 hover:bg-emerald-100' },
+        { key: 'soon', label: 'Sắp hạn', dot: '#F59E0B', activeCls: 'bg-amber-500 text-white border-amber-500', idleCls: 'bg-amber-50/70 text-amber-800 border-amber-200 hover:bg-amber-100' },
+        { key: 'overdue', label: 'Quá hạn', dot: '#EF4444', activeCls: 'bg-rose-600 text-white border-rose-600', idleCls: 'bg-rose-50/70 text-rose-700 border-rose-200 hover:bg-rose-100' },
+        { key: 'paused', label: 'Tạm dừng', dot: '#6B7280', activeCls: 'bg-slate-600 text-white border-slate-600', idleCls: 'bg-slate-100 text-slate-700 border-slate-300 hover:bg-slate-200' },
+        { key: 'wait_tt', label: 'Chờ TT duyệt', dot: '#14B8A6', activeCls: 'bg-teal-600 text-white border-teal-600', idleCls: 'bg-teal-50/70 text-teal-800 border-teal-200 hover:bg-teal-100' },
+        { key: 'wait_tp', label: 'Chờ TP duyệt', dot: '#8B5CF6', activeCls: 'bg-purple-600 text-white border-purple-600', idleCls: 'bg-purple-50/70 text-purple-800 border-purple-200 hover:bg-purple-100' },
+        { key: 'done', label: 'Hoàn thành', dot: '#3B82F6', activeCls: 'bg-blue-600 text-white border-blue-600', idleCls: 'bg-blue-50/70 text-blue-700 border-blue-200 hover:bg-blue-100' }
+      ];
+
+      const canAssignOthers = isTPOrDelegated() || state.role === 'tt';
 
       return `
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div>
-            <h1 class="text-lg sm:text-xl font-bold text-slate-900">Danh sách nhiệm vụ ${state.role === 'pp' ? '(Lĩnh vực)' : state.role === 'tt' ? '(Tổ Cấp phép)' : 'toàn phòng'}</h1>
-            <p class="text-xs text-slate-500">Tô màu theo 7 trạng thái nghiệp vụ · Cột Tổ để "-" khi không thuộc Tổ</p>
+            <h1 class="text-lg sm:text-xl font-bold text-slate-900">Danh sách nhiệm vụ ${state.role === 'tt' ? '(Tổ phụ trách & của tôi)' : 'toàn phòng'}</h1>
+            <p class="text-xs text-slate-500">Tô màu theo 7 trạng thái nghiệp vụ · Chọn nhanh tình trạng bằng 1 click</p>
           </div>
           <div class="flex flex-wrap gap-2">
             <button onclick="openExportExcelModal()" class="flex-1 sm:flex-none px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold shadow-sm transition">${uiIcon('excel')} Xuất Excel</button>
-            ${state.role !== 'lds' ? `<button onclick="openCreateTaskModal()" class="flex-1 sm:flex-none px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold shadow-sm transition">+ Tạo nhiệm vụ</button>` : ''}
+            ${canAssignOthers ? `<button onclick="openCreateTaskModal()" class="flex-1 sm:flex-none px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold shadow-sm transition">+ Tạo nhiệm vụ</button>` : (state.role === 'pp' ? `<button onclick="openCreateTaskModal(true)" class="flex-1 sm:flex-none px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold shadow-sm transition">+ Tự thêm việc</button>` : '')}
           </div>
         </div>
 
         <!-- Mobile/Tablet Horizontal Member Chip Selector (< lg) -->
         <div class="lg:hidden flex gap-2 overflow-x-auto pb-1 no-scrollbar">
           <button onclick="state.selectedMemberFilter='all'; renderPage()" class="px-3 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap shrink-0 border ${state.selectedMemberFilter==='all' ? 'bg-blue-600 text-white border-blue-600' : 'bg-white text-slate-700 border-slate-200'}">
-            Tất cả (${TASKS.length})
+            Tất cả (${baseTasks.length})
           </button>
           ${members.map(m => {
-            const cnt = TASKS.filter(t => t.ownerId === m.id).length;
+            const cnt = baseTasks.filter(t => t.ownerId === m.id).length;
             return `<button onclick="state.selectedMemberFilter='${m.id}'; renderPage()" class="px-3 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap shrink-0 border flex items-center gap-1.5 ${state.selectedMemberFilter===m.id ? 'bg-blue-600 text-white border-blue-600' : 'bg-white text-slate-700 border-slate-200'}">
               <span>${m.name.split(' ').slice(-2).join(' ')}</span>
               <span class="opacity-75">(${cnt})</span>
@@ -1728,10 +1809,10 @@
             <div class="space-y-1 max-h-[540px] overflow-y-auto">
               <button onclick="state.selectedMemberFilter='all'; renderPage()" class="w-full text-left px-3 py-2 rounded-xl text-xs font-semibold flex items-center justify-between ${state.selectedMemberFilter==='all' ? 'bg-blue-50 text-blue-700' : 'text-slate-700 hover:bg-slate-50'}">
                 <span class="inline-flex items-center gap-1.5">${uiIcon('list')} Tất cả nhiệm vụ</span>
-                <span class="px-1.5 py-0.5 rounded-md bg-white text-slate-600 border border-slate-200">${TASKS.length}</span>
+                <span class="px-1.5 py-0.5 rounded-md bg-white text-slate-600 border border-slate-200">${baseTasks.length}</span>
               </button>
               ${members.map(m => {
-                const mTasks = TASKS.filter(t => t.ownerId === m.id);
+                const mTasks = baseTasks.filter(t => t.ownerId === m.id);
                 const ov = mTasks.filter(t => getTaskVisualStatus(t).key === 'overdue').length;
                 const sn = mTasks.filter(t => getTaskVisualStatus(t).key === 'soon').length;
                 const ip = mTasks.filter(t => t.status === 'Đang xử lý').length;
@@ -1765,34 +1846,39 @@
               </div>
             ` : ''}
 
-            <!-- Compact Filter Bar (Collapsible secondary filters on mobile) -->
-            <div class="bg-white rounded-2xl p-3 shadow-soft border border-slate-200/70 space-y-2.5 text-xs">
-              <div class="flex gap-2">
+            <!-- Filter Bar + 1-Click Tình trạng Buttons -->
+            <div class="bg-white rounded-2xl p-3.5 shadow-soft border border-slate-200/70 space-y-3 text-xs">
+              <div class="flex flex-col sm:flex-row gap-2">
                 <input value="${f.q}" oninput="state.taskFilters.q=this.value; renderPage()" placeholder="Tìm nhanh theo mã NV hoặc tên..." class="flex-1 min-w-0 px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none" />
-                <button onclick="state.showMobileFilters=!state.showMobileFilters; renderPage()" class="sm:hidden px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 font-semibold text-slate-700 shrink-0">
-                  ${uiIcon('filter')} Lọc
-                </button>
+                <div class="flex gap-2">
+                  <select onchange="state.taskFilters.type=this.value; renderPage()" class="flex-1 sm:flex-none px-3 py-2 rounded-xl border border-slate-200 bg-slate-50">
+                    <option value="all">Loại việc: Tất cả</option>
+                    ${['TTHC','Văn bản đến','LĐ Sở giao','UBND tỉnh giao','Nội bộ','Báo cáo định kỳ'].map(x => `<option value="${x}" ${f.type===x?'selected':''}>${x}</option>`).join('')}
+                  </select>
+                  <select onchange="state.taskFilters.team=this.value; renderPage()" class="flex-1 sm:flex-none px-3 py-2 rounded-xl border border-slate-200 bg-slate-50">
+                    <option value="all">Tổ: Tất cả</option>
+                    <option value="none" ${f.team==='none'?'selected':''}>Không thuộc Tổ (-)</option>
+                    ${visibleTeams.map(tm => `<option value="${tm.id}" ${f.team===tm.id?'selected':''}>${tm.name}</option>`).join('')}
+                  </select>
+                </div>
               </div>
-              <div class="${state.showMobileFilters ? 'grid' : 'hidden sm:flex'} grid-cols-1 sm:flex-wrap gap-2">
-                <select onchange="state.taskFilters.type=this.value; renderPage()" class="px-3 py-2 sm:py-1.5 rounded-xl border border-slate-200 bg-slate-50">
-                  <option value="all">Loại việc: Tất cả</option>
-                  ${['TTHC','Văn bản đến','LĐ Sở giao','UBND tỉnh giao','Nội bộ','Báo cáo định kỳ'].map(x => `<option value="${x}" ${f.type===x?'selected':''}>${x}</option>`).join('')}
-                </select>
-                <select onchange="state.taskFilters.team=this.value; renderPage()" class="px-3 py-2 sm:py-1.5 rounded-xl border border-slate-200 bg-slate-50">
-                  <option value="all">Tổ: Tất cả</option>
-                  <option value="none" ${f.team==='none'?'selected':''}>Không thuộc Tổ (-)</option>
-                  ${TEAMS.map(tm => `<option value="${tm.id}" ${f.team===tm.id?'selected':''}>${tm.name}</option>`).join('')}
-                </select>
-                <select onchange="state.taskFilters.status=this.value; renderPage()" class="px-3 py-2 sm:py-1.5 rounded-xl border border-slate-200 bg-slate-50">
-                  <option value="all">Tình trạng: Tất cả</option>
-                  <option value="overdue" ${f.status==='overdue'?'selected':''}>Quá hạn (Đỏ)</option>
-                  <option value="soon" ${f.status==='soon'?'selected':''}>Sắp hạn ≤3 ngày (Vàng)</option>
-                  <option value="ontime" ${f.status==='ontime'?'selected':''}>Trong hạn (Xanh lá)</option>
-                  <option value="paused" ${f.status==='paused'?'selected':''}>Tạm dừng (Xám)</option>
-                  <option value="wait_tt" ${f.status==='wait_tt'?'selected':''}>Chờ TT duyệt (Xanh ngọc)</option>
-                  <option value="wait_tp" ${f.status==='wait_tp'?'selected':''}>Chờ TP duyệt (Tím)</option>
-                  <option value="done" ${f.status==='done'?'selected':''}>Hoàn thành (Xanh dương)</option>
-                </select>
+
+              <!-- 1-Click Tình trạng Button Bar (Thứ tự: Trong hạn, Sắp hạn, Quá hạn, Tạm dừng, Chờ TT duyệt, Chờ TP duyệt, Hoàn thành) -->
+              <div class="pt-1 border-t border-slate-100">
+                <div class="text-xs font-semibold text-slate-500 mb-2">Tình trạng (chọn nhanh 1 click):</div>
+                <div class="flex flex-wrap gap-1.5">
+                  ${statusButtons.map(btn => {
+                    const cnt = btn.key === 'all' ? preStatusList.length : preStatusList.filter(t => getTaskVisualStatus(t).key === btn.key).length;
+                    const isActive = f.status === btn.key;
+                    return `
+                      <button onclick="state.taskFilters.status='${btn.key}'; renderPage()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border text-xs font-semibold transition ${isActive ? btn.activeCls + ' shadow-sm' : btn.idleCls}">
+                        <span class="w-2 h-2 rounded-full shrink-0" style="background:${isActive ? '#FFFFFF' : btn.dot}"></span>
+                        <span>${btn.label}</span>
+                        <span class="px-1.5 py-0.2 rounded-md text-xs ${isActive ? 'bg-white/20 text-white' : 'bg-black/5'}">${cnt}</span>
+                      </button>
+                    `;
+                  }).join('')}
+                </div>
               </div>
             </div>
 
@@ -1908,7 +1994,7 @@
             { id: 'owner', label: `Chủ trì (${myOwner.filter(t=>t.status!=='Hoàn thành').length})` },
             { id: 'co', label: `Phối hợp (${myCo.filter(t=>t.status!=='Hoàn thành').length})` },
             { id: 'watch', label: `Theo dõi (${myWatch.length})` },
-            ...(state.role === 'tt' ? [{ id: 'approve', label: `Chờ duyệt (${myApprove.length})` }] : []),
+            ...(isAnyTeamLeader(me) ? [{ id: 'approve', label: `Chờ TT duyệt (${myApprove.length})` }] : []),
             { id: 'done', label: `Hoàn thành (${myDone.length})` }
           ].map(tab => `
             <button onclick="state.myTasksTab='${tab.id}'; renderPage()" class="tab-pill px-3.5 py-2 rounded-xl text-xs font-semibold whitespace-nowrap shrink-0 transition ${state.myTasksTab===tab.id?'active':''}">${tab.label}</button>
@@ -1990,9 +2076,35 @@
       `;
     }
 
+    function getQuickUpdateDayStatus(t) {
+      const diff = daysDiff(t.lastUpdated); // 0 = hôm nay, -1 = hôm qua (chưa cập nhật trong ngày), <= -2 = sang ngày sau chưa cập nhật
+      if (t.lastUpdated === TODAY || diff >= 0) {
+        return {
+          rowCls: 'row-ontime',
+          borderHex: '#10B981',
+          badgeCls: 'bg-emerald-100 text-emerald-800 border-emerald-200',
+          label: 'Đã cập nhật trong ngày'
+        };
+      }
+      if (diff === -1) {
+        return {
+          rowCls: 'row-soon',
+          borderHex: '#F59E0B',
+          badgeCls: 'bg-amber-100 text-amber-800 border-amber-200',
+          label: 'Chưa cập nhật hôm nay'
+        };
+      }
+      return {
+        rowCls: 'row-overdue',
+        borderHex: '#EF4444',
+        badgeCls: 'bg-red-100 text-red-700 border-red-200',
+        label: `Quá hạn cập nhật (${Math.abs(diff)} ngày)`
+      };
+    }
+
     function renderQuickUpdate() {
       const me = getCurrentUser();
-      const activeTasks = TASKS.filter(t => (state.role === 'tp' ? t.status === 'Đang xử lý' : t.ownerId === me.id && t.status === 'Đang xử lý'));
+      const activeTasks = TASKS.filter(t => (state.role === 'tp' ? t.status === 'Đang xử lý' : (t.ownerId === me.id || t.coOwners.includes(me.id)) && t.status === 'Đang xử lý'));
       return `
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div>
@@ -2005,29 +2117,40 @@
           </div>
         </div>
 
+        <!-- 3-Color Legend for Daily Update Status -->
+        <div class="bg-white rounded-2xl p-3 shadow-soft border border-slate-200/70 flex flex-wrap items-center gap-2.5 text-xs">
+          <span class="font-semibold text-slate-600">Trạng thái cập nhật ngày ${fmtDate(TODAY)}:</span>
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200 font-semibold"><span class="w-2 h-2 rounded-full bg-emerald-500"></span>Đã cập nhật trong ngày (Xanh)</span>
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-amber-100 text-amber-800 border border-amber-200 font-semibold"><span class="w-2 h-2 rounded-full bg-amber-500"></span>Chưa cập nhật trong ngày (Vàng)</span>
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-red-100 text-red-700 border border-red-200 font-semibold"><span class="w-2 h-2 rounded-full bg-rose-500"></span>Sang ngày sau chưa cập nhật (Đỏ)</span>
+        </div>
+
         <div class="space-y-3" id="quick-update-form">
           ${activeTasks.map(t => {
-            const vs = getTaskVisualStatus(t);
+            const qus = getQuickUpdateDayStatus(t);
             return `
-              <div class="bg-white rounded-2xl p-4 shadow-soft border border-slate-200/70 space-y-3" data-task-id="${t.id}">
+              <div class="rounded-2xl p-4 shadow-soft border border-slate-200/80 space-y-3 ${qus.rowCls}" style="border-left: 4px solid ${qus.borderHex}" data-task-id="${t.id}">
                 <div class="flex flex-wrap items-center justify-between gap-2">
                   <div class="min-w-0">
                     <span class="font-bold text-blue-600 text-xs">${t.id}</span>
                     <span class="font-bold text-slate-900 text-xs sm:text-sm ml-1">${t.title}</span>
                   </div>
-                  <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold border shrink-0 ${vs.badgeCls}">Hạn ${fmtDate(t.dueDate)}</span>
+                  <div class="flex items-center gap-1.5 flex-wrap shrink-0">
+                    <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold border ${qus.badgeCls}">${qus.label}</span>
+                    <span class="px-2 py-0.5 rounded-full bg-white/80 text-slate-600 border border-slate-200 text-xs">Cập nhật gần nhất: ${fmtDate(t.lastUpdated)}</span>
+                  </div>
                 </div>
                 <div class="grid grid-cols-1 md:grid-cols-12 gap-3 items-center">
                   <div class="md:col-span-6">
-                    <label class="block text-xs font-semibold text-slate-500 mb-1">Đã làm gì hôm nay / vướng mắc gì?</label>
-                    <input type="text" class="qu-note w-full px-3 py-2.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white text-xs" placeholder="Nhập 1–2 dòng tiến độ hôm nay..." />
+                    <label class="block text-xs font-semibold text-slate-600 mb-1">Đã làm gì hôm nay / vướng mắc gì?</label>
+                    <input type="text" class="qu-note w-full px-3 py-2.5 rounded-xl border border-slate-200 bg-white focus:outline-none text-xs" placeholder="Nhập 1–2 dòng tiến độ hôm nay..." />
                   </div>
                   <div class="md:col-span-3">
-                    <label class="block text-xs font-semibold text-slate-500 mb-1">Tiến độ: <span class="qu-pct-label font-bold text-blue-600">${t.progress}%</span></label>
+                    <label class="block text-xs font-semibold text-slate-600 mb-1">Tiến độ: <span class="qu-pct-label font-bold text-blue-600">${t.progress}%</span></label>
                     <input type="range" min="0" max="100" step="5" value="${t.progress}" oninput="this.previousElementSibling.querySelector('.qu-pct-label').textContent=this.value+'%'" class="qu-pct w-full accent-blue-600" />
                   </div>
                   <div class="md:col-span-3 flex items-center pt-1 md:pt-4">
-                    <label class="flex items-center gap-2 text-xs font-semibold text-rose-700 cursor-pointer bg-rose-50 px-3 py-2.5 rounded-xl border border-rose-200 w-full">
+                    <label class="flex items-center gap-2 text-xs font-semibold text-rose-700 cursor-pointer bg-white/80 px-3 py-2.5 rounded-xl border border-rose-200 w-full">
                       <input type="checkbox" class="qu-blocker accent-rose-600 w-4 h-4" ${t.hasBlocker ? 'checked' : ''} />
                       <span>Có vướng mắc</span>
                     </label>
@@ -2058,8 +2181,8 @@
           updated++;
         }
       });
-      showToast(`Đã lưu cập nhật cho ${updated || cards.length} nhiệm vụ!`, 'success');
-      navigate('dashboard');
+      showToast(`Đã lưu cập nhật hôm nay cho ${updated || cards.length} nhiệm vụ (chuyển sang màu xanh)!`, 'success');
+      renderPage();
     }
 
     // =========================================================================
@@ -2067,7 +2190,7 @@
     // =========================================================================
     function renderTTHCKanban() {
       const proc = TTHC_PROCEDURES.find(p => p.id === state.tthcProcFilter) || TTHC_PROCEDURES[0];
-      const procTasks = TASKS.filter(t => t.type === 'TTHC' && t.procId === proc.id);
+      const procTasks = getVisibleTasks().filter(t => t.type === 'TTHC' && t.procId === proc.id);
       const colColors = ['#F4F6FA', '#EFF6FF', '#FEF9E7', '#F5F3FF', '#ECFDF5', '#FAF5FF'];
 
       return `
@@ -2144,9 +2267,24 @@
     // 5. TỔ CÔNG TÁC (Responsive Team Tabs + Weekly + Gantt + Approve)
     // =========================================================================
     function renderTeams() {
-      const team = getTeam(state.selectedTeamId) || TEAMS[0];
-      const teamTasks = TASKS.filter(t => t.teamId === team.id);
-      const teamMembers = USERS.filter(u => team.members.includes(u.id));
+      const me = getCurrentUser();
+      const visibleTeams = getVisibleTeams();
+      if (!visibleTeams.length) {
+        return `<div class="bg-white rounded-2xl p-10 text-center text-slate-400 text-sm">Bạn hiện chưa tham gia Tổ công tác nào.</div>`;
+      }
+      let team = visibleTeams.find(tm => tm.id === state.selectedTeamId) || visibleTeams[0];
+      state.selectedTeamId = team.id;
+
+      const isLeaderHere = isLeaderOfTeam(team, me);
+      const canManageTeam = isTPOrDelegated() || isLeaderHere;
+      const canAssignInTeam = isTPOrDelegated() || isLeaderHere;
+
+      // Filter tasks inside team by visibility (CV only sees own owned/co-owned tasks!)
+      const visibleTaskIds = new Set(getVisibleTasks().map(t => t.id));
+      const teamTasks = TASKS.filter(t => t.teamId === team.id && visibleTaskIds.has(t.id));
+      const teamMembers = state.role === 'cv'
+        ? USERS.filter(u => u.id === me.id)
+        : USERS.filter(u => team.members.includes(u.id));
       const waitTT = teamTasks.filter(t => t.status === 'Chờ Tổ trưởng xác nhận');
 
       let bodyHtml = '';
@@ -2154,7 +2292,7 @@
         bodyHtml = `
           <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-3.5">
             ${teamMembers.map(m => {
-              const mTasks = teamTasks.filter(t => t.ownerId === m.id);
+              const mTasks = teamTasks.filter(t => t.ownerId === m.id || (state.role === 'cv' && t.coOwners.includes(m.id) && t.status !== 'Hoàn thành'));
               return `
                 <div class="bg-white rounded-2xl p-3.5 shadow-soft border border-slate-200/70 space-y-2.5">
                   <div class="flex items-center justify-between pb-2 border-b border-slate-100">
@@ -2176,8 +2314,8 @@
                         <div class="mt-2 flex items-center justify-between"><span class="px-1.5 py-0.5 rounded text-xs font-semibold border ${vs.badgeCls}">${vs.label}</span><span class="text-xs font-bold text-slate-600">${t.progress}%</span></div>
                       </div>
                     `;
-                  }).join('') || '<div class="text-xs text-slate-400 text-center py-5">Chưa giao việc tuần này</div>'}
-                  ${(state.role === 'tt' || isTPOrDelegated() || state.role === 'pp') ? `<button onclick="openCreateTaskModal(false, '${team.id}', '${m.id}')" class="w-full py-2 rounded-xl border border-dashed border-blue-300 text-blue-600 hover:bg-blue-50 text-xs font-semibold">+ Giao việc cho ${m.name.split(' ').pop()}</button>` : ''}
+                  }).join('') || '<div class="text-xs text-slate-400 text-center py-5">Chưa có việc tuần này</div>'}
+                  ${canAssignInTeam ? `<button onclick="openCreateTaskModal(false, '${team.id}', '${m.id}')" class="w-full py-2 rounded-xl border border-dashed border-blue-300 text-blue-600 hover:bg-blue-50 text-xs font-semibold">+ Giao việc cho ${m.name.split(' ').pop()}</button>` : ''}
                 </div>
               `;
             }).join('')}
@@ -2190,7 +2328,7 @@
               <h3 class="font-bold text-slate-900 text-sm">Sơ đồ Gantt & Mốc tiến độ – ${team.name}</h3>
               <p class="text-xs text-slate-500">Vuốt ngang trên điện thoại để xem đầy đủ dòng thời gian</p>
             </div>
-            ${team.milestones ? `
+            ${team.milestones && team.milestones.length ? `
               <div class="flex flex-wrap gap-2 p-3 rounded-xl bg-amber-50/70 border border-amber-200/70 text-xs">
                 <span class="font-bold text-amber-800">${uiIcon('flag')} Mốc chính:</span>
                 ${team.milestones.map(ms => `<span class="text-slate-700"><strong>${fmtDate(ms.date)}</strong> – ${ms.label}</span>`).join(' · ')}
@@ -2222,7 +2360,7 @@
                       </div>
                     </div>
                   `;
-                }).join('')}
+                }).join('') || '<div class="text-xs text-slate-400 text-center py-6">Chưa có nhiệm vụ trong Tổ này.</div>'}
               </div>
             </div>
           </div>
@@ -2243,10 +2381,11 @@
                     <strong>VB kết quả (eOffice):</strong> ${t.resultDocs.map(d => `${d.number} (${d.date}) – ${d.eofficeStatus}`).join('; ')}
                   </div>
                 </div>
+                ${isLeaderHere ? `
                 <div class="flex flex-col sm:flex-row md:flex-col gap-2 shrink-0">
                   <button onclick="openTTApproveModal('${t.id}')" class="px-4 py-2.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-semibold">${uiIcon('check')} Xác nhận, chuyển TP</button>
                   <button onclick="returnTask('${t.id}', 'Tổ trưởng')" class="px-4 py-2.5 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 text-xs font-semibold">${uiIcon('undo')} Trả lại CV</button>
-                </div>
+                </div>` : `<span class="text-xs text-slate-400 italic shrink-0">Chỉ Tổ trưởng ${getUser(team.leaderId).name} duyệt</span>`}
               </div>
             `).join('') || `<div class="bg-white rounded-2xl p-8 text-center text-slate-400 text-xs">Không có nhiệm vụ nào đang chờ Tổ trưởng xác nhận trong ${team.name}.</div>`}
           </div>
@@ -2261,7 +2400,7 @@
                 <div class="text-xs font-bold text-slate-900">${t.title}</div>
                 <div class="flex justify-between text-xs text-slate-600"><span>${getUser(t.ownerId).name}</span><span>Hạn: ${fmtDate(t.dueDate)}</span></div>
               </div>`;
-            }).join('')}
+            }).join('') || `<div class="bg-white rounded-2xl p-8 text-center text-slate-400 text-xs">Chưa có nhiệm vụ.</div>`}
           </div>
           <div class="hidden md:block bg-white rounded-2xl shadow-soft border border-slate-200/70 overflow-hidden">
             <table class="w-full text-xs text-left">
@@ -2272,7 +2411,7 @@
                 ${teamTasks.map(t => {
                   const vs = getTaskVisualStatus(t);
                   return `<tr onclick="openTaskDetail('${t.id}')" class="${vs.rowCls} cursor-pointer"><td class="py-3 px-3 font-bold text-blue-700">${t.id}</td><td class="py-3 px-3 font-semibold text-slate-900">${t.title}</td><td class="py-3 px-3">${getUser(t.ownerId).name}</td><td class="py-3 px-3 font-semibold">${fmtDate(t.dueDate)}</td><td class="py-3 px-3"><span class="px-2 py-0.5 rounded-full text-xs font-semibold border ${vs.badgeCls}">${vs.label}</span></td></tr>`;
-                }).join('')}
+                }).join('') || `<tr><td colspan="5" class="py-8 text-center text-slate-400">Chưa có nhiệm vụ.</td></tr>`}
               </tbody>
             </table>
           </div>
@@ -2281,16 +2420,37 @@
 
       return `
         <div class="space-y-3">
-          <div>
-            <h1 class="text-lg sm:text-xl font-bold text-slate-900">Tổ công tác (Gộp Nhóm & Dự án)</h1>
-            <p class="text-xs text-slate-500">Tổ trưởng giao việc trong Tổ và xác nhận kết quả trước khi đẩy lên Trưởng phòng</p>
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+              <h1 class="text-lg sm:text-xl font-bold text-slate-900">Tổ công tác (Gộp Nhóm & Dự án)</h1>
+              <p class="text-xs text-slate-500">${state.role === 'cv' ? 'Chỉ hiển thị các Tổ bạn tham gia và nhiệm vụ liên quan đến bạn' : 'Quản lý, điều hành nhiệm vụ theo Tổ · Tổ trưởng giao việc và xác nhận kết quả thành viên'}</p>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              ${canManageTeam ? `<button onclick="openTeamModal('${team.id}')" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 hover:bg-slate-50 text-slate-700 text-xs font-semibold shadow-sm">${uiIcon('cog')} Sửa thông tin Tổ</button>` : ''}
+              ${isTPOrDelegated() ? `<button onclick="openTeamModal(null)" class="px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold shadow-sm">+ Tạo Tổ công tác</button>` : ''}
+            </div>
           </div>
+
           <div class="flex gap-2 overflow-x-auto pb-1 no-scrollbar">
-            ${TEAMS.map(tm => `
-              <button onclick="state.selectedTeamId='${tm.id}'; renderPage()" class="px-3.5 py-2 rounded-xl text-xs font-semibold whitespace-nowrap shrink-0 transition ${tm.id===team.id ? 'bg-blue-600 text-white shadow-sm' : 'bg-white text-slate-700 border border-slate-200 hover:bg-slate-50'}">
-                ${tm.name}
+            ${visibleTeams.map(tm => `
+              <button onclick="state.selectedTeamId='${tm.id}'; renderPage()" class="px-3.5 py-2 rounded-xl text-xs font-semibold whitespace-nowrap shrink-0 transition flex items-center gap-1.5 ${tm.id===team.id ? 'bg-blue-600 text-white shadow-sm' : 'bg-white text-slate-700 border border-slate-200 hover:bg-slate-50'}">
+                <span>${tm.name}</span>
+                ${tm.leaderId === me.id ? `<span class="px-1.5 py-0.2 rounded-md text-xs ${tm.id===team.id ? 'bg-white/20 text-white' : 'bg-amber-100 text-amber-800'}">Tổ trưởng</span>` : ''}
               </button>
             `).join('')}
+          </div>
+
+          <!-- Team Info Banner -->
+          <div class="bg-white rounded-2xl p-3.5 shadow-soft border border-slate-200/70 flex flex-wrap items-center justify-between gap-2 text-xs">
+            <div class="space-y-0.5">
+              <div class="font-bold text-slate-900">${team.name} <span class="font-normal text-slate-500">· ${team.type}</span></div>
+              <div class="text-slate-500">${team.desc || 'Tổ công tác chuyên môn thuộc Phòng Địa chất và Khoáng sản.'}</div>
+            </div>
+            <div class="text-slate-600 flex flex-wrap items-center gap-3">
+              <span>Tổ trưởng: <strong class="text-slate-900">${getUser(team.leaderId).name}</strong></span>
+              <span>Thành viên: <strong>${team.members.length}</strong></span>
+              <span>Tiến độ: <strong class="text-blue-600">${team.progress}%</strong></span>
+            </div>
           </div>
         </div>
 
@@ -2299,25 +2459,124 @@
             ${[
               { id: 'weekly', label: `${uiIcon('calendar')} Theo tuần` },
               { id: 'gantt', label: `${uiIcon('chart')} Gantt & Mốc` },
-              { id: 'approve', label: `${uiIcon('check')} Chờ TT duyệt (${waitTT.length})` },
+              ...(canManageTeam ? [{ id: 'approve', label: `${uiIcon('check')} Chờ TT duyệt (${waitTT.length})` }] : []),
               { id: 'list', label: `${uiIcon('list')} Danh sách` }
             ].map(tab => `
               <button onclick="state.teamViewTab='${tab.id}'; renderPage()" class="tab-pill px-3.5 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap shrink-0 ${state.teamViewTab===tab.id?'active':''}">${tab.label}</button>
             `).join('')}
           </div>
-          <div class="text-xs text-slate-500">Tổ trưởng: <strong class="text-slate-800">${getUser(team.leaderId).name}</strong> · ${teamMembers.length} thành viên</div>
         </div>
 
         ${bodyHtml}
       `;
     }
 
+    // Modal Tạo / Chỉnh sửa Tổ công tác (Trưởng phòng tạo/sửa; Tổ trưởng sửa thông tin Tổ mình)
+    function openTeamModal(teamId = null) {
+      const isEdit = Boolean(teamId);
+      const team = isEdit ? getTeam(teamId) : { name: '', type: 'Thường xuyên', desc: '', leaderId: 'u4', members: ['u4', 'u5'], progress: 0, startDate: TODAY, endDate: '2026-12-31', milestones: [] };
+      const canChangeLeader = isTPOrDelegated();
+      const allStaff = USERS.filter(u => u.role !== 'lds');
+      openModal(`
+        <div class="bg-white rounded-t-3xl sm:rounded-3xl shadow-2xl border border-slate-200 max-w-lg w-full p-5 sm:p-6 pb-safe space-y-4 text-xs max-h-[90dvh] overflow-y-auto">
+          <div class="flex items-center justify-between">
+            <h3 class="text-base font-bold text-slate-900">${isEdit ? 'Chỉnh sửa thông tin Tổ công tác' : '+ Tạo Tổ công tác mới'}</h3>
+            <button onclick="closeModal()" class="w-8 h-8 rounded-full hover:bg-slate-100 flex items-center justify-center">${uiIcon('close')}</button>
+          </div>
+          <div>
+            <label class="block font-semibold text-slate-700 mb-1">Tên Tổ công tác *</label>
+            <input id="tm-name" type="text" value="${team.name}" placeholder="VD: Tổ Quy hoạch khoáng sản 2026" class="w-full px-3 py-2.5 rounded-xl border border-slate-200 bg-slate-50" />
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block font-semibold text-slate-700 mb-1">Loại Tổ</label>
+              <select id="tm-type" class="w-full px-3 py-2.5 rounded-xl border border-slate-200 bg-slate-50">
+                <option value="Thường xuyên" ${team.type==='Thường xuyên'?'selected':''}>Thường xuyên</option>
+                <option value="Theo nhiệm vụ" ${team.type==='Theo nhiệm vụ'?'selected':''}>Theo nhiệm vụ / đợt</option>
+              </select>
+            </div>
+            <div>
+              <label class="block font-semibold text-slate-700 mb-1">Tổ trưởng ${!canChangeLeader ? '(Chỉ TP đổi)' : ''}</label>
+              <select id="tm-leader" ${!canChangeLeader ? 'disabled' : ''} class="w-full px-3 py-2.5 rounded-xl border border-slate-200 bg-slate-50">
+                ${allStaff.map(u => `<option value="${u.id}" ${u.id===team.leaderId?'selected':''}>${u.name} (${u.officialTitle})</option>`).join('')}
+              </select>
+            </div>
+          </div>
+          <div>
+            <label class="block font-semibold text-slate-700 mb-1">Mô tả / Mục tiêu của Tổ</label>
+            <textarea id="tm-desc" rows="2" placeholder="Nhiệm vụ trọng tâm của Tổ..." class="w-full px-3 py-2.5 rounded-xl border border-slate-200 bg-slate-50">${team.desc || ''}</textarea>
+          </div>
+          ${isEdit ? `
+          <div>
+            <label class="block font-semibold text-slate-700 mb-1">Tiến độ chung của Tổ: <span id="tm-prog-val" class="text-blue-600 font-bold">${team.progress}%</span></label>
+            <input id="tm-progress" type="range" min="0" max="100" step="5" value="${team.progress}" oninput="document.getElementById('tm-prog-val').textContent=this.value+'%'" class="w-full accent-blue-600" />
+          </div>` : ''}
+          <div>
+            <label class="block font-semibold text-slate-700 mb-1.5">Thành viên Tổ</label>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 max-h-40 overflow-y-auto p-2.5 rounded-xl border border-slate-200 bg-slate-50">
+              ${allStaff.map(u => `
+                <label class="flex items-center gap-2 p-1.5 rounded-lg hover:bg-white cursor-pointer">
+                  <input type="checkbox" class="tm-mem-cb accent-blue-600 w-4 h-4" value="${u.id}" ${team.members.includes(u.id)?'checked':''} />
+                  <span>${u.name}</span>
+                </label>
+              `).join('')}
+            </div>
+          </div>
+          <div class="flex gap-2 pt-2">
+            <button onclick="closeModal()" class="flex-1 py-2.5 rounded-xl border border-slate-200 font-semibold">Hủy</button>
+            <button onclick="saveTeamModal(${isEdit ? `'${team.id}'` : 'null'})" class="flex-1 py-2.5 rounded-xl bg-blue-600 text-white font-semibold">${isEdit ? 'Lưu thay đổi' : 'Tạo Tổ công tác'}</button>
+          </div>
+        </div>
+      `);
+    }
+
+    function saveTeamModal(teamId) {
+      const name = document.getElementById('tm-name').value.trim();
+      if (!name) { showToast('Vui lòng nhập tên Tổ công tác!', 'danger'); return; }
+      const type = document.getElementById('tm-type').value;
+      const leaderId = document.getElementById('tm-leader').value;
+      const desc = document.getElementById('tm-desc').value.trim();
+      const members = Array.from(document.querySelectorAll('.tm-mem-cb:checked')).map(cb => cb.value);
+      if (!members.includes(leaderId)) members.unshift(leaderId);
+
+      if (teamId) {
+        const tm = getTeam(teamId);
+        tm.name = name;
+        tm.type = type;
+        if (isTPOrDelegated()) tm.leaderId = leaderId;
+        tm.desc = desc;
+        tm.members = members;
+        const progEl = document.getElementById('tm-progress');
+        if (progEl) tm.progress = parseInt(progEl.value, 10);
+        showToast(`Đã cập nhật thông tin ${tm.name}!`, 'success');
+      } else {
+        const newId = 't' + (TEAMS.length + 1);
+        const palette = [
+          { color: '#2563EB', bg: '#EFF6FF' },
+          { color: '#10B981', bg: '#ECFDF5' },
+          { color: '#8B5CF6', bg: '#F5F3FF' },
+          { color: '#F59E0B', bg: '#FFFBEB' }
+        ][TEAMS.length % 4];
+        TEAMS.push({
+          id: newId, name, type, desc, leaderId, ppId: 'u2', members, progress: 0,
+          color: palette.color, bg: palette.bg, startDate: TODAY, endDate: '2026-12-31', milestones: []
+        });
+        state.selectedTeamId = newId;
+        showToast(`Đã tạo mới ${name} (Tổ trưởng: ${getUser(leaderId).name})!`, 'success');
+      }
+      closeModal();
+      renderShell();
+      renderPage();
+    }
+
     // =========================================================================
     // 6. CHỜ XÁC NHẬN HOÀN THÀNH
     // =========================================================================
     function renderApprovals() {
+      const me = getCurrentUser();
+      const myLeaderTeamIds = new Set(getLeaderTeams(me).map(tm => tm.id));
       const waitTP = TASKS.filter(t => t.status === 'Chờ Trưởng phòng xác nhận');
-      const waitTT = TASKS.filter(t => t.status === 'Chờ Tổ trưởng xác nhận');
+      const waitTT = TASKS.filter(t => t.status === 'Chờ Tổ trưởng xác nhận' && myLeaderTeamIds.has(t.teamId));
       const isTP = isTPOrDelegated();
       const list = isTP ? waitTP : waitTT;
 
@@ -2727,7 +2986,10 @@
     // 10. BÁO CÁO & ĐÁNH GIÁ (Mobile Cards + PC Table)
     // =========================================================================
     function renderReports() {
-      const evalData = [
+      const allEvalData = [
+        { u: getUser('u1'), assigned: 42, done: 42, ontime: 100.0, returned: 0, stars: 5.0 },
+        { u: getUser('u2'), assigned: 35, done: 34, ontime: 97.1, returned: 0, stars: 4.9 },
+        { u: getUser('u3'), assigned: 30, done: 29, ontime: 96.7, returned: 0, stars: 4.8 },
         { u: getUser('u4'), assigned: 32, done: 31, ontime: 96.8, returned: 0, stars: 4.9 },
         { u: getUser('u5'), assigned: 36, done: 33, ontime: 93.9, returned: 1, stars: 4.7 },
         { u: getUser('u6'), assigned: 28, done: 27, ontime: 96.3, returned: 0, stars: 4.8 },
@@ -2736,6 +2998,8 @@
         { u: getUser('u9'), assigned: 22, done: 21, ontime: 95.2, returned: 0, stars: 4.8 },
         { u: getUser('u11'), assigned: 25, done: 23, ontime: 91.3, returned: 1, stars: 4.6 }
       ];
+      const visMemIds = new Set(getVisibleMembers().map(m => m.id));
+      const evalData = allEvalData.filter(r => visMemIds.has(r.u.id));
 
       return `
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
@@ -2761,7 +3025,7 @@
               <div class="flex items-center justify-between">
                 <div class="flex items-center gap-2.5">
                   <div class="w-8 h-8 rounded-full text-white text-xs font-bold flex items-center justify-center" style="background:${r.u.color}">${r.u.short}</div>
-                  <div><div class="font-bold text-slate-900">${r.u.name}</div><div class="text-xs text-slate-400">${r.u.title}</div></div>
+                  <div><div class="font-bold text-slate-900">${r.u.name}</div><div class="text-xs text-slate-400">${r.u.officialTitle}</div></div>
                 </div>
                 <span class="font-bold text-amber-500 text-sm">${r.stars} ${uiIcon('star','w-3.5 h-3.5')}</span>
               </div>
@@ -2783,12 +3047,12 @@
         <div class="hidden md:block bg-white rounded-2xl shadow-soft border border-slate-200/70 overflow-x-auto">
           <table class="w-full text-xs text-left min-w-[680px]">
             <thead class="bg-slate-50 border-b border-slate-200 text-slate-600 font-semibold">
-              <tr><th class="p-3">Chuyên viên</th><th class="p-3 text-center">Được giao</th><th class="p-3 text-center">Hoàn thành</th><th class="p-3">Tỷ lệ đúng hạn</th><th class="p-3 text-center">Trả lại</th><th class="p-3 text-center">Chất lượng TB</th></tr>
+              <tr><th class="p-3">Cán bộ / Chức danh</th><th class="p-3 text-center">Được giao</th><th class="p-3 text-center">Hoàn thành</th><th class="p-3">Tỷ lệ đúng hạn</th><th class="p-3 text-center">Trả lại</th><th class="p-3 text-center">Chất lượng TB</th></tr>
             </thead>
             <tbody class="divide-y divide-slate-100">
               ${evalData.map(r => `
                 <tr class="hover:bg-slate-50">
-                  <td class="p-3 flex items-center gap-2.5"><div class="w-7 h-7 rounded-full text-white text-xs font-bold flex items-center justify-center" style="background:${r.u.color}">${r.u.short}</div><div><div class="font-bold text-slate-900">${r.u.name}</div><div class="text-xs text-slate-400">${r.u.title}</div></div></td>
+                  <td class="p-3 flex items-center gap-2.5"><div class="w-7 h-7 rounded-full text-white text-xs font-bold flex items-center justify-center" style="background:${r.u.color}">${r.u.short}</div><div><div class="font-bold text-slate-900">${r.u.name}</div><div class="text-xs text-slate-400">${r.u.officialTitle}</div></div></td>
                   <td class="p-3 text-center font-semibold">${r.assigned}</td>
                   <td class="p-3 text-center font-bold text-blue-700">${r.done}</td>
                   <td class="p-3"><div class="flex items-center gap-2"><div class="w-24 h-2 bg-slate-100 rounded-full overflow-hidden"><div class="h-full bg-emerald-500" style="width:${r.ontime}%"></div></div><span class="font-bold text-emerald-700">${r.ontime}%</span></div></td>
@@ -3077,7 +3341,7 @@
             </div>
             <div class="flex flex-wrap gap-2">
               ${t.status === 'Đang xử lý' && (isOwner || isTPOrDelegated()) ? `<button onclick="openReportCompleteModal('${t.id}')" class="px-3.5 py-2 rounded-xl bg-emerald-600 text-white font-semibold shadow-sm">${uiIcon('check')} Báo cáo xong</button>` : ''}
-              ${t.status === 'Chờ Tổ trưởng xác nhận' && state.role === 'tt' ? `<button onclick="openTTApproveModal('${t.id}')" class="px-3.5 py-2 rounded-xl bg-teal-600 text-white font-semibold">${uiIcon('check')} TT xác nhận</button>` : ''}
+              ${t.status === 'Chờ Tổ trưởng xác nhận' && isLeaderOfTeam(getTeam(t.teamId), me) ? `<button onclick="openTTApproveModal('${t.id}')" class="px-3.5 py-2 rounded-xl bg-teal-600 text-white font-semibold">${uiIcon('check')} TT xác nhận</button>` : ''}
               ${t.status === 'Chờ Trưởng phòng xác nhận' && isTPOrDelegated() ? `<button onclick="openTPApproveModal('${t.id}')" class="px-3.5 py-2 rounded-xl bg-purple-600 text-white font-semibold">${uiIcon('star')} TP xác nhận</button>` : ''}
               <button onclick="closeModal()" class="px-3.5 py-2 rounded-xl border border-slate-200 bg-white text-slate-700 font-semibold">Đóng</button>
             </div>
@@ -3255,7 +3519,9 @@
 
     function openCreateTaskModal(isSelf = false, presetTeam = '', presetOwner = '') {
       const me = getCurrentUser();
-      const forceSelf = isSelf || state.role === 'cv';
+      const presetTmObj = presetTeam ? getTeam(presetTeam) : null;
+      const isAssigningAsLeader = presetTmObj && isLeaderOfTeam(presetTmObj, me);
+      const forceSelf = isSelf || state.role === 'cv' || (state.role === 'pp' && !isTPOrDelegated() && !isAssigningAsLeader);
       openModal(`
         <div class="bg-white rounded-t-3xl sm:rounded-3xl shadow-2xl border border-slate-200 max-w-lg w-full p-5 sm:p-6 pb-safe space-y-4 text-xs">
           <h3 class="text-base font-bold text-slate-900">${forceSelf ? '+ Tự thêm nhiệm vụ cho tôi' : '+ Tạo & Giao nhiệm vụ mới'}</h3>
