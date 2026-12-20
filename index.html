@@ -416,6 +416,62 @@
       background-color: #1B222C;
       border-color: #283240;
     }
+
+    /* =====================================================================
+       COLLAPSIBLE VERTICAL MENUS (Icon-Rail Mode on Tablet md+ & PC)
+       ===================================================================== */
+    #sidebar {
+      transition: width 0.2s ease, transform 0.2s ease;
+    }
+    @media (min-width: 768px) {
+      #sidebar.sidebar-collapsed {
+        width: 72px !important;
+      }
+      #sidebar.sidebar-collapsed .sb-hide {
+        display: none !important;
+      }
+      #sidebar.sidebar-collapsed .sb-brand-wrap {
+        justify-content: center !important;
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+      }
+      #sidebar.sidebar-collapsed .sb-collapse-row {
+        justify-content: center !important;
+      }
+      #sidebar.sidebar-collapsed #sidebar-nav {
+        padding-left: 8px !important;
+        padding-right: 8px !important;
+      }
+      #sidebar.sidebar-collapsed .sidebar-item {
+        justify-content: center !important;
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+        position: relative;
+      }
+      #sidebar.sidebar-collapsed .sidebar-item .sb-badge {
+        position: absolute;
+        top: 4px;
+        right: 6px;
+        min-width: 16px;
+        height: 16px;
+        padding: 0 4px;
+        font-size: 10px !important;
+        line-height: 16px !important;
+      }
+      #sidebar.sidebar-collapsed .sb-theme-expanded,
+      #sidebar.sidebar-collapsed .sb-role-expanded {
+        display: none !important;
+      }
+      #sidebar.sidebar-collapsed .sb-theme-mini,
+      #sidebar.sidebar-collapsed .sb-role-mini {
+        display: flex !important;
+      }
+    }
+    /* Responsive Table Defaults: crisp spacing, proportional balance */
+    .qlcv-table th, .qlcv-table td {
+      vertical-align: middle;
+    }
+
   </style>
 </head>
 <body class="min-h-screen flex flex-col">
@@ -504,33 +560,45 @@
 
   <!-- MAIN APP SHELL -->
   <div class="flex flex-1 min-h-screen w-full">
-    <!-- Mobile/Tablet Sidebar Backdrop -->
-    <div id="sidebar-backdrop" onclick="toggleMobileSidebar(false)" class="hidden fixed inset-0 bg-slate-900/45 backdrop-blur-[1px] z-40 lg:hidden"></div>
+    <!-- Mobile Sidebar Backdrop (< md) -->
+    <div id="sidebar-backdrop" onclick="toggleMobileSidebar(false)" class="hidden fixed inset-0 bg-slate-900/45 backdrop-blur-[1px] z-40 md:hidden"></div>
 
-    <!-- LEFT SIDEBAR (Sticky on PC lg+, Slide-over Drawer on Mobile/Tablet) -->
-    <aside id="sidebar" class="fixed lg:sticky top-0 left-0 z-50 h-[100dvh] w-[264px] lg:w-[252px] shrink-0 bg-white border-r border-slate-200/80 flex flex-col justify-between transition-transform duration-200 ease-out -translate-x-full lg:translate-x-0 shadow-2xl lg:shadow-none">
+    <!-- LEFT SIDEBAR (Sticky Collapsible Icon-Rail on Tablet md+ & PC, Drawer on Mobile < md) -->
+    <aside id="sidebar" class="fixed md:sticky top-0 left-0 z-50 h-[100dvh] w-[264px] md:w-[248px] shrink-0 bg-white border-r border-slate-200/80 flex flex-col justify-between -translate-x-full md:translate-x-0 shadow-2xl md:shadow-none">
       <div class="flex flex-col min-h-0 flex-1">
-        <!-- Brand -->
-        <div class="h-16 px-4 sm:px-5 flex items-center justify-between border-b border-slate-100 shrink-0">
-          <div class="flex items-center gap-2.5 cursor-pointer" onclick="navigate('dashboard')">
+        <!-- Brand + Collapse Toggle Button -->
+        <div class="sb-brand-wrap h-16 px-3.5 flex items-center justify-between gap-2 border-b border-slate-100 shrink-0">
+          <div class="flex items-center gap-2.5 cursor-pointer min-w-0" onclick="navigate('dashboard')" data-tooltip="QLCV ĐCKS – Sở Công Thương Thanh Hóa">
             <div class="brand-badge w-9 h-9 rounded-xl bg-blue-600 flex items-center justify-center text-white shadow-sm shrink-0">
               <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0112 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 01-3.296-1.043 3.745 3.745 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.746 3.746 0 013.296-1.043A3.746 3.746 0 0112 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 013.296 1.043 3.746 3.746 0 011.043 3.296A3.745 3.745 0 0121 12z"/></svg>
             </div>
-            <div>
-              <div class="font-bold text-[15px] text-slate-900 leading-tight">QLCV ĐCKS</div>
-              <div class="text-xs text-slate-500 font-medium">Sở Công Thương TH</div>
+            <div class="sb-hide min-w-0">
+              <div class="font-bold text-[15px] text-slate-900 leading-tight truncate">QLCV ĐCKS</div>
+              <div class="text-xs text-slate-500 font-medium truncate">Sở Công Thương TH</div>
             </div>
           </div>
-          <button onclick="toggleMobileSidebar(false)" class="lg:hidden w-8 h-8 rounded-xl text-slate-500 hover:bg-slate-100 flex items-center justify-center"><svg class="w-4 h-4 inline-block shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg></button>
+          <!-- Collapse button on Tablet/PC (md+) -->
+          <button id="btn-sidebar-collapse" onclick="toggleSidebarCollapse()" class="hidden md:flex w-8 h-8 rounded-xl border border-slate-200/80 text-slate-500 hover:bg-slate-100 hover:text-slate-900 items-center justify-center shrink-0 transition" data-tooltip="Thu gọn / Mở rộng menu" aria-label="Thu gọn menu">
+            <svg id="sidebar-collapse-icon" class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18.75 19.5l-7.5-7.5 7.5-7.5m-6 15L5.25 12l7.5-7.5"/></svg>
+          </button>
+          <!-- Close drawer button on Mobile (< md) -->
+          <button onclick="toggleMobileSidebar(false)" class="md:hidden w-8 h-8 rounded-xl text-slate-500 hover:bg-slate-100 flex items-center justify-center"><svg class="w-4 h-4 inline-block shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg></button>
+        </div>
+
+        <!-- Compact Expand Strip when collapsed (md+ icon-rail) -->
+        <div id="sb-expand-strip" class="hidden md:hidden px-2 pt-2 justify-center">
+          <button onclick="toggleSidebarCollapse()" class="w-11 h-9 rounded-xl bg-slate-100 hover:bg-blue-50 text-slate-600 hover:text-blue-600 flex items-center justify-center transition" data-tooltip="Mở rộng menu dọc" aria-label="Mở rộng menu">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11.25 4.5l7.5 7.5-7.5 7.5m-6-15l7.5 7.5-7.5 7.5"/></svg>
+          </button>
         </div>
 
         <!-- Navigation Links -->
-        <nav id="sidebar-nav" class="flex-1 overflow-y-auto px-3 py-3 space-y-1 text-sm"></nav>
+        <nav id="sidebar-nav" class="flex-1 overflow-y-auto px-3 py-2.5 space-y-1 text-sm"></nav>
       </div>
 
       <!-- Theme Switcher (Sáng / Tối) in Sidebar Menu -->
-      <div class="px-3 pt-2.5 pb-1 border-t border-slate-100 shrink-0">
-        <div class="theme-switch-track grid grid-cols-2 gap-1 p-1 rounded-xl bg-slate-100 border border-slate-200/80 text-xs font-semibold">
+      <div class="px-2.5 pt-2 pb-1 border-t border-slate-100 shrink-0">
+        <div class="sb-theme-expanded theme-switch-track grid grid-cols-2 gap-1 p-1 rounded-xl bg-slate-100 border border-slate-200/80 text-xs font-semibold">
           <button id="btn-theme-light" onclick="setTheme('light')" class="py-1.5 rounded-lg flex items-center justify-center gap-1.5 transition">
             <svg class="w-4 h-4 inline-block shrink-0" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z"/></svg> <span>Bản Sáng</span>
           </button>
@@ -538,18 +606,21 @@
             <svg class="w-4 h-4 inline-block shrink-0" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z"/></svg> <span>Bản Tối</span>
           </button>
         </div>
+        <!-- Compact icon when collapsed -->
+        <button onclick="toggleTheme()" class="sb-theme-mini hidden w-full h-10 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 items-center justify-center transition" data-tooltip="Chuyển Bản Sáng / Bản Tối" aria-label="Đổi giao diện Sáng / Tối">
+          <span id="sidebar-theme-mini-icon"></span>
+        </button>
       </div>
 
       <!-- Bottom Card: Role Switcher -->
-      <div class="p-3 pt-2 shrink-0">
-        <div class="blue-gradient-card rounded-2xl p-3.5 text-white shadow-md">
+      <div class="p-2.5 pt-1.5 shrink-0">
+        <div class="sb-role-expanded blue-gradient-card rounded-2xl p-3 text-white shadow-md">
           <div class="flex items-center justify-between mb-1.5">
             <span class="text-xs font-bold flex items-center gap-1.5">
               <svg class="w-3.5 h-3.5 inline-block shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19.128a9.38 9.38 0 002.625.372 9.337 9.337 0 004.121-.952 4.125 4.125 0 00-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 018.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0111.964-3.07M12 6.375a3.375 3.375 0 11-6.75 0 3.375 3.375 0 016.75 0zm8.25 2.25a2.625 2.625 0 11-5.25 0 2.625 2.625 0 015.25 0z"/></svg> Chuyển vai trò thử
             </span>
             <span class="text-xs bg-white/20 px-1.5 py-0.5 rounded-md">6 góc nhìn</span>
           </div>
-          <p class="text-xs text-blue-100 mb-2.5 leading-snug">Xem giao diện & phân quyền thực tế từng vị trí trong phòng.</p>
           <select id="role-switcher" onchange="switchRole(this.value)" class="w-full bg-white text-slate-800 text-xs font-semibold rounded-xl px-2.5 py-2 focus:outline-none cursor-pointer shadow-sm">
             <option value="tp">Quyền TP (Nguyễn Văn Thành)</option>
             <option value="pp">Phó TP (Nguyễn Đức Chung)</option>
@@ -559,6 +630,10 @@
             <option value="lds">Lãnh đạo Sở (Đỗ Quang Hùng)</option>
           </select>
         </div>
+        <!-- Compact role button when collapsed -->
+        <button onclick="expandSidebarForRole()" class="sb-role-mini hidden w-full h-11 rounded-xl blue-gradient-card text-white items-center justify-center shadow-sm transition" data-tooltip="Mở rộng để chuyển vai trò (6 góc nhìn)" aria-label="Chuyển vai trò">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19.128a9.38 9.38 0 002.625.372 9.337 9.337 0 004.121-.952 4.125 4.125 0 00-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 018.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0111.964-3.07M12 6.375a3.375 3.375 0 11-6.75 0 3.375 3.375 0 016.75 0zm8.25 2.25a2.625 2.625 0 11-5.25 0 2.625 2.625 0 015.25 0z"/></svg>
+        </button>
       </div>
     </aside>
 
@@ -568,7 +643,7 @@
       <header class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-200/80">
         <div class="h-14 sm:h-16 px-3 sm:px-5 lg:px-6 flex items-center justify-between gap-2 sm:gap-3">
           <div class="flex items-center gap-2 sm:gap-3 flex-1 min-w-0">
-            <button onclick="toggleMobileSidebar(true)" class="lg:hidden p-2 rounded-xl border border-slate-200 text-slate-600 hover:bg-slate-50 shrink-0" aria-label="Mở menu">
+            <button onclick="toggleMobileSidebar(true)" class="md:hidden p-2 rounded-xl border border-slate-200 text-slate-600 hover:bg-slate-50 shrink-0" aria-label="Mở menu">
               <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
             </button>
 
@@ -988,7 +1063,9 @@
       mobileScheduleDay: 3, // Thứ 5 (10/12)
       mineFilter: { q: '', status: 'all' },
       adminTab: 'users',
-      reportPeriod: 'year'
+      reportPeriod: 'year',
+      sidebarCollapsed: (function(){ try { const s = localStorage.getItem('qlcv_sb_collapsed'); if (s !== null) return s === '1'; } catch(e){} return window.innerWidth >= 768 && window.innerWidth < 1200; })(),
+      memberRailCollapsed: (function(){ try { return localStorage.getItem('qlcv_mem_collapsed') === '1'; } catch(e){ return false; } })()
     };
 
     function getCurrentUser() {
@@ -1327,14 +1404,15 @@
       }
 
       document.getElementById('sidebar-nav').innerHTML = items.map(item => `
-        <button onclick="navigate('${item.id}')" class="sidebar-item w-full flex items-center justify-between px-3 py-2.5 rounded-xl text-slate-600 ${state.page === item.id ? 'active' : ''}">
-          <span class="flex items-center gap-2.5 truncate">
-            ${svgIcon(item.icon)}
-            <span class="truncate">${item.label}</span>
+        <button onclick="navigate('${item.id}')" data-tooltip="${item.label}" class="sidebar-item w-full flex items-center justify-between px-3 py-2.5 rounded-xl text-slate-600 ${state.page === item.id ? 'active' : ''}">
+          <span class="flex items-center gap-2.5 min-w-0">
+            ${svgIcon(item.icon, 'w-5 h-5 shrink-0')}
+            <span class="sb-hide truncate">${item.label}</span>
           </span>
-          ${item.badge ? `<span class="px-1.5 py-0.5 rounded-full text-xs font-bold bg-purple-100 text-purple-700">${item.badge}</span>` : ''}
+          ${item.badge ? `<span class="sb-badge px-1.5 py-0.5 rounded-full text-xs font-bold bg-purple-100 text-purple-700 shrink-0">${item.badge}</span>` : ''}
         </button>
       `).join('');
+      applySidebarCollapseUI();
 
       // Mobile Bottom Nav (4 primary tabs + "Thêm" opens drawer)
       const mobilePrimaryIds = state.role === 'cv'
@@ -1409,6 +1487,47 @@
       renderShell();
       renderPage();
       showToast(`Đã chuyển vai trò: ${getCurrentUser().name} (${document.getElementById('header-user-role').textContent})`, 'info');
+    }
+
+
+    function applySidebarCollapseUI() {
+      const sb = document.getElementById('sidebar');
+      const btn = document.getElementById('btn-sidebar-collapse');
+      const strip = document.getElementById('sb-expand-strip');
+      if (!sb) return;
+      sb.classList.toggle('sidebar-collapsed', !!state.sidebarCollapsed);
+      if (btn && strip) {
+        if (state.sidebarCollapsed) {
+          btn.classList.add('md:hidden');
+          btn.classList.remove('md:flex');
+          strip.classList.remove('md:hidden');
+          strip.classList.add('md:flex');
+        } else {
+          btn.classList.remove('md:hidden');
+          btn.classList.add('md:flex');
+          strip.classList.add('md:hidden');
+          strip.classList.remove('md:flex');
+        }
+      }
+    }
+
+    function toggleSidebarCollapse() {
+      state.sidebarCollapsed = !state.sidebarCollapsed;
+      try { localStorage.setItem('qlcv_sb_collapsed', state.sidebarCollapsed ? '1' : '0'); } catch(e) {}
+      applySidebarCollapseUI();
+    }
+
+    function expandSidebarForRole() {
+      state.sidebarCollapsed = false;
+      try { localStorage.setItem('qlcv_sb_collapsed', '0'); } catch(e) {}
+      applySidebarCollapseUI();
+      setTimeout(() => document.getElementById('role-switcher')?.focus(), 120);
+    }
+
+    function toggleMemberRailCollapse() {
+      state.memberRailCollapsed = !state.memberRailCollapsed;
+      try { localStorage.setItem('qlcv_mem_collapsed', state.memberRailCollapsed ? '1' : '0'); } catch(e) {}
+      renderPage();
     }
 
     function toggleMobileSidebar(open) {
@@ -1944,14 +2063,19 @@
           }).join('')}
         </div>
 
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
-          <!-- Desktop Left Member Column (lg+) -->
-          <div class="hidden lg:block lg:col-span-3 bg-white rounded-2xl p-3.5 shadow-soft border border-slate-200/70 h-fit">
-            <div class="text-xs font-bold text-slate-700 px-2 pb-2 border-b border-slate-100 mb-2">Xem theo Chuyên viên</div>
+        <div class="flex flex-col lg:flex-row gap-4 items-start">
+          <!-- Desktop Left Member Vertical Menu (lg+, Collapsible to Avatar Icon-Rail!) -->
+          <div class="hidden lg:block ${state.memberRailCollapsed ? 'w-[68px] p-2' : 'w-[248px] p-3.5'} shrink-0 bg-white rounded-2xl shadow-soft border border-slate-200/70 transition-all duration-200">
+            <div class="flex items-center ${state.memberRailCollapsed ? 'justify-center' : 'justify-between px-1'} pb-2.5 border-b border-slate-100 mb-2">
+              ${!state.memberRailCollapsed ? `<span class="text-xs font-bold text-slate-700">Xem theo Chuyên viên</span>` : ''}
+              <button onclick="toggleMemberRailCollapse()" class="w-7 h-7 rounded-lg border border-slate-200 text-slate-500 hover:bg-slate-100 hover:text-slate-900 flex items-center justify-center transition" data-tooltip="${state.memberRailCollapsed ? 'Mở rộng danh sách chuyên viên' : 'Thu gọn danh sách chuyên viên'}">
+                <svg class="w-3.5 h-3.5 ${state.memberRailCollapsed ? 'rotate-180' : ''} transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18.75 19.5l-7.5-7.5 7.5-7.5m-6 15L5.25 12l7.5-7.5"/></svg>
+              </button>
+            </div>
             <div class="space-y-1 max-h-[540px] overflow-y-auto">
-              <button onclick="state.selectedMemberFilter='all'; renderPage()" class="w-full text-left px-3 py-2 rounded-xl text-xs font-semibold flex items-center justify-between ${state.selectedMemberFilter==='all' ? 'bg-blue-50 text-blue-700' : 'text-slate-700 hover:bg-slate-50'}">
-                <span class="inline-flex items-center gap-1.5">${uiIcon('list')} Tất cả nhiệm vụ</span>
-                <span class="px-1.5 py-0.5 rounded-md bg-white text-slate-600 border border-slate-200">${baseTasks.length}</span>
+              <button onclick="state.selectedMemberFilter='all'; renderPage()" data-tooltip="Tất cả nhiệm vụ (${baseTasks.length})" class="w-full ${state.memberRailCollapsed ? 'justify-center px-0' : 'justify-between px-2.5'} py-2 rounded-xl text-xs font-semibold flex items-center ${state.selectedMemberFilter==='all' ? 'bg-blue-50 text-blue-700' : 'text-slate-700 hover:bg-slate-50'}">
+                <span class="inline-flex items-center gap-1.5">${uiIcon('list','w-4 h-4')} ${!state.memberRailCollapsed ? 'Tất cả nhiệm vụ' : ''}</span>
+                ${!state.memberRailCollapsed ? `<span class="px-1.5 py-0.5 rounded-md bg-white text-slate-600 border border-slate-200">${baseTasks.length}</span>` : ''}
               </button>
               ${members.map(m => {
                 const mTasks = baseTasks.filter(t => t.ownerId === m.id);
@@ -1959,22 +2083,23 @@
                 const sn = mTasks.filter(t => getTaskVisualStatus(t).key === 'soon').length;
                 const ip = mTasks.filter(t => t.status === 'Đang xử lý').length;
                 return `
-                  <button onclick="state.selectedMemberFilter='${m.id}'; renderPage()" class="w-full text-left px-2.5 py-2 rounded-xl text-xs flex items-center justify-between gap-2 ${state.selectedMemberFilter===m.id ? 'bg-blue-50 text-blue-700 font-semibold' : 'text-slate-700 hover:bg-slate-50'}">
-                    <span class="flex items-center gap-2 truncate">
-                      <span class="w-6 h-6 rounded-full text-white text-xs font-bold flex items-center justify-center shrink-0" style="background:${m.color}">${m.short}</span>
-                      <span class="truncate">${m.name}</span>
+                  <button onclick="state.selectedMemberFilter='${m.id}'; renderPage()" data-tooltip="${m.name} (${ov} quá hạn · ${sn} sắp hạn · ${ip} đang làm)" class="w-full ${state.memberRailCollapsed ? 'justify-center px-0 relative' : 'justify-between px-2'} py-2 rounded-xl text-xs flex items-center gap-2 ${state.selectedMemberFilter===m.id ? 'bg-blue-50 text-blue-700 font-semibold ring-1 ring-blue-300' : 'text-slate-700 hover:bg-slate-50'}">
+                    <span class="flex items-center gap-2 min-w-0">
+                      <span class="w-7 h-7 rounded-full text-white text-xs font-bold flex items-center justify-center shrink-0" style="background:${m.color}">${m.short}</span>
+                      ${!state.memberRailCollapsed ? `<span class="truncate">${m.name}</span>` : ''}
                     </span>
+                    ${!state.memberRailCollapsed ? `
                     <span class="text-xs shrink-0 tabular-nums">
                       <span class="text-rose-600 font-bold">${ov}</span>·<span class="text-amber-600 font-bold">${sn}</span>·<span class="text-blue-600">${ip}</span>
-                    </span>
+                    </span>` : (ov > 0 ? `<span class="w-2 h-2 rounded-full bg-rose-500 absolute top-1.5 right-2"></span>` : '')}
                   </button>
                 `;
               }).join('')}
             </div>
           </div>
 
-          <!-- Right column -->
-          <div class="lg:col-span-9 space-y-3 min-w-0">
+          <!-- Right column (expands to fill 100% available space!) -->
+          <div class="flex-1 w-full space-y-3 min-w-0">
             ${selectedMem ? `
               <div class="bg-white rounded-2xl p-3.5 sm:p-4 shadow-soft border border-blue-200/80 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                 <div class="flex items-center gap-3">
@@ -2056,13 +2181,13 @@
                 <table class="w-full text-xs text-left">
                   <thead class="bg-slate-50 border-b border-slate-200 text-slate-600 font-semibold">
                     <tr>
-                      <th class="py-3 px-3 whitespace-nowrap">Mã NV</th>
-                      <th class="py-3 px-3">Nhiệm vụ</th>
-                      <th class="py-3 px-3 whitespace-nowrap">Loại / Nguồn</th>
-                      <th class="py-3 px-3 whitespace-nowrap">Chủ trì</th>
-                      <th class="py-3 px-3 whitespace-nowrap">Tổ</th>
-                      <th class="py-3 px-3 whitespace-nowrap">Hạn</th>
-                      <th class="py-3 px-3 whitespace-nowrap">Tình trạng</th>
+                      <th class="py-3 px-3 w-[9%] whitespace-nowrap">Mã NV</th>
+                      <th class="py-3 px-3 w-[34%] min-w-[230px]">Nhiệm vụ</th>
+                      <th class="py-3 px-3 w-[12%] whitespace-nowrap">Loại / Nguồn</th>
+                      <th class="py-3 px-3 w-[14%] whitespace-nowrap">Chủ trì</th>
+                      <th class="py-3 px-3 w-[14%] min-w-[130px]">Tổ</th>
+                      <th class="py-3 px-3 w-[8%] whitespace-nowrap">Hạn</th>
+                      <th class="py-3 px-3 w-[9%] whitespace-nowrap">Tình trạng</th>
                     </tr>
                   </thead>
                   <tbody class="divide-y divide-slate-200/60">
@@ -2081,7 +2206,7 @@
                             <div class="text-xs text-slate-500">${t.source}</div>
                           </td>
                           <td class="py-3 px-3 whitespace-nowrap font-medium text-slate-800">${getUser(t.ownerId).name}</td>
-                          <td class="py-3 px-3 whitespace-nowrap text-slate-600">${tm ? tm.name : '-'}</td>
+                          <td class="py-3 px-3 text-slate-600 leading-snug">${tm ? tm.name : '-'}</td>
                           <td class="py-3 px-3 whitespace-nowrap font-semibold text-slate-800">${fmtDate(t.dueDate)}</td>
                           <td class="py-3 px-3 whitespace-nowrap"><span class="px-2.5 py-1 rounded-full text-xs font-semibold border ${vs.badgeCls}">${vs.label}</span></td>
                         </tr>
@@ -2184,7 +2309,7 @@
             <table class="w-full text-xs text-left">
               <thead class="bg-slate-50 border-b border-slate-200 text-slate-600 font-semibold">
                 <tr>
-                  <th class="py-3 px-3">Mã NV</th><th class="py-3 px-3">Vai trò</th><th class="py-3 px-3">Tên nhiệm vụ</th><th class="py-3 px-3">Tổ</th><th class="py-3 px-3">Tiến độ</th><th class="py-3 px-3">Hạn</th><th class="py-3 px-3">Tình trạng</th><th class="py-3 px-3 text-right">Thao tác</th>
+                  <th class="py-3 px-3 w-[8%] whitespace-nowrap">Mã NV</th><th class="py-3 px-3 w-[9%] whitespace-nowrap">Vai trò</th><th class="py-3 px-3 w-[34%] min-w-[220px]">Tên nhiệm vụ</th><th class="py-3 px-3 w-[14%] min-w-[120px]">Tổ</th><th class="py-3 px-3 w-[9%] whitespace-nowrap">Tiến độ</th><th class="py-3 px-3 w-[8%] whitespace-nowrap">Hạn</th><th class="py-3 px-3 w-[9%] whitespace-nowrap">Tình trạng</th><th class="py-3 px-3 w-[9%] text-right whitespace-nowrap">Thao tác</th>
                 </tr>
               </thead>
               <tbody class="divide-y divide-slate-200/60">
@@ -2548,7 +2673,7 @@
           <div class="hidden md:block bg-white rounded-2xl shadow-soft border border-slate-200/70 overflow-hidden">
             <table class="w-full text-xs text-left">
               <thead class="bg-slate-50 border-b border-slate-200 text-slate-600 font-semibold">
-                <tr><th class="py-3 px-3">Mã NV</th><th class="py-3 px-3">Nhiệm vụ</th><th class="py-3 px-3">Chủ trì</th><th class="py-3 px-3">Hạn</th><th class="py-3 px-3">Tình trạng</th></tr>
+                <tr><th class="py-3 px-3 w-[10%] whitespace-nowrap">Mã NV</th><th class="py-3 px-3 w-[44%] min-w-[240px]">Nhiệm vụ</th><th class="py-3 px-3 w-[18%] whitespace-nowrap">Chủ trì</th><th class="py-3 px-3 w-[12%] whitespace-nowrap">Hạn</th><th class="py-3 px-3 w-[16%] whitespace-nowrap">Tình trạng</th></tr>
               </thead>
               <tbody class="divide-y divide-slate-200/60">
                 ${teamTasks.map(t => {
@@ -2833,7 +2958,7 @@
             <div class="hidden md:block overflow-x-auto">
               <table class="w-full text-xs text-left">
                 <thead class="bg-slate-50 border-b border-slate-200 font-semibold text-slate-600">
-                  <tr><th class="p-2.5">Chọn</th><th class="p-2.5">Trạng thái</th><th class="p-2.5">Số VB / Trích yếu</th><th class="p-2.5">Chủ trì</th><th class="p-2.5">Tổ</th><th class="p-2.5">Hạn</th></tr>
+                  <tr><th class="p-2.5 w-[5%] whitespace-nowrap">Chọn</th><th class="p-2.5 w-[10%] whitespace-nowrap">Trạng thái</th><th class="p-2.5 w-[41%] min-w-[260px]">Số VB / Trích yếu</th><th class="p-2.5 w-[16%]">Chủ trì</th><th class="p-2.5 w-[16%]">Tổ</th><th class="p-2.5 w-[12%] whitespace-nowrap">Hạn</th></tr>
                 </thead>
                 <tbody class="divide-y divide-slate-100">
                   ${state.eofficeRows.map((r, i) => `
@@ -3081,26 +3206,53 @@
           }).join('')}
         </div>
 
-        <!-- Tablet/PC Sheet Table (md+) -->
+        <!-- Tablet/PC Sheet Table (md+) — Balanced Column Widths, Zero Clipping -->
         <div class="hidden md:block bg-white rounded-2xl shadow-soft border border-slate-200/70 overflow-x-auto">
-          <table class="w-full text-xs text-left min-w-[860px]">
+          <table class="qlcv-table w-full text-xs text-left">
             <thead class="bg-slate-50 border-b border-slate-200 text-slate-600 font-semibold">
-              <tr><th class="p-3">Tên mỏ / Địa điểm</th><th class="p-3">Khoáng sản</th><th class="p-3">Doanh nghiệp / Số GP</th><th class="p-3">Hạn GP</th><th class="p-3">Trạng thái</th><th class="p-3">Cập nhật gần nhất</th><th class="p-3 text-right">Thao tác</th></tr>
+              <tr>
+                <th class="px-3 py-3 w-[25%] min-w-[185px]">Tên mỏ / Địa điểm</th>
+                <th class="px-3 py-3 w-[13%] min-w-[105px]">Khoáng sản</th>
+                <th class="px-3 py-3 w-[21%] min-w-[160px]">Doanh nghiệp / Số GP</th>
+                <th class="px-3 py-3 w-[10%] whitespace-nowrap">Hạn GP</th>
+                <th class="px-3 py-3 w-[10%] whitespace-nowrap">Trạng thái</th>
+                <th class="px-3 py-3 w-[12%] min-w-[120px]">Cập nhật gần nhất</th>
+                <th class="px-3 py-3 w-[9%] text-right whitespace-nowrap">Thao tác</th>
+              </tr>
             </thead>
             <tbody class="divide-y divide-slate-100">
               ${list.map(m => {
                 const expWarn = m.status === 'Giấy phép hết hạn' || (m.status === 'Đang hoạt động' && daysDiff(m.expiryDate) <= 180);
                 return `
                   <tr class="hover:bg-slate-50/80">
-                    <td onclick="openMineDetail('${m.id}')" class="p-3 cursor-pointer"><div class="font-bold text-blue-700 hover:underline">${m.name}</div><div class="text-xs text-slate-500">${m.location} · ${m.area} ha</div></td>
-                    <td class="p-3 font-medium">${m.mineral}<div class="text-xs text-slate-400">${m.method}</div></td>
-                    <td class="p-3"><div class="font-semibold text-slate-800">${m.company}</div><div class="text-xs text-slate-500">${m.licenseNo}</div></td>
-                    <td class="p-3 whitespace-nowrap font-semibold ${expWarn ? 'text-rose-600' : 'text-slate-700'}">${fmtDate(m.expiryDate)}${expWarn ? `<div class="text-xs font-bold text-amber-700">${uiIcon('alert','w-3 h-3')} Cần rà soát</div>` : ''}</td>
-                    <td class="p-3 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-xs font-semibold ${m.status==='Đang hoạt động'?'bg-emerald-100 text-emerald-800':m.status==='Giấy phép hết hạn'?'bg-rose-100 text-rose-700':'bg-slate-200 text-slate-700'}">${m.status}</span></td>
-                    <td class="p-3 whitespace-nowrap text-xs text-slate-600"><div class="font-semibold text-slate-800">${m.updatedBy}</div><div>${m.updatedAt}</div></td>
-                    <td class="p-3 text-right whitespace-nowrap space-x-1">
-                      <button onclick="openMineDetail('${m.id}')" class="px-2.5 py-1 rounded-lg border border-slate-200 hover:bg-slate-100 font-semibold text-slate-700">Chi tiết</button>
-                      ${canDo('create_mine_review_task') && expWarn ? `<button onclick="createReviewTaskFromMine('${m.id}')" class="px-2.5 py-1 rounded-lg bg-amber-500 hover:bg-amber-600 text-white font-semibold">+ NV rà soát</button>` : ''}
+                    <td onclick="openMineDetail('${m.id}')" class="px-3 py-3 cursor-pointer">
+                      <div class="font-bold text-blue-700 hover:underline leading-snug">${m.name}</div>
+                      <div class="text-xs text-slate-500 mt-0.5 leading-snug">${m.location} · ${m.area} ha</div>
+                    </td>
+                    <td class="px-3 py-3">
+                      <div class="font-medium text-slate-800 leading-snug">${m.mineral}</div>
+                      <div class="text-xs text-slate-400 mt-0.5">${m.method}</div>
+                    </td>
+                    <td class="px-3 py-3">
+                      <div class="font-semibold text-slate-800 leading-snug">${m.company}</div>
+                      <div class="text-xs text-slate-500 mt-0.5">${m.licenseNo}</div>
+                    </td>
+                    <td class="px-3 py-3 whitespace-nowrap font-semibold ${expWarn ? 'text-rose-600' : 'text-slate-700'}">
+                      <div>${fmtDate(m.expiryDate)}</div>
+                      ${expWarn ? `<div class="text-xs font-bold text-amber-700 mt-0.5 inline-flex items-center gap-1">${uiIcon('alert','w-3 h-3')} Rà soát</div>` : ''}
+                    </td>
+                    <td class="px-3 py-3 whitespace-nowrap">
+                      <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold ${m.status==='Đang hoạt động'?'bg-emerald-100 text-emerald-800':m.status==='Giấy phép hết hạn'?'bg-rose-100 text-rose-700':'bg-slate-200 text-slate-700'}">${m.status}</span>
+                    </td>
+                    <td class="px-3 py-3 text-xs text-slate-600">
+                      <div class="font-semibold text-slate-800 leading-snug">${m.updatedBy}</div>
+                      <div class="text-slate-400 whitespace-nowrap mt-0.5">${m.updatedAt}</div>
+                    </td>
+                    <td class="px-3 py-3 text-right whitespace-nowrap">
+                      <div class="inline-flex flex-col 2xl:flex-row items-end 2xl:items-center gap-1.5">
+                        <button onclick="openMineDetail('${m.id}')" class="px-2.5 py-1 rounded-lg border border-slate-200 hover:bg-slate-100 font-semibold text-slate-700">Chi tiết</button>
+                        ${canDo('create_mine_review_task') && expWarn ? `<button onclick="createReviewTaskFromMine('${m.id}')" class="px-2.5 py-1 rounded-lg bg-amber-500 hover:bg-amber-600 text-white font-semibold">+ Rà soát</button>` : ''}
+                      </div>
                     </td>
                   </tr>
                 `;
@@ -3194,7 +3346,7 @@
         <div class="hidden md:block bg-white rounded-2xl shadow-soft border border-slate-200/70 overflow-x-auto">
           <table class="w-full text-xs text-left min-w-[680px]">
             <thead class="bg-slate-50 border-b border-slate-200 text-slate-600 font-semibold">
-              <tr><th class="p-3">Cán bộ / Chức danh</th><th class="p-3 text-center">Được giao</th><th class="p-3 text-center">Hoàn thành</th><th class="p-3">Tỷ lệ đúng hạn</th><th class="p-3 text-center">Trả lại</th><th class="p-3 text-center">Chất lượng TB</th></tr>
+              <tr><th class="px-3 py-3 w-[32%] min-w-[190px]">Cán bộ / Chức danh</th><th class="px-3 py-3 w-[11%] text-center whitespace-nowrap">Được giao</th><th class="px-3 py-3 w-[12%] text-center whitespace-nowrap">Hoàn thành</th><th class="px-3 py-3 w-[23%] min-w-[150px]">Tỷ lệ đúng hạn</th><th class="px-3 py-3 w-[10%] text-center whitespace-nowrap">Trả lại</th><th class="px-3 py-3 w-[12%] text-center whitespace-nowrap">Chất lượng TB</th></tr>
             </thead>
             <tbody class="divide-y divide-slate-100">
               ${evalData.map(r => `
@@ -3502,7 +3654,7 @@
             <div class="overflow-x-auto">
               <table class="w-full text-xs text-left min-w-[760px]">
                 <thead class="bg-slate-50 border-b border-slate-200 font-semibold text-slate-600">
-                  <tr><th class="p-2.5">Nghiệp vụ / Chức năng</th><th class="p-2.5">Trưởng phòng</th><th class="p-2.5">Phó TP (Ủy quyền)</th><th class="p-2.5">Phó TP</th><th class="p-2.5">Tổ trưởng</th><th class="p-2.5">Chuyên viên</th><th class="p-2.5">LĐ Sở</th></tr>
+                  <tr><th class="px-3 py-3 w-[34%] min-w-[220px]">Nghiệp vụ / Chức năng</th><th class="px-3 py-3 w-[11%]">Trưởng phòng</th><th class="px-3 py-3 w-[11%]">Phó TP (UQ)</th><th class="px-3 py-3 w-[11%]">Phó TP</th><th class="px-3 py-3 w-[11%]">Tổ trưởng</th><th class="px-3 py-3 w-[11%]">Chuyên viên</th><th class="px-3 py-3 w-[11%]">LĐ Sở</th></tr>
                 </thead>
                 <tbody class="divide-y divide-slate-100">
                   ${matrix.map(r => `<tr class="hover:bg-slate-50">${r.map((cell, i) => `<td class="p-2.5 ${i===0?'font-semibold text-slate-800':(cell.includes('CẤM')||cell==='Không'?'text-rose-600 font-medium':cell==='Có'?'text-emerald-700 font-semibold':'text-slate-600')}">${cell}</td>`).join('')}</tr>`).join('')}
@@ -3517,7 +3669,7 @@
             <div class="overflow-x-auto">
               <table class="w-full text-xs text-left min-w-[700px]">
                 <thead class="bg-slate-50 border-b border-slate-200 font-semibold text-slate-600">
-                  <tr><th class="p-2.5">Họ và tên</th><th class="p-2.5">Chức vụ</th><th class="p-2.5">Địa bàn tham chiếu</th><th class="p-2.5">Xã, phường phụ trách (Nguyên tắc "một xuyên suốt")</th></tr>
+                  <tr><th class="px-3 py-3 w-[18%] whitespace-nowrap">Họ và tên</th><th class="px-3 py-3 w-[13%] whitespace-nowrap">Chức vụ</th><th class="px-3 py-3 w-[21%] min-w-[150px]">Địa bàn tham chiếu</th><th class="px-3 py-3 w-[48%] min-w-[260px]">Xã, phường phụ trách (Nguyên tắc "một xuyên suốt")</th></tr>
                 </thead>
                 <tbody class="divide-y divide-slate-100">
                   ${USERS.filter(u => u.role !== 'lds').map(u => `
@@ -3561,10 +3713,26 @@
               </div>`).join('')}
             </div>
             <div class="hidden md:block overflow-x-auto">
-              <table class="w-full text-xs text-left">
-                <thead class="bg-slate-50 border-b border-slate-200 font-semibold text-slate-600"><tr><th class="p-2.5">Họ tên</th><th class="p-2.5">Chức danh</th><th class="p-2.5">Email</th><th class="p-2.5">Zalo</th><th class="p-2.5 text-right">Thao tác</th></tr></thead>
+              <table class="qlcv-table w-full text-xs text-left">
+                <thead class="bg-slate-50 border-b border-slate-200 font-semibold text-slate-600">
+                  <tr>
+                    <th class="px-3 py-3 w-[22%] whitespace-nowrap">Họ tên</th>
+                    <th class="px-3 py-3 w-[24%] min-w-[140px]">Chức danh</th>
+                    <th class="px-3 py-3 w-[28%] min-w-[190px]">Email công vụ</th>
+                    <th class="px-3 py-3 w-[14%] whitespace-nowrap">Trạng thái Zalo</th>
+                    <th class="px-3 py-3 w-[12%] text-right whitespace-nowrap">Thao tác</th>
+                  </tr>
+                </thead>
                 <tbody class="divide-y divide-slate-100">
-                  ${USERS.map(u => `<tr><td class="p-2.5 font-bold text-slate-800">${u.name}</td><td class="p-2.5 text-slate-600">${u.title}</td><td class="p-2.5 font-mono text-xs">${u.email}</td><td class="p-2.5">${u.zaloVerified ? `<span class="text-emerald-600 font-semibold inline-flex items-center gap-1">${uiIcon('check')} Đã xác thực</span>` : '<span class="text-amber-600">Chưa</span>'}</td><td class="p-2.5 text-right"><button onclick="showToast('Đã gửi mật khẩu tạm tới ${u.email}', 'info')" class="text-blue-600 hover:underline font-semibold">Cấp lại MK</button></td></tr>`).join('')}
+                  ${USERS.map(u => `
+                    <tr class="hover:bg-slate-50/70">
+                      <td class="px-3 py-3 font-bold text-slate-800 whitespace-nowrap">${u.name}</td>
+                      <td class="px-3 py-3 text-slate-600">${u.title}</td>
+                      <td class="px-3 py-3 font-mono text-xs text-slate-700 whitespace-nowrap">${u.email}</td>
+                      <td class="px-3 py-3 whitespace-nowrap">${u.zaloVerified ? `<span class="text-emerald-600 font-semibold inline-flex items-center gap-1 whitespace-nowrap">${uiIcon('check')} Đã xác thực</span>` : '<span class="text-amber-600 font-semibold whitespace-nowrap">Chưa xác thực</span>'}</td>
+                      <td class="px-3 py-3 text-right whitespace-nowrap"><button onclick="showToast('Đã gửi mật khẩu tạm tới ${u.email}', 'info')" class="px-2.5 py-1 rounded-lg bg-blue-50 hover:bg-blue-100 text-blue-700 font-semibold whitespace-nowrap transition">Cấp lại MK</button></td>
+                    </tr>
+                  `).join('')}
                 </tbody>
               </table>
             </div>
@@ -4182,7 +4350,7 @@
       }
 
       document.addEventListener('mouseover', (e) => {
-        if (window.innerWidth < 1024) return;
+        if (window.innerWidth < 768) return;
         const target = findClippedTarget(e.target);
         if (target) {
           if (activeEl !== target) {
@@ -4229,6 +4397,8 @@
         }
       }
       if (headerIcon) headerIcon.innerHTML = isDark ? uiIcon('sun', 'w-5 h-5') : uiIcon('moon', 'w-5 h-5');
+      const sbMiniTheme = document.getElementById('sidebar-theme-mini-icon');
+      if (sbMiniTheme) sbMiniTheme.innerHTML = isDark ? uiIcon('sun', 'w-5 h-5') : uiIcon('moon', 'w-5 h-5');
     }
 
     function setTheme(mode) {
