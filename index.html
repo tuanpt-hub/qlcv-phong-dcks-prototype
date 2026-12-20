@@ -430,7 +430,7 @@
   <div id="delegation-banner" class="hidden purple-delegate-bar text-white px-3 sm:px-4 py-2 text-xs font-medium flex flex-wrap items-center justify-between gap-2 z-50">
     <div class="flex items-center gap-2 min-w-0">
       <span class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-white/20 shrink-0"><svg class="w-3.5 h-3.5 inline-block shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z"/></svg></span>
-      <span id="delegation-banner-text" class="whitespace-normal">Đang điều hành thay Trưởng phòng Nguyễn Văn Minh (14/12 – 18/12) · Ghi nhận "thay mặt Trưởng phòng"</span>
+      <span id="delegation-banner-text" class="whitespace-normal">Đang điều hành thay Quyền Trưởng phòng Nguyễn Văn Thành (14/12 – 18/12) · Ghi nhận "thay mặt Trưởng phòng" (Điều 5.7 & 6.4)</span>
     </div>
     <button onclick="navigate('delegation')" class="bg-white/20 hover:bg-white/30 text-white px-2.5 py-1 rounded-lg text-xs transition shrink-0">Chi tiết</button>
   </div>
@@ -464,7 +464,7 @@
           <div class="space-y-3.5">
             <div>
               <label class="block text-xs font-semibold text-slate-700 mb-1">Tên đăng nhập / Email công vụ</label>
-              <input id="login-user" type="text" value="minhnv@sct.thanhhoa.gov.vn" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm" />
+              <input id="login-user" type="text" value="thanhnv@sct.thanhhoa.gov.vn" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm" />
             </div>
             <div>
               <div class="flex items-center justify-between mb-1">
@@ -479,11 +479,11 @@
           <div class="mt-5 pt-4 border-t border-slate-100">
             <div class="text-xs font-semibold text-slate-500 mb-2">Đăng nhập nhanh theo vai trò:</div>
             <div class="grid grid-cols-2 gap-2">
-              <button onclick="quickLogin('tp')" class="text-left px-3 py-2 rounded-xl border border-slate-200 hover:border-blue-400 hover:bg-blue-50/50 text-xs transition"><div class="font-semibold text-slate-800">Trưởng phòng</div><div class="text-slate-500 truncate">Nguyễn Văn Minh</div></button>
-              <button onclick="quickLogin('pp')" class="text-left px-3 py-2 rounded-xl border border-slate-200 hover:border-blue-400 hover:bg-blue-50/50 text-xs transition"><div class="font-semibold text-slate-800">Phó phòng</div><div class="text-slate-500 truncate">Trần Thị Lan</div></button>
-              <button onclick="quickLogin('pp_delegated')" class="text-left px-3 py-2 rounded-xl border border-purple-200 hover:border-purple-400 hover:bg-purple-50/50 text-xs transition"><div class="font-semibold text-purple-700">PP (Ủy quyền)</div><div class="text-slate-500 truncate">Trần Thị Lan (Ủy quyền)</div></button>
-              <button onclick="quickLogin('tt')" class="text-left px-3 py-2 rounded-xl border border-slate-200 hover:border-blue-400 hover:bg-blue-50/50 text-xs transition"><div class="font-semibold text-slate-800">Tổ trưởng</div><div class="text-slate-500 truncate">Lê Hoàng Nam</div></button>
-              <button onclick="quickLogin('cv')" class="text-left px-3 py-2 rounded-xl border border-slate-200 hover:border-blue-400 hover:bg-blue-50/50 text-xs transition"><div class="font-semibold text-slate-800">Chuyên viên</div><div class="text-slate-500 truncate">Phạm Minh Tuấn</div></button>
+              <button onclick="quickLogin('tp')" class="text-left px-3 py-2 rounded-xl border border-slate-200 hover:border-blue-400 hover:bg-blue-50/50 text-xs transition"><div class="font-semibold text-slate-800">Quyền Trưởng phòng</div><div class="text-slate-500 truncate">Nguyễn Văn Thành</div></button>
+              <button onclick="quickLogin('pp')" class="text-left px-3 py-2 rounded-xl border border-slate-200 hover:border-blue-400 hover:bg-blue-50/50 text-xs transition"><div class="font-semibold text-slate-800">Phó Trưởng phòng</div><div class="text-slate-500 truncate">Nguyễn Đức Chung</div></button>
+              <button onclick="quickLogin('pp_delegated')" class="text-left px-3 py-2 rounded-xl border border-purple-200 hover:border-purple-400 hover:bg-purple-50/50 text-xs transition"><div class="font-semibold text-purple-700">PP (Ủy quyền Đ5.7)</div><div class="text-slate-500 truncate">Nguyễn Đức Chung</div></button>
+              <button onclick="quickLogin('tt')" class="text-left px-3 py-2 rounded-xl border border-slate-200 hover:border-blue-400 hover:bg-blue-50/50 text-xs transition"><div class="font-semibold text-slate-800">Tổ trưởng (Đ7.1)</div><div class="text-slate-500 truncate">Vũ Đình Hùng</div></button>
+              <button onclick="quickLogin('cv')" class="text-left px-3 py-2 rounded-xl border border-slate-200 hover:border-blue-400 hover:bg-blue-50/50 text-xs transition"><div class="font-semibold text-slate-800">Chuyên viên</div><div class="text-slate-500 truncate">Đới Xuân Anh</div></button>
               <button onclick="quickLogin('lds')" class="text-left px-3 py-2 rounded-xl border border-slate-200 hover:border-blue-400 hover:bg-blue-50/50 text-xs transition"><div class="font-semibold text-slate-800">Lãnh đạo Sở</div><div class="text-slate-500 truncate">Đỗ Quang Hùng</div></button>
             </div>
           </div>
@@ -551,11 +551,11 @@
           </div>
           <p class="text-xs text-blue-100 mb-2.5 leading-snug">Xem giao diện & phân quyền thực tế từng vị trí trong phòng.</p>
           <select id="role-switcher" onchange="switchRole(this.value)" class="w-full bg-white text-slate-800 text-xs font-semibold rounded-xl px-2.5 py-2 focus:outline-none cursor-pointer shadow-sm">
-            <option value="tp">Trưởng phòng (Nguyễn Văn Minh)</option>
-            <option value="pp">Phó phòng (Trần Thị Lan)</option>
-            <option value="pp_delegated">PP được ủy quyền TP</option>
-            <option value="tt">Tổ trưởng (Lê Hoàng Nam)</option>
-            <option value="cv">Chuyên viên (Phạm Minh Tuấn)</option>
+            <option value="tp">Quyền TP (Nguyễn Văn Thành)</option>
+            <option value="pp">Phó TP (Nguyễn Đức Chung)</option>
+            <option value="pp_delegated">Phó TP ủy quyền Đ5.7 (N.Đ.Chung)</option>
+            <option value="tt">Tổ trưởng Đ7.1 (Vũ Đình Hùng)</option>
+            <option value="cv">Chuyên viên (Đới Xuân Anh)</option>
             <option value="lds">Lãnh đạo Sở (Đỗ Quang Hùng)</option>
           </select>
         </div>
@@ -667,253 +667,270 @@
     // =========================================================================
     const TODAY = '2026-12-10';
 
+    // Danh sách 12 cán bộ Phòng ĐCKS theo Phụ lục I & II Quy chế + Lãnh đạo Sở (Điều 15)
     const USERS = [
-      { id: 'u1', name: 'Nguyễn Văn Minh', short: 'NM', role: 'tp', title: 'Trưởng phòng', officialTitle: 'Trưởng phòng', email: 'minhnv@sct.thanhhoa.gov.vn', phone: '0912345001', zaloVerified: true, color: '#2563EB', status: 'Online' },
-      { id: 'u2', name: 'Trần Thị Lan', short: 'TL', role: 'pp', title: 'Phó trưởng phòng', officialTitle: 'Phó trưởng phòng', email: 'lantt@sct.thanhhoa.gov.vn', phone: '0912345002', zaloVerified: true, color: '#7C3AED', status: 'Online' },
-      { id: 'u3', name: 'Vũ Quốc Tuấn', short: 'VT', role: 'pp', title: 'Phó trưởng phòng', officialTitle: 'Phó trưởng phòng', email: 'tuanvq@sct.thanhhoa.gov.vn', phone: '0912345003', zaloVerified: true, color: '#0891B2', status: 'Đang họp' },
-      { id: 'u4', name: 'Lê Hoàng Nam', short: 'LN', role: 'tt', title: 'Tổ trưởng Tổ Cấp phép', officialTitle: 'Chuyên viên', email: 'namlh@sct.thanhhoa.gov.vn', phone: '0912345004', zaloVerified: true, color: '#059669', status: 'Online', team: 't1' },
-      { id: 'u5', name: 'Phạm Minh Tuấn', short: 'PT', role: 'cv', title: 'Chuyên viên', officialTitle: 'Chuyên viên', email: 'tuanpm@sct.thanhhoa.gov.vn', phone: '0912345005', zaloVerified: true, color: '#D97706', status: 'Online', team: 't1' },
-      { id: 'u6', name: 'Nguyễn Thị Hương', short: 'NH', role: 'cv', title: 'Chuyên viên', officialTitle: 'Chuyên viên', email: 'huongnt@sct.thanhhoa.gov.vn', phone: '0912345006', zaloVerified: true, color: '#DB2777', status: 'Thực địa', team: 't1' },
-      { id: 'u7', name: 'Hoàng Văn Đức', short: 'HD', role: 'tt', title: 'Tổ trưởng Tổ Tài chính KS', officialTitle: 'Chuyên viên', email: 'duchv@sct.thanhhoa.gov.vn', phone: '0912345007', zaloVerified: true, color: '#4F46E5', status: 'Online', team: 't2' },
-      { id: 'u8', name: 'Bùi Thị Mai', short: 'BM', role: 'cv', title: 'Chuyên viên', officialTitle: 'Chuyên viên', email: 'maibt@sct.thanhhoa.gov.vn', phone: '0912345008', zaloVerified: false, color: '#EA580C', status: 'Online', team: 't2' },
-      { id: 'u9', name: 'Đặng Xuân Hùng', short: 'DH', role: 'tt', title: 'Tổ trưởng Tổ Kiểm tra – Xử lý', officialTitle: 'Chuyên viên', email: 'hungdx@sct.thanhhoa.gov.vn', phone: '0912345009', zaloVerified: true, color: '#0D9488', status: 'Thực địa', team: 't3' },
-      { id: 'u10', name: 'Trịnh Văn Kiên', short: 'TK', role: 'cv', title: 'Chuyên viên', officialTitle: 'Chuyên viên', email: 'kientv@sct.thanhhoa.gov.vn', phone: '0912345010', zaloVerified: true, color: '#6366F1', status: 'Online', team: 't3' },
-      { id: 'u11', name: 'Lê Thị Thu Hà', short: 'LH', role: 'cv', title: 'Chuyên viên', officialTitle: 'Chuyên viên', email: 'haltt@sct.thanhhoa.gov.vn', phone: '0912345011', zaloVerified: true, color: '#EC4899', status: 'Online', team: 't4' },
-      { id: 'u12', name: 'Nguyễn Đức Anh', short: 'NA', role: 'cv', title: 'Chuyên viên', officialTitle: 'Chuyên viên', email: 'anhnd@sct.thanhhoa.gov.vn', phone: '0912345012', zaloVerified: true, color: '#16A34A', status: 'Nghỉ phép', team: 't4' },
-      { id: 'lds1', name: 'Đỗ Quang Hùng', short: 'QH', role: 'lds', title: 'Phó Giám đốc Sở Công Thương', officialTitle: 'Lãnh đạo Sở', email: 'hungdq@sct.thanhhoa.gov.vn', phone: '0912345099', zaloVerified: true, color: '#1E3A8A', status: 'Online' }
+      { id: 'u1', name: 'Nguyễn Văn Thành', short: 'VT', role: 'tp', title: 'Quyền Trưởng phòng', officialTitle: 'Trưởng phòng', area: 'Phụ trách chung toàn Phòng', communes: 'Toàn tỉnh Thanh Hóa (Điều phối chung)', email: 'thanhnv@sct.thanhhoa.gov.vn', phone: '0912345001', zaloVerified: true, color: '#2563EB', status: 'Online' },
+      { id: 'u2', name: 'Nguyễn Đức Chung', short: 'ĐC', role: 'pp', title: 'Phó Trưởng phòng', officialTitle: 'Phó trưởng phòng', area: 'Nghi Sơn', communes: 'Ngọc Sơn, Tân Dân, Hải Lĩnh, Tĩnh Gia, Đào Duy Từ, Hải Bình, Trúc Lâm, Nghi Sơn, Các Sơn, Trường Lâm', email: 'chungnd@sct.thanhhoa.gov.vn', phone: '0912345002', zaloVerified: true, color: '#7C3AED', status: 'Online' },
+      { id: 'u3', name: 'Nguyễn Văn Tĩnh', short: 'VT', role: 'pp', title: 'Phó Trưởng phòng', officialTitle: 'Phó trưởng phòng', area: 'Như Xuân, Thường Xuân', communes: 'Như Xuân, Thượng Ninh, Hóa Quỳ, Thanh Quân, Xuân Bình, Thanh Phong / Bát Mọt, Vạn Xuân, Yên Nhân, Lương Sơn, Thường Xuân, Luận Thành, Tân Thành, Thắng Lộc, Xuân Chinh', email: 'tinhnv@sct.thanhhoa.gov.vn', phone: '0912345003', zaloVerified: true, color: '#0891B2', status: 'Online' },
+      { id: 'u4', name: 'Lê Quang Chánh', short: 'QC', role: 'pp', title: 'Phó Trưởng phòng', officialTitle: 'Phó trưởng phòng', area: 'Vĩnh Lộc, Bá Thước', communes: 'Vĩnh Lộc, Tây Đô, Biện Thượng / Bá Thước, Thiết Ống, Văn Nho, Điền Quang, Điền Lư, Quý Lương, Cổ Lũng, Pù Luông', email: 'chanhlq@sct.thanhhoa.gov.vn', phone: '0912345004', zaloVerified: true, color: '#059669', status: 'Đang họp' },
+      { id: 'u5', name: 'Đới Xuân Anh', short: 'XA', role: 'cv', title: 'Chuyên viên', officialTitle: 'Chuyên viên', area: 'Cẩm Thủy, Thiệu Hóa, Quảng Xương', communes: 'Cẩm Thủy, Cẩm Thạch, Cẩm Tú, Cẩm Vân, Cẩm Tân / Thiệu Hóa, Thiệu Quang, Thiệu Tiến, Thiệu Toán, Thiệu Trung / Lưu Vệ, Quảng Yên, Quảng Ngọc, Quảng Ninh, Quảng Bình, Tiên Trang, Quảng Chính', email: 'anhdx@sct.thanhhoa.gov.vn', phone: '0912345005', zaloVerified: true, color: '#D97706', status: 'Online' },
+      { id: 'u6', name: 'Lương Văn Hải', short: 'VH', role: 'cv', title: 'Chuyên viên', officialTitle: 'Chuyên viên', area: 'Thọ Xuân, Quan Sơn, Quan Hóa', communes: 'Thọ Xuân, Thọ Long, Xuân Hòa, Sao Vàng, Lam Sơn, Thọ Lập, Xuân Tín, Xuân Lập / Quan Sơn (10 xã) / Quan Hóa (6 xã)', email: 'hailv@sct.thanhhoa.gov.vn', phone: '0912345006', zaloVerified: true, color: '#DB2777', status: 'Thực địa' },
+      { id: 'u7', name: 'Trương Thị Liên', short: 'TL', role: 'cv', title: 'Chuyên viên (Tổng hợp)', officialTitle: 'Chuyên viên', area: 'Thạch Thành, Hậu Lộc, Nga Sơn', communes: 'Thạch Quảng, Thạch Bình, Thành Vinh, Vân Du, Ngọc Trạo, Kim Tân / Triệu Lộc, Đông Thành, Hậu Lộc, Hoa Lộc, Vạn Lộc / Nga Sơn (6 xã)', email: 'lientt@sct.thanhhoa.gov.vn', phone: '0912345007', zaloVerified: true, color: '#4F46E5', status: 'Online' },
+      { id: 'u8', name: 'Trịnh Thị Quyên', short: 'TQ', role: 'cv', title: 'Chuyên viên', officialTitle: 'Chuyên viên', area: 'Ngọc Lặc, Triệu Sơn', communes: 'Ngọc Lặc, Thạch Lập, Ngọc Liên, Minh Sơn, Nguyệt Ấn, Kiên Thọ / Thọ Bình, Triệu Sơn, Thọ Ngọc, Thọ Phú, Hợp Tiến, An Nông, Tân Ninh, Đồng Tiến', email: 'quyentt@sct.thanhhoa.gov.vn', phone: '0912345008', zaloVerified: false, color: '#EA580C', status: 'Online' },
+      { id: 'u9', name: 'Vũ Đình Hùng', short: 'ĐH', role: 'cv', title: 'Chuyên viên (Tổ trưởng Đ7.1)', officialTitle: 'Chuyên viên', area: 'Yên Định, Mường Lát', communes: 'Quý Lộc, Yên Định, Yên Trường, Yên Phú, Yên Ninh, Định Tân, Định Hòa / Quang Chiểu, Mường Lát, Pù Nhi, Nhi Sơn, Mường Lý, Trung Lý, Mường Chanh, Tam Chung', email: 'hungvd@sct.thanhhoa.gov.vn', phone: '0912345009', zaloVerified: true, color: '#0D9488', status: 'Thực địa' },
+      { id: 'u10', name: 'Nguyễn Thị Phương Thảo', short: 'PT', role: 'cv', title: 'Chuyên viên', officialTitle: 'Chuyên viên', area: 'Như Thanh, Nông Cống', communes: 'Xuân Thái, Xuân Du, Mậu Lâm, Như Thanh, Yên Thọ, Thanh Kỳ / Nông Cống, Thắng Lợi, Trung Chính, Trường Văn, Thăng Bình, Tượng Lĩnh, Công Chính', email: 'thaontp@sct.thanhhoa.gov.vn', phone: '0912345010', zaloVerified: true, color: '#6366F1', status: 'Online' },
+      { id: 'u11', name: 'Hoàng Thị Thu Thủy', short: 'TT', role: 'cv', title: 'Chuyên viên', officialTitle: 'Chuyên viên', area: 'Hà Trung, Hoằng Hóa, Sầm Sơn, Bỉm Sơn', communes: 'Hà Long, Hà Trung, Tống Sơn, Hoạt Giang, Lĩnh Toại / Hoằng Hóa (8 xã) / Sầm Sơn, Nam Sầm Sơn / Bỉm Sơn, Quang Trung', email: 'thuyhtt@sct.thanhhoa.gov.vn', phone: '0912345011', zaloVerified: true, color: '#EC4899', status: 'Online' },
+      { id: 'u12', name: 'Đặng Văn Thành', short: 'ĐT', role: 'cv', title: 'Viên chức biệt phái (Đ8.5)', officialTitle: 'Chuyên viên', area: 'TP Thanh Hóa cũ, Đông Sơn, Lang Chánh', communes: 'Hạc Thành, Đông Quang, Quảng Phú, Đông Sơn, Đông Tiến, Hàm Rồng, Nguyệt Viên / Linh Sơn, Đồng Lương, Giao An, Văn Phú, Yên Thắng, Yên Khương', email: 'thanhdv@sct.thanhhoa.gov.vn', phone: '0912345012', zaloVerified: true, color: '#16A34A', status: 'Online' },
+      { id: 'lds1', name: 'Đỗ Quang Hùng', short: 'QH', role: 'lds', title: 'Phó Giám đốc Sở Công Thương', officialTitle: 'Lãnh đạo Sở', area: 'Chỉ đạo lĩnh vực ĐCKS', communes: 'Chỉ xem & Ghi ý kiến chỉ đạo (Điều 15)', email: 'hungdq@sct.thanhhoa.gov.vn', phone: '0912345099', zaloVerified: true, color: '#1E3A8A', status: 'Online' }
     ];
 
+    // 5 Tổ công tác chính thức (Phụ lục III) + 1 Tổ chuyên đề do CV làm Tổ trưởng (Điều 7.1 & Phụ lục I.9a)
     let TEAMS = [
-      { id: 't1', name: 'Tổ Cấp phép', type: 'Thường xuyên', desc: 'Tiếp nhận, thẩm định hồ sơ cấp phép, gia hạn, phê duyệt trữ lượng khoáng sản.', leaderId: 'u4', ppId: 'u2', members: ['u4', 'u5', 'u6'], progress: 78, color: '#3B82F6', bg: '#EFF6FF' },
-      { id: 't2', name: 'Tổ Tài chính khoáng sản', type: 'Thường xuyên', desc: 'Tính tiền cấp quyền khai thác khoáng sản và theo dõi nghĩa vụ tài chính.', leaderId: 'u7', ppId: 'u3', members: ['u7', 'u8'], progress: 65, color: '#8B5CF6', bg: '#F5F3FF' },
-      { id: 't3', name: 'Tổ Kiểm tra – Xử lý', type: 'Thường xuyên', desc: 'Kiểm tra thực địa, xử lý vi phạm và thẩm định đề án đóng cửa mỏ.', leaderId: 'u9', ppId: 'u3', members: ['u9', 'u10'], progress: 52, color: '#10B981', bg: '#ECFDF5' },
-      { id: 't4', name: 'Tổ Đấu giá QKT đợt 2', type: 'Theo nhiệm vụ', desc: 'Chuẩn bị hồ sơ, giá khởi điểm và tổ chức đấu giá quyền khai thác 06 mỏ đợt 2/2026.', leaderId: 'u2', ppId: 'u2', members: ['u2', 'u5', 'u11', 'u12'], startDate: '2026-11-01', endDate: '2026-12-30', progress: 84, color: '#F59E0B', bg: '#FFFBEB',
+      { id: 't1', name: 'Tổ KH 403/KH-UBND – Xử lý vi phạm', type: 'Theo nhiệm vụ', desc: 'Rà soát, kiểm tra, xử lý vi phạm 139 mỏ cấp phép không qua đấu giá theo 5 nhóm mỏ; xử lý tồn đọng; báo cáo trước ngày 15 hằng tháng.', leaderId: 'u1', coordinatorId: 'u12', members: ['u1', 'u12', 'u5', 'u10', 'u11'], progress: 76, color: '#3B82F6', bg: '#EFF6FF',
         milestones: [
-          { date: '2026-11-15', label: 'Chốt danh mục mỏ đấu giá' },
-          { date: '2026-12-05', label: 'Phê duyệt giá khởi điểm' },
+          { date: '2026-12-15', label: 'Báo cáo tiến độ 5 nhóm mỏ tháng 12' },
+          { date: '2027-01-15', label: 'Hoàn tất rà soát 139 mỏ không đấu giá' }
+        ]
+      },
+      { id: 't2', name: 'Tổ Khoáng sản cát', type: 'Thường xuyên', desc: 'Quản lý hoạt động khai thác cát, sỏi lòng sông, lòng hồ; nâng công suất, cấp phép cơ chế đặc thù; bảo đảm nguồn cung cát phục vụ dự án.', leaderId: 'u1', coordinatorId: 'u9', members: ['u1', 'u9', 'u5', 'u6'], progress: 82, color: '#0EA5E9', bg: '#F0F9FF' },
+      { id: 't3', name: 'Tổ Thăm dò, Trữ lượng & Quy hoạch', type: 'Thường xuyên', desc: 'Thẩm định đề án thăm dò, báo cáo kết quả thăm dò, phê duyệt trữ lượng; Phương án quản lý địa chất, khoáng sản; đóng cửa mỏ.', leaderId: 'u2', coordinatorId: 'u7', members: ['u2', 'u7', 'u10', 'u11'], progress: 74, color: '#8B5CF6', bg: '#F5F3FF' },
+      { id: 't4', name: 'Tổ Tài chính KS, Tiền cấp quyền & Đấu giá', type: 'Thường xuyên', desc: 'Tính, quyết toán tiền cấp quyền; nghĩa vụ tài chính; kế hoạch, hồ sơ, tổ chức đấu giá quyền khai thác và theo dõi tiền trúng đấu giá.', leaderId: 'u3', coordinatorId: 'u8', members: ['u3', 'u8', 'u6', 'u5'], progress: 68, color: '#F59E0B', bg: '#FFFBEB',
+        milestones: [
+          { date: '2026-12-12', label: 'Chốt giá khởi điểm đấu giá QKT đợt 2' },
           { date: '2026-12-22', label: 'Tổ chức phiên đấu giá đợt 2' }
+        ]
+      },
+      { id: 't5', name: 'Tổ Thanh tra, Kiểm tra & Pháp chế', type: 'Thường xuyên', desc: 'Kế hoạch kiểm tra định kỳ/đột xuất; phối hợp thanh tra, kiểm toán, công an; xử lý VPHC; xây dựng, rà soát VBQPPL.', leaderId: 'u4', coordinatorId: 'u12', members: ['u4', 'u9', 'u12', 'u8'], progress: 62, color: '#10B981', bg: '#ECFDF5' },
+      { id: 't6', name: 'Tổ Đề án Khu vực cấm HĐKS (Chuyên đề)', type: 'Theo nhiệm vụ', desc: 'Xây dựng Đề án khoanh định khu vực cấm, tạm thời cấm hoạt động khoáng sản (Chuyên viên được giao làm Tổ trưởng theo Điều 7.1 & Phụ lục I.9a).', leaderId: 'u9', coordinatorId: 'u9', members: ['u9', 'u5', 'u6', 'u10'], progress: 58, color: '#14B8A6', bg: '#F0FDFA',
+        milestones: [
+          { date: '2026-12-18', label: 'Tổng hợp ranh giới khu vực cấm từ UBND xã' },
+          { date: '2026-12-30', label: 'Trình dự thảo Đề án lên Quyền Trưởng phòng' }
         ]
       }
     ];
 
     const TTHC_PROCEDURES = [
       { id: 'p1', name: 'Cấp giấy phép khai thác khoáng sản', totalDays: 27, steps: [
-        { name: 'Tiếp nhận', days: 3 }, { name: 'Thẩm định', days: 10 }, { name: 'Kiểm tra thực địa', days: 5 }, { name: 'Lấy ý kiến ngành', days: 7 }, { name: 'Dự thảo, trình eOffice', days: 2 }
+        { name: 'Tiếp nhận & KT hồ sơ (2đ)', days: 3 }, { name: 'Thẩm định', days: 10 }, { name: 'Kiểm tra thực địa', days: 5 }, { name: 'Lấy ý kiến ngành', days: 7 }, { name: 'Dự thảo, trình eOffice', days: 2 }
       ]},
       { id: 'p2', name: 'Gia hạn giấy phép khai thác', totalDays: 12, steps: [
-        { name: 'Tiếp nhận', days: 2 }, { name: 'Thẩm định', days: 8 }, { name: 'Dự thảo, trình eOffice', days: 2 }
+        { name: 'Tiếp nhận & KT hồ sơ (2đ)', days: 2 }, { name: 'Thẩm định', days: 8 }, { name: 'Dự thảo, trình eOffice', days: 2 }
       ]},
       { id: 'p3', name: 'Phê duyệt trữ lượng khoáng sản', totalDays: 28, steps: [
-        { name: 'Tiếp nhận', days: 3 }, { name: 'Thẩm định', days: 15 }, { name: 'Hội đồng thẩm định', days: 7 }, { name: 'Dự thảo, trình eOffice', days: 3 }
+        { name: 'Tiếp nhận & KT hồ sơ (2đ)', days: 3 }, { name: 'Thẩm định', days: 15 }, { name: 'Hội đồng thẩm định', days: 7 }, { name: 'Dự thảo, trình eOffice', days: 3 }
       ]},
       { id: 'p4', name: 'Đóng cửa mỏ khoáng sản', totalDays: 20, steps: [
-        { name: 'Tiếp nhận', days: 2 }, { name: 'Thẩm định đề án', days: 10 }, { name: 'Kiểm tra thực địa', days: 5 }, { name: 'Dự thảo, trình eOffice', days: 3 }
+        { name: 'Tiếp nhận & KT hồ sơ (2đ)', days: 2 }, { name: 'Thẩm định đề án', days: 10 }, { name: 'Kiểm tra thực địa', days: 5 }, { name: 'Dự thảo, trình eOffice', days: 3 }
       ]},
       { id: 'p5', name: 'Tính tiền cấp quyền khai thác', totalDays: 12, steps: [
-        { name: 'Tiếp nhận', days: 2 }, { name: 'Tính toán, thẩm định', days: 8 }, { name: 'Dự thảo, trình eOffice', days: 2 }
+        { name: 'Tiếp nhận & KT hồ sơ (2đ)', days: 2 }, { name: 'Tính toán, thẩm định', days: 8 }, { name: 'Dự thảo, trình eOffice', days: 2 }
       ]},
       { id: 'p6', name: 'Trả lại giấy phép / một phần diện tích', totalDays: 18, steps: [
-        { name: 'Tiếp nhận', days: 2 }, { name: 'Thẩm định', days: 10 }, { name: 'Kiểm tra thực địa', days: 3 }, { name: 'Dự thảo, trình eOffice', days: 3 }
+        { name: 'Tiếp nhận & KT hồ sơ (2đ)', days: 2 }, { name: 'Thẩm định', days: 10 }, { name: 'Kiểm tra thực địa', days: 3 }, { name: 'Dự thảo, trình eOffice', days: 3 }
       ]}
     ];
 
     let nextTaskNum = 416;
     let TASKS = [
       {
-        id: 'NV-0381', title: 'Cấp GP khai thác đá xây dựng mỏ Hà Lĩnh – Công ty TNHH Minh Sơn',
-        type: 'TTHC', procId: 'p1', source: 'eOffice', docIn: '1842/UBND-CN', oneStopCode: '000.00.24.H56-261112-0014',
-        ownerId: 'u5', coOwners: ['u6'], watchers: ['u2'], teamId: 't1', priority: 'Khẩn',
-        startDate: '2026-11-12', dueDate: '2026-12-08', status: 'Đang xử lý', progress: 75,
-        stepIndex: 3, mineId: 'm1', hasBlocker: true, blockerNote: 'Chưa nhận được văn bản góp ý của Sở NN&PTNT về ranh giới rừng phòng hộ.',
+        id: 'NV-0381', title: 'Rà soát, xử lý vi phạm mỏ đá vôi Hà Lĩnh (Nhóm 2 – KH 403/KH-UBND)',
+        type: 'UBND tỉnh giao', procId: null, source: 'eOffice', docIn: '403/KH-UBND', oneStopCode: '',
+        ownerId: 'u11', coOwners: ['u12'], watchers: ['u1', 'lds1'], teamId: 't1', priority: 'Khẩn',
+        startDate: '2026-11-25', dueDate: '2026-12-08', status: 'Đang xử lý', progress: 75,
+        stepIndex: 0, mineId: 'm1', hasBlocker: true, blockerNote: 'Chưa nhận được văn bản phối hợp của UBND xã Hà Lĩnh về hiện trạng mốc giới.',
         lastUpdated: '2026-12-07', returnedCount: 0,
         checklist: [
-          { text: 'Kiểm tra hồ sơ pháp lý & tọa độ VN-2000', done: true },
-          { text: 'Biên bản kiểm tra thực địa mỏ Hà Lĩnh', done: true },
-          { text: 'Tổng hợp ý kiến các sở ngành liên quan', done: false },
-          { text: 'Dự thảo Tờ trình & Quyết định trên eOffice', done: false }
+          { text: 'Kiểm tra hồ sơ pháp lý & tọa độ VN-2000 mỏ Hà Lĩnh', done: true },
+          { text: 'Biên bản kiểm tra thực địa theo KH 403', done: true },
+          { text: 'Tổng hợp số liệu báo cáo trước ngày 15 hằng tháng', done: false }
         ],
         logs: [
-          { at: '09/12/2026 16:35', by: 'Phạm Minh Tuấn', text: 'Đã gọi điện đôn đốc Sở NN&PTNT, đề xuất TP ký công văn nhắc.' },
-          { at: '02/12/2026 14:20', by: 'Lê Hoàng Nam', text: 'Hoàn tất kiểm tra thực địa, chuyển bước Lấy ý kiến ngành.' }
+          { at: '09/12/2026 16:25', by: 'Hoàng Thị Thu Thủy', text: 'Đã đôn đốc UBND xã Hà Lĩnh, đề xuất Quyền TP ký công văn nhắc.' },
+          { at: '02/12/2026 14:20', by: 'Đặng Văn Thành', text: 'Theo dõi chung Tổ 403: đã cập nhật vào nhóm 2 cần xử lý gấp.' }
         ],
         resultDocs: [], pauseHistory: []
       },
       {
-        id: 'NV-0398', title: 'Thẩm định gia hạn GP khai thác cát sông Mã – HTX Tân Tiến',
+        id: 'NV-0398', title: 'Thẩm định gia hạn GP khai thác cát sông Mã – HTX Tân Tiến (Thiệu Hóa)',
         type: 'TTHC', procId: 'p2', source: 'eOffice', docIn: '2015/SCT-VP', oneStopCode: '000.00.24.H56-261128-0088',
-        ownerId: 'u5', coOwners: ['u4'], watchers: ['u2'], teamId: 't1', priority: 'Cao',
+        ownerId: 'u5', coOwners: ['u9'], watchers: ['u1'], teamId: 't2', priority: 'Cao',
         startDate: '2026-11-28', dueDate: '2026-12-12', status: 'Đang xử lý', progress: 85,
         stepIndex: 2, mineId: 'm2', hasBlocker: false, blockerNote: '',
         lastUpdated: '2026-12-10', returnedCount: 0,
         checklist: [
-          { text: 'Đối chiếu nghĩa vụ tài chính còn lại', done: true },
-          { text: 'Thẩm định trữ lượng còn lại trong ranh giới', done: true },
-          { text: 'Dự thảo văn bản trình Lãnh đạo Sở trên eOffice', done: true }
+          { text: 'Kiểm tra thành phần hồ sơ trong 02 ngày lịch (Đ10.1)', done: true },
+          { text: 'Thẩm định trữ lượng cát còn lại & nghĩa vụ tài chính', done: true },
+          { text: 'Dự thảo tờ trình trên eOffice (trình thẳng TP theo Đ11.3)', done: true }
         ],
-        logs: [{ at: '10/12/2026 09:15', by: 'Phạm Minh Tuấn', text: 'Đã hoàn thiện dự thảo tờ trình trên eOffice, sẵn sàng báo cáo hoàn thành.' }],
+        logs: [{ at: '10/12/2026 09:15', by: 'Đới Xuân Anh', text: 'Đã hoàn thiện dự thảo tờ trình trên eOffice (Tổ Khoáng sản cát do Quyền TP làm Tổ trưởng).' }],
         resultDocs: [], pauseHistory: []
       },
       {
-        id: 'NV-0402', title: 'Tính tiền cấp quyền khai thác đợt bổ sung mỏ đất san lấp Triệu Sơn',
-        type: 'TTHC', procId: 'p5', source: 'TP giao', docIn: '1980/UBND-KTTC', oneStopCode: '000.00.24.H56-261201-0021',
-        ownerId: 'u8', coOwners: ['u7'], watchers: ['u3'], teamId: 't2', priority: 'Cao',
+        id: 'NV-0402', title: 'Thẩm định báo cáo kết quả thăm dò trữ lượng mỏ đá vôi Nông Cống',
+        type: 'TTHC', procId: 'p3', source: 'TP giao', docIn: '1980/UBND-CN', oneStopCode: '000.00.24.H56-261201-0021',
+        ownerId: 'u10', coOwners: ['u7'], watchers: ['u2'], teamId: 't3', priority: 'Cao',
         startDate: '2026-12-01', dueDate: '2026-12-15', status: 'Chờ Tổ trưởng xác nhận', progress: 100,
-        stepIndex: 2, mineId: 'm3', hasBlocker: false, blockerNote: '',
+        stepIndex: 3, mineId: 'm4', hasBlocker: false, blockerNote: '',
         lastUpdated: '2026-12-09', reportDate: '2026-12-09', returnedCount: 0,
         checklist: [
-          { text: 'Kiểm tra bảng tính trữ lượng quy đổi', done: true },
-          { text: 'Áp giá tính thuế tài nguyên năm 2026', done: true },
-          { text: 'Trình dự thảo quyết định phê duyệt tiền CQKT', done: true }
+          { text: 'Kiểm tra hồ sơ trình Hội đồng thăm dò', done: true },
+          { text: 'Xin ý kiến phối hợp Phó TP Nguyễn Đức Chung (24h)', done: true },
+          { text: 'Trình dự thảo quyết định phê duyệt trữ lượng trên eOffice', done: true }
         ],
-        logs: [{ at: '09/12/2026 15:40', by: 'Bùi Thị Mai', text: 'Đã báo cáo hoàn thành kèm văn bản số 412/TTr-ĐCKS trên eOffice.' }],
-        resultDocs: [{ number: '412/TTr-ĐCKS', date: '09/12/2026', summary: 'Tờ trình phê duyệt tiền cấp quyền khai thác mỏ đất Triệu Sơn', eofficeStatus: 'Đã trình Lãnh đạo Sở ký' }],
-        resultSummary: 'Đã hoàn tất tính toán đúng công thức Nghị định 67, trình Lãnh đạo Sở ký trên eOffice.',
+        logs: [{ at: '09/12/2026 15:40', by: 'Nguyễn Thị Phương Thảo', text: 'Đã báo cáo hoàn thành kèm Tờ trình 412/TTr-ĐCKS, chờ Tổ trưởng Nguyễn Đức Chung xác nhận.' }],
+        resultDocs: [{ number: '412/TTr-ĐCKS', date: '09/12/2026', summary: 'Tờ trình phê duyệt trữ lượng mỏ đá vôi Nông Cống', eofficeStatus: 'Đã trình Lãnh đạo Sở ký' }],
+        resultSummary: 'Hội đồng thăm dò đã thông qua, trình dự thảo quyết định trên eOffice.',
         pauseHistory: []
       },
       {
-        id: 'NV-0405', title: 'Tham mưu báo cáo UBND tỉnh về tình hình hoạt động khai thác đá khu vực Yên Định',
-        type: 'UBND tỉnh giao', procId: null, source: 'eOffice', docIn: '16520/UBND-CN', oneStopCode: '',
-        ownerId: 'u6', coOwners: ['u5'], watchers: ['u2', 'lds1'], teamId: 't1', priority: 'Khẩn',
-        startDate: '2026-12-02', dueDate: '2026-12-13', status: 'Chờ Trưởng phòng xác nhận', progress: 100,
-        stepIndex: 0, mineId: 'm4', hasBlocker: false, blockerNote: '',
-        lastUpdated: '2026-12-08', reportDate: '2026-12-08', returnedCount: 0,
-        ttNote: 'Đã đối chiếu số liệu trên eOffice, số liệu chính xác. Đề nghị Trưởng phòng xác nhận.',
-        checklist: [{ text: 'Tổng hợp báo cáo của UBND huyện Yên Định', done: true }, { text: 'Rà soát 04 mỏ đá đang hoạt động', done: true }],
-        logs: [
-          { at: '08/12/2026 11:20', by: 'Lê Hoàng Nam', text: 'Tổ trưởng đã xác nhận kết quả, chuyển Trưởng phòng.' },
-          { at: '08/12/2026 09:05', by: 'Nguyễn Thị Hương', text: 'Báo cáo hoàn thành kèm Báo cáo số 398/BC-SCT.' }
+        id: 'NV-0404', title: 'Tổng hợp ranh giới khu vực cấm HĐKS địa bàn Cẩm Thủy – Thiệu Hóa – Quảng Xương',
+        type: 'Nội bộ', procId: null, source: 'Tổ trưởng giao', docIn: '310/KH-ĐCKS', oneStopCode: '',
+        ownerId: 'u5', coOwners: ['u6'], watchers: ['u9', 'u1'], teamId: 't6', priority: 'Cao',
+        startDate: '2026-12-03', dueDate: '2026-12-14', status: 'Chờ Tổ trưởng xác nhận', progress: 100,
+        stepIndex: 0, mineId: null, hasBlocker: false, blockerNote: '',
+        lastUpdated: '2026-12-09', reportDate: '2026-12-09', returnedCount: 0,
+        checklist: [
+          { text: 'Đối chiếu tọa độ VN-2000 khu vực di tích, rừng phòng hộ', done: true },
+          { text: 'Tổng hợp phụ lục bản đồ trình Tổ trưởng Vũ Đình Hùng', done: true }
         ],
-        resultDocs: [{ number: '398/BC-SCT', date: '08/12/2026', summary: 'Báo cáo UBND tỉnh kết quả rà soát khai thác đá tại Yên Định', eofficeStatus: 'Đã trình Lãnh đạo Sở ký' }],
-        resultSummary: 'Đã tổng hợp đầy đủ 4 mỏ, đề xuất phương án chấn chỉnh an toàn nổ mìn.',
+        logs: [{ at: '09/12/2026 16:05', by: 'Đới Xuân Anh', text: 'Báo cáo hoàn thành phần địa bàn phụ trách (Số VB: 415/BC-ĐCKS), chờ Tổ trưởng Vũ Đình Hùng xác nhận.' }],
+        resultDocs: [{ number: '415/BC-ĐCKS', date: '09/12/2026', summary: 'Báo cáo rà soát khu vực cấm HĐKS địa bàn Cẩm Thủy, Thiệu Hóa, Quảng Xương', eofficeStatus: 'Đã trình Lãnh đạo Sở ký' }],
+        resultSummary: 'Đã tổng hợp đủ 17 xã, phường theo địa giới hành chính mới.',
+        pauseHistory: []
+      },
+      {
+        id: 'NV-0405', title: 'Tính tiền cấp quyền khai thác đợt bổ sung mỏ đất san lấp Đồng Tiến (Triệu Sơn)',
+        type: 'TTHC', procId: 'p5', source: 'eOffice', docIn: '16520/UBND-KTTC', oneStopCode: '000.00.24.H56-261202-0019',
+        ownerId: 'u8', coOwners: ['u5'], watchers: ['u3', 'lds1'], teamId: 't4', priority: 'Khẩn',
+        startDate: '2026-12-02', dueDate: '2026-12-13', status: 'Chờ Trưởng phòng xác nhận', progress: 100,
+        stepIndex: 2, mineId: 'm3', hasBlocker: false, blockerNote: '',
+        lastUpdated: '2026-12-08', reportDate: '2026-12-08', returnedCount: 0,
+        ttNote: 'Tổ trưởng Nguyễn Văn Tĩnh đã đối chiếu công thức tính tiền CQKT trên eOffice. Kính trình Quyền Trưởng phòng xác nhận.',
+        checklist: [{ text: 'Đối chiếu bảng tính thuế tài nguyên năm 2026', done: true }, { text: 'Trình dự thảo quyết định trên eOffice', done: true }],
+        logs: [
+          { at: '08/12/2026 11:20', by: 'Nguyễn Văn Tĩnh', text: 'Tổ trưởng Tổ Tài chính KS đã xác nhận kết quả, chuyển Quyền Trưởng phòng.' },
+          { at: '08/12/2026 09:05', by: 'Trịnh Thị Quyên', text: 'Báo cáo hoàn thành kèm Tờ trình số 398/TTr-SCT.' }
+        ],
+        resultDocs: [{ number: '398/TTr-SCT', date: '08/12/2026', summary: 'Tờ trình phê duyệt tiền cấp quyền khai thác mỏ Đồng Tiến', eofficeStatus: 'Đã trình Lãnh đạo Sở ký' }],
+        resultSummary: 'Đã tính toán đúng quy định Nghị định 193/2025/NĐ-CP và phối hợp cơ quan thuế.',
         pauseHistory: []
       },
       {
         id: 'NV-0407', title: 'Thẩm định đề án đóng cửa mỏ quặng sắt Như Xuân – Công ty CP Khoáng sản Lam Sơn',
         type: 'TTHC', procId: 'p4', source: 'eOffice', docIn: '2055/SCT-ĐCKS', oneStopCode: '000.00.24.H56-261120-0045',
-        ownerId: 'u10', coOwners: ['u9'], watchers: ['u3'], teamId: 't3', priority: 'Trung bình',
+        ownerId: 'u3', coOwners: ['u10'], watchers: ['u2'], teamId: 't3', priority: 'Trung bình',
         startDate: '2026-11-20', dueDate: '2026-12-18', status: 'Tạm dừng', progress: 45,
         stepIndex: 1, mineId: 'm5', hasBlocker: false, blockerNote: '',
         lastUpdated: '2026-12-04', returnedCount: 0,
         checklist: [
-          { text: 'Kiểm tra hồ sơ đề án đóng cửa mỏ', done: true },
+          { text: 'Kiểm tra thành phần hồ sơ đề án đóng cửa mỏ (2 ngày lịch)', done: true },
           { text: 'Yêu cầu bổ sung bản đồ hiện trạng kết thúc khai thác', done: true },
-          { text: 'Kiểm tra thực địa phục hồi môi trường', done: false }
+          { text: 'Nghiệm thu thực địa phục hồi môi trường', done: false }
         ],
-        logs: [{ at: '04/12/2026 10:10', by: 'Trịnh Văn Kiên', text: 'Tạm dừng đồng hồ theo CV số 388/SCT-ĐCKS yêu cầu DN bổ sung bản đồ hiện trạng.' }],
+        logs: [{ at: '04/12/2026 10:10', by: 'Nguyễn Văn Tĩnh', text: 'Tạm dừng đồng hồ theo CV số 388/SCT-ĐCKS yêu cầu DN bổ sung bản đồ hiện trạng.' }],
         resultDocs: [],
         pauseHistory: [{ start: '2026-12-04', end: null, reason: 'Yêu cầu doanh nghiệp bổ sung bản đồ hiện trạng kết thúc khai thác tỷ lệ 1/1000', docNum: '388/SCT-ĐCKS' }]
       },
       {
         id: 'NV-0409', title: 'Xây dựng phương án đấu giá quyền khai thác 06 mỏ khoáng sản đợt 2/2026',
         type: 'LĐ Sở giao', procId: null, source: 'TP giao', docIn: '112/TB-SCT', oneStopCode: '',
-        ownerId: 'u11', coOwners: ['u5', 'u12'], watchers: ['u2', 'lds1'], teamId: 't4', priority: 'Cao',
+        ownerId: 'u8', coOwners: ['u5', 'u6'], watchers: ['u3', 'lds1'], teamId: 't4', priority: 'Cao',
         startDate: '2026-11-18', dueDate: '2026-12-20', status: 'Đang xử lý', progress: 70,
         stepIndex: 0, mineId: null, hasBlocker: false, blockerNote: '',
-        lastUpdated: '2026-12-10', returnedCount: 0,
+        lastUpdated: '2026-12-09', returnedCount: 0,
         checklist: [
           { text: 'Rà soát quy hoạch sử dụng đất 6 khu vực mỏ', done: true },
           { text: 'Xác định tiền đặt trước và bước giá', done: true },
           { text: 'Hoàn thiện hồ sơ mời đấu giá trình Hội đồng', done: false }
         ],
-        logs: [{ at: '10/12/2026 08:40', by: 'Lê Thị Thu Hà', text: 'Đã hoàn thành dự thảo giá khởi điểm 6 mỏ, đang rà soát bước giá.' }],
+        logs: [{ at: '09/12/2026 16:15', by: 'Trịnh Thị Quyên', text: 'Đã hoàn thành dự thảo giá khởi điểm 6 mỏ, đang xin ý kiến phối hợp Tổ trưởng Nguyễn Văn Tĩnh.' }],
         resultDocs: [], pauseHistory: []
       },
       {
-        id: 'NV-0410', title: 'Kiểm tra đột xuất hoạt động khai thác đất san lấp tại xã Xuân Bình, Như Xuân',
+        id: 'NV-0410', title: 'Kiểm tra đột xuất hoạt động khai thác đất san lấp tại xã Yên Trường, Yên Định',
         type: 'Văn bản đến', procId: null, source: 'TP giao', docIn: '421/CV-UBND', oneStopCode: '',
-        ownerId: 'u9', coOwners: ['u10'], watchers: ['u3'], teamId: 't3', priority: 'Cao',
+        ownerId: 'u9', coOwners: ['u12'], watchers: ['u4'], teamId: 't5', priority: 'Cao',
         startDate: '2026-12-05', dueDate: '2026-12-12', status: 'Đang xử lý', progress: 60,
-        stepIndex: 0, mineId: null, hasBlocker: true, blockerNote: 'Cần phối hợp thêm cán bộ địa chính xã đo đạc lại mốc giới ngoài phạm vi cấp phép.',
-        lastUpdated: '2026-12-09', returnedCount: 0,
-        checklist: [{ text: 'Lập đoàn kiểm tra liên ngành', done: true }, { text: 'Lập biên bản làm việc tại hiện trường', done: true }, { text: 'Tham mưu văn bản xử lý vi phạm (nếu có)', done: false }],
-        logs: [{ at: '09/12/2026 16:50', by: 'Đặng Xuân Hùng', text: 'Đã kiểm tra thực địa, phát hiện dấu hiệu khai thác sát ranh giới.' }],
+        stepIndex: 0, mineId: null, hasBlocker: true, blockerNote: 'Cần phối hợp Công an xã & địa chính xã Yên Trường đo đạc lại mốc giới ngoài phạm vi cấp phép.',
+        lastUpdated: '2026-12-08', returnedCount: 0,
+        checklist: [{ text: 'Lập đoàn kiểm tra đột xuất theo Điều 13.4', done: true }, { text: 'Lập biên bản kiểm tra hiện trường', done: true }, { text: 'Tham mưu xử lý VPHC', done: false }],
+        logs: [{ at: '08/12/2026 16:50', by: 'Vũ Đình Hùng', text: 'Đã kiểm tra thực địa, phát hiện dấu hiệu khai thác sát ranh giới.' }],
         resultDocs: [], pauseHistory: []
       },
       {
-        id: 'NV-0411', title: 'Tổng hợp báo cáo định kỳ tình hình cấp phép khoáng sản tháng 12/2026',
+        id: 'NV-0411', title: 'Lập hồ sơ điện tử (PDF) các mỏ khoáng sản địa bàn Cẩm Thủy – Thiệu Hóa (Đ14.1)',
         type: 'Báo cáo định kỳ', procId: null, source: 'Tự thêm', docIn: '', oneStopCode: '',
         ownerId: 'u5', coOwners: [], watchers: ['u1'], teamId: null, priority: 'Trung bình',
-        startDate: '2026-12-08', dueDate: '2026-12-24', status: 'Đang xử lý', progress: 30,
+        startDate: '2026-12-08', dueDate: '2026-12-24', status: 'Đang xử lý', progress: 40,
         stepIndex: 0, mineId: null, hasBlocker: false, blockerNote: '',
-        lastUpdated: '2026-12-09', returnedCount: 0,
-        checklist: [{ text: 'Trích xuất số liệu hồ sơ tháng 12', done: true }, { text: 'Soạn thảo báo cáo trình Trưởng phòng', done: false }],
-        logs: [{ at: '09/12/2026 10:00', by: 'Phạm Minh Tuấn', text: 'Tự thêm nhiệm vụ báo cáo định kỳ tháng 12.' }],
+        lastUpdated: '2026-12-07', returnedCount: 0,
+        checklist: [{ text: 'Rà soát giấy phép, quyết định và nghĩa vụ tài chính từng mỏ', done: true }, { text: 'Hoàn thiện cấu trúc PDF nộp lưu trữ', done: false }],
+        logs: [{ at: '07/12/2026 10:00', by: 'Đới Xuân Anh', text: 'Tự thêm nhiệm vụ lập hồ sơ điện tử địa bàn theo Điều 14.1 Quy chế.' }],
         resultDocs: [], pauseHistory: []
       },
       {
-        id: 'NV-0379', title: 'Phê duyệt trữ lượng mỏ đá vôi làm VLXD thông thường tại Nông Cống',
-        type: 'TTHC', procId: 'p3', source: 'eOffice', docIn: '1720/SCT-VP', oneStopCode: '000.00.24.H56-261028-0009',
-        ownerId: 'u4', coOwners: ['u5'], watchers: ['u2', 'lds1'], teamId: 't1', priority: 'Trung bình',
+        id: 'NV-0379', title: 'Cấp GP khai thác đất san lấp phục vụ dự án tại xã Cẩm Vân, Cẩm Thủy',
+        type: 'TTHC', procId: 'p1', source: 'eOffice', docIn: '1720/SCT-VP', oneStopCode: '000.00.24.H56-261028-0009',
+        ownerId: 'u2', coOwners: ['u5'], watchers: ['u1', 'lds1'], teamId: 't3', priority: 'Trung bình',
         startDate: '2026-10-28', dueDate: '2026-12-04', status: 'Hoàn thành', progress: 100,
-        stepIndex: 3, mineId: 'm1', hasBlocker: false, blockerNote: '',
+        stepIndex: 4, mineId: 'm6', hasBlocker: false, blockerNote: '',
         lastUpdated: '2026-12-03', reportDate: '2026-12-02', completedDate: '2026-12-03', rating: 5, returnedCount: 0,
         tpNote: 'Hồ sơ thẩm định kỹ, trình trước hạn 2 ngày.',
-        checklist: [{ text: 'Họp Hội đồng thẩm định trữ lượng', done: true }, { text: 'Trình Quyết định phê duyệt', done: true }],
-        logs: [{ at: '03/12/2026 14:10', by: 'Nguyễn Văn Minh', text: 'Trưởng phòng xác nhận hoàn thành (5/5 sao).' }],
-        resultDocs: [{ number: '345/QĐ-UBND', date: '02/12/2026', summary: 'Quyết định phê duyệt trữ lượng mỏ đá vôi Nông Cống', eofficeStatus: 'Đã ban hành' }],
-        resultSummary: 'UBND tỉnh đã ban hành quyết định phê duyệt trữ lượng.',
+        checklist: [{ text: 'Họp thẩm định hồ sơ', done: true }, { text: 'Trình Quyết định cấp phép trên eOffice', done: true }],
+        logs: [{ at: '03/12/2026 14:10', by: 'Nguyễn Văn Thành', text: 'Quyền Trưởng phòng xác nhận hoàn thành (5/5 sao).' }],
+        resultDocs: [{ number: '345/QĐ-UBND', date: '02/12/2026', summary: 'Quyết định cấp phép khai thác khoáng sản xã Cẩm Vân', eofficeStatus: 'Đã ban hành' }],
+        resultSummary: 'UBND tỉnh đã ban hành quyết định cấp phép.',
         pauseHistory: []
       },
       {
-        id: 'NV-0412', title: 'Cấp GP khai thác đất san lấp phục vụ dự án đường ven biển – Công ty XD Trường Sơn',
+        id: 'NV-0412', title: 'Cấp GP khai thác đất san lấp phục vụ dự án đường ven biển – Nghi Sơn',
         type: 'TTHC', procId: 'p1', source: 'eOffice', docIn: '2104/UBND-CN', oneStopCode: '000.00.24.H56-261206-0033',
-        ownerId: 'u6', coOwners: ['u4'], watchers: ['u2'], teamId: 't1', priority: 'Cao',
-        startDate: '2026-12-06', dueDate: '2026-12-28', status: 'Đang xử lý', progress: 25,
-        stepIndex: 1, mineId: 'm3', hasBlocker: false, blockerNote: '',
+        ownerId: 'u2', coOwners: ['u7'], watchers: ['u1'], teamId: 't3', priority: 'Cao',
+        startDate: '2026-12-06', dueDate: '2026-12-28', status: 'Đang xử lý', progress: 35,
+        stepIndex: 1, mineId: 'm6', hasBlocker: false, blockerNote: '',
         lastUpdated: '2026-12-09', returnedCount: 0,
-        checklist: [{ text: 'Tiếp nhận và kiểm tra thành phần hồ sơ', done: true }, { text: 'Thẩm định tọa độ & diện tích', done: false }],
-        logs: [{ at: '09/12/2026 11:00', by: 'Nguyễn Thị Hương', text: 'Đã chuyển bước Thẩm định hồ sơ.' }],
+        checklist: [{ text: 'Kiểm tra thành phần hồ sơ (02 ngày lịch)', done: true }, { text: 'Thẩm định tọa độ & diện tích khu vực Nghi Sơn', done: false }],
+        logs: [{ at: '09/12/2026 11:00', by: 'Nguyễn Đức Chung', text: 'Phó Trưởng phòng trực tiếp thụ lý theo địa bàn Nghi Sơn (Điều 6.2).' }],
         resultDocs: [], pauseHistory: []
       },
       {
-        id: 'NV-0413', title: 'Rà soát các giấy phép khai thác sắp hết hạn trong Quý I/2027',
-        type: 'Nội bộ', procId: null, source: 'TP giao', docIn: '', oneStopCode: '',
-        ownerId: 'u7', coOwners: ['u8'], watchers: ['u3'], teamId: 't2', priority: 'Trung bình',
-        startDate: '2026-12-04', dueDate: '2026-12-19', status: 'Đang xử lý', progress: 50,
-        stepIndex: 0, mineId: null, hasBlocker: false, blockerNote: '',
-        lastUpdated: '2026-12-07', returnedCount: 0,
-        checklist: [{ text: 'Trích xuất danh sách từ CSDL mỏ', done: true }, { text: 'Dự thảo văn bản đôn đốc doanh nghiệp', done: false }],
-        logs: [{ at: '07/12/2026 16:00', by: 'Hoàng Văn Đức', text: 'Đã lọc được 3 mỏ sắp hết hạn trong 6 tháng tới.' }],
-        resultDocs: [], pauseHistory: []
-      },
-      {
-        id: 'NV-0414', title: 'Tham mưu văn bản phối hợp Sở Tài chính thẩm định giá khởi điểm đấu giá QKT',
+        id: 'NV-0414', title: 'Dự thảo Báo cáo tổng hợp công tác quản lý ĐCKS tháng 12 & cả năm 2026',
         type: 'LĐ Sở giao', procId: null, source: 'eOffice', docIn: '2118/SCT-VP', oneStopCode: '',
-        ownerId: 'u11', coOwners: ['u7'], watchers: ['u2', 'lds1'], teamId: 't4', priority: 'Cao',
+        ownerId: 'u7', coOwners: ['u12'], watchers: ['u2', 'lds1'], teamId: 't3', priority: 'Cao',
         startDate: '2026-12-07', dueDate: '2026-12-16', status: 'Chờ Trưởng phòng xác nhận', progress: 100,
         stepIndex: 0, mineId: null, hasBlocker: false, blockerNote: '',
         lastUpdated: '2026-12-09', reportDate: '2026-12-09', returnedCount: 1,
-        ttNote: 'Đã bổ sung bảng so sánh giá đất theo ý kiến trả lại lần 1. Đề nghị TP xác nhận.',
-        checklist: [{ text: 'Tổng hợp bảng giá tham chiếu', done: true }, { text: 'Trình công văn gửi Sở Tài chính', done: true }],
-        logs: [{ at: '09/12/2026 16:10', by: 'Lê Hoàng Nam', text: 'Tổ trưởng đã xác nhận lần 2, chuyển Trưởng phòng.' }],
-        resultDocs: [{ number: '418/SCT-ĐCKS', date: '09/12/2026', summary: 'Công văn phối hợp thẩm định giá khởi điểm đấu giá QKT đợt 2', eofficeStatus: 'Đã trình Lãnh đạo Sở ký' }],
-        resultSummary: 'Đã bổ sung phụ lục so sánh giá và trình lại trên eOffice.',
+        ttNote: 'Phó TP Nguyễn Đức Chung đã rà soát, cho ý kiến phối hợp và xác nhận bản dự thảo lần 2. Kính trình Quyền Trưởng phòng ký nháy.',
+        checklist: [{ text: 'Tổng hợp số liệu các Tổ công tác', done: true }, { text: 'Trình dự thảo báo cáo trên eOffice', done: true }],
+        logs: [{ at: '09/12/2026 16:10', by: 'Nguyễn Đức Chung', text: 'Tổ trưởng đã xác nhận lần 2, chuyển Quyền Trưởng phòng.' }],
+        resultDocs: [{ number: '418/BC-ĐCKS', date: '09/12/2026', summary: 'Báo cáo tổng kết công tác quản lý ĐCKS năm 2026', eofficeStatus: 'Đã trình Lãnh đạo Sở ký' }],
+        resultSummary: 'Đã bổ sung phụ lục kết quả thực hiện KH 403/KH-UBND.',
         pauseHistory: []
       }
     ];
 
     let MINES = [
-      { id: 'm1', name: 'Mỏ đá vôi Hà Lĩnh', mineral: 'Đá vôi làm VLXD', location: 'Xã Hà Lĩnh, huyện Hà Trung', area: 14.5, coords: 'X: 2214510 · Y: 584210 (VN-2000)', company: 'Công ty TNHH Minh Sơn', licenseNo: '142/GP-UBND', issuer: 'UBND tỉnh Thanh Hóa', issueDate: '2021-05-15', expiryDate: '2026-05-15', reserve: '1.850.000 m³', remaining: '420.000 m³', capacity: '120.000 m³/năm', method: 'Không đấu giá', status: 'Giấy phép hết hạn', ownerId: 'u5', updatedBy: 'Phạm Minh Tuấn', updatedAt: '09/12/2026 14:20', history: ['09/12/2026 – Phạm Minh Tuấn: Cập nhật trữ lượng còn lại 450.000 → 420.000 m³'] },
-      { id: 'm2', name: 'Mỏ cát sông Mã – Điểm mỏ số 18', mineral: 'Cát xây dựng', location: 'Xã Thiệu Vũ, huyện Thiệu Hóa', area: 8.2, coords: 'X: 2198420 · Y: 572190 (VN-2000)', company: 'HTX Khai thác Tân Tiến', licenseNo: '218/GP-UBND', issuer: 'UBND tỉnh Thanh Hóa', issueDate: '2022-03-10', expiryDate: '2027-03-10', reserve: '480.000 m³', remaining: '110.000 m³', capacity: '80.000 m³/năm', method: 'Đấu giá QKT', status: 'Đang hoạt động', ownerId: 'u5', updatedBy: 'Nguyễn Thị Hương', updatedAt: '08/12/2026 09:45', history: ['08/12/2026 – Nguyễn Thị Hương: Ghi nhận hồ sơ xin gia hạn NV-0398'] },
-      { id: 'm3', name: 'Mỏ đất san lấp Đồng Tiến', mineral: 'Đất san lấp', location: 'Xã Đồng Tiến, huyện Triệu Sơn', area: 11.0, coords: 'X: 2187310 · Y: 565800 (VN-2000)', company: 'Công ty CP XD Trường Sơn', licenseNo: '305/GP-UBND', issuer: 'UBND tỉnh Thanh Hóa', issueDate: '2024-06-01', expiryDate: '2029-06-01', reserve: '1.200.000 m³', remaining: '890.000 m³', capacity: '250.000 m³/năm', method: 'Cấp cho dự án', status: 'Đang hoạt động', ownerId: 'u8', updatedBy: 'Bùi Thị Mai', updatedAt: '09/12/2026 16:00', history: ['09/12/2026 – Bùi Thị Mai: Cập nhật tiền cấp quyền đợt bổ sung'] },
-      { id: 'm4', name: 'Mỏ đá xây dựng Yên Lâm', mineral: 'Đá vôi làm VLXD', location: 'Xã Yên Lâm, huyện Yên Định', area: 18.6, coords: 'X: 2210900 · Y: 559430 (VN-2000)', company: 'Công ty TNHH Đá Thanh Hóa', licenseNo: '089/GP-UBND', issuer: 'UBND tỉnh Thanh Hóa', issueDate: '2017-04-20', expiryDate: '2027-04-20', reserve: '3.100.000 m³', remaining: '650.000 m³', capacity: '200.000 m³/năm', method: 'Không đấu giá', status: 'Đang hoạt động', ownerId: 'u6', updatedBy: 'Lê Hoàng Nam', updatedAt: '06/12/2026 11:30', history: ['06/12/2026 – Lê Hoàng Nam: Đánh dấu kiểm tra an toàn nổ mìn'] },
-      { id: 'm5', name: 'Mỏ quặng sắt Như Xuân', mineral: 'Quặng sắt', location: 'Xã Hóa Quỳ, huyện Như Xuân', area: 24.0, coords: 'X: 2168200 · Y: 541200 (VN-2000)', company: 'Công ty CP Khoáng sản Lam Sơn', licenseNo: '112/GP-BTNMT', issuer: 'Bộ TN&MT', issueDate: '2015-11-01', expiryDate: '2025-11-01', reserve: '620.000 tấn', remaining: '0 tấn', capacity: '60.000 tấn/năm', method: 'Không đấu giá', status: 'Tạm dừng', ownerId: 'u10', updatedBy: 'Trịnh Văn Kiên', updatedAt: '04/12/2026 10:15', history: ['04/12/2026 – Trịnh Văn Kiên: Đang thẩm định đề án đóng cửa mỏ NV-0407'] },
-      { id: 'm6', name: 'Mỏ sét gạch ngói Tĩnh Gia', mineral: 'Sét gạch ngói', location: 'Phường Hải Bình, TX Nghi Sơn', area: 6.4, coords: 'X: 2142800 · Y: 583100 (VN-2000)', company: 'Công ty CP Gốm Xây dựng Nghi Sơn', licenseNo: '264/GP-UBND', issuer: 'UBND tỉnh Thanh Hóa', issueDate: '2018-08-12', expiryDate: '2024-08-12', reserve: '350.000 m³', remaining: '0 m³', capacity: '50.000 m³/năm', method: 'Đấu giá QKT', status: 'Đã đóng cửa mỏ', ownerId: 'u9', updatedBy: 'Đặng Xuân Hùng', updatedAt: '20/11/2026 15:00', history: ['20/11/2026 – Đặng Xuân Hùng: Hoàn tất bàn giao đất sau đóng cửa mỏ'] }
+      { id: 'm1', name: 'Mỏ đá vôi Hà Lĩnh', mineral: 'Đá vôi làm VLXD', location: 'Xã Hà Lĩnh, Hà Trung', area: 14.5, coords: 'X: 2214510 · Y: 584210 (VN-2000)', company: 'Công ty TNHH Minh Sơn', licenseNo: '142/GP-UBND', issuer: 'UBND tỉnh Thanh Hóa', issueDate: '2021-05-15', expiryDate: '2026-05-15', reserve: '1.850.000 m³', remaining: '420.000 m³', capacity: '120.000 m³/năm', method: 'Không đấu giá', status: 'Giấy phép hết hạn', ownerId: 'u11', updatedBy: 'Hoàng Thị Thu Thủy', updatedAt: '09/12/2026 14:20', history: ['09/12/2026 – Hoàng Thị Thu Thủy: Cập nhật trữ lượng còn lại 450.000 → 420.000 m³'] },
+      { id: 'm2', name: 'Mỏ cát sông Mã – Điểm mỏ số 18', mineral: 'Cát xây dựng', location: 'Xã Thiệu Quang, Thiệu Hóa', area: 8.2, coords: 'X: 2198420 · Y: 572190 (VN-2000)', company: 'HTX Khai thác Tân Tiến', licenseNo: '218/GP-UBND', issuer: 'UBND tỉnh Thanh Hóa', issueDate: '2022-03-10', expiryDate: '2027-03-10', reserve: '480.000 m³', remaining: '110.000 m³', capacity: '80.000 m³/năm', method: 'Đấu giá QKT', status: 'Đang hoạt động', ownerId: 'u5', updatedBy: 'Đới Xuân Anh', updatedAt: '08/12/2026 09:45', history: ['08/12/2026 – Đới Xuân Anh: Ghi nhận hồ sơ xin gia hạn NV-0398 (Địa bàn Thiệu Hóa)'] },
+      { id: 'm3', name: 'Mỏ đất san lấp Đồng Tiến', mineral: 'Đất san lấp', location: 'Xã Đồng Tiến, Triệu Sơn', area: 11.0, coords: 'X: 2187310 · Y: 565800 (VN-2000)', company: 'Công ty CP XD Trường Sơn', licenseNo: '305/GP-UBND', issuer: 'UBND tỉnh Thanh Hóa', issueDate: '2024-06-01', expiryDate: '2029-06-01', reserve: '1.200.000 m³', remaining: '890.000 m³', capacity: '250.000 m³/năm', method: 'Cấp cho dự án', status: 'Đang hoạt động', ownerId: 'u8', updatedBy: 'Trịnh Thị Quyên', updatedAt: '09/12/2026 16:00', history: ['09/12/2026 – Trịnh Thị Quyên: Cập nhật tiền cấp quyền đợt bổ sung NV-0405'] },
+      { id: 'm4', name: 'Mỏ đá vôi Nông Cống', mineral: 'Đá vôi làm VLXD', location: 'Xã Thắng Lợi, Nông Cống', area: 18.6, coords: 'X: 2210900 · Y: 559430 (VN-2000)', company: 'Công ty TNHH Đá Thanh Hóa', licenseNo: '089/GP-UBND', issuer: 'UBND tỉnh Thanh Hóa', issueDate: '2017-04-20', expiryDate: '2027-04-20', reserve: '3.100.000 m³', remaining: '650.000 m³', capacity: '200.000 m³/năm', method: 'Không đấu giá', status: 'Đang hoạt động', ownerId: 'u10', updatedBy: 'Nguyễn Thị Phương Thảo', updatedAt: '06/12/2026 11:30', history: ['06/12/2026 – Nguyễn Thị Phương Thảo: Cập nhật báo cáo trữ lượng NV-0402'] },
+      { id: 'm5', name: 'Mỏ quặng sắt Như Xuân', mineral: 'Quặng sắt', location: 'Xã Hóa Quỳ, Như Xuân', area: 24.0, coords: 'X: 2168200 · Y: 541200 (VN-2000)', company: 'Công ty CP Khoáng sản Lam Sơn', licenseNo: '112/GP-BTNMT', issuer: 'Bộ TN&MT', issueDate: '2015-11-01', expiryDate: '2025-11-01', reserve: '620.000 tấn', remaining: '0 tấn', capacity: '60.000 tấn/năm', method: 'Không đấu giá', status: 'Tạm dừng', ownerId: 'u3', updatedBy: 'Nguyễn Văn Tĩnh', updatedAt: '04/12/2026 10:15', history: ['04/12/2026 – Nguyễn Văn Tĩnh: Đang thẩm định đề án đóng cửa mỏ NV-0407'] },
+      { id: 'm6', name: 'Mỏ sét gạch ngói Hải Bình', mineral: 'Sét gạch ngói', location: 'Phường Hải Bình, Nghi Sơn', area: 6.4, coords: 'X: 2142800 · Y: 583100 (VN-2000)', company: 'Công ty CP Gốm Xây dựng Nghi Sơn', licenseNo: '264/GP-UBND', issuer: 'UBND tỉnh Thanh Hóa', issueDate: '2018-08-12', expiryDate: '2024-08-12', reserve: '350.000 m³', remaining: '0 m³', capacity: '50.000 m³/năm', method: 'Đấu giá QKT', status: 'Đã đóng cửa mỏ', ownerId: 'u2', updatedBy: 'Nguyễn Đức Chung', updatedAt: '20/11/2026 15:00', history: ['20/11/2026 – Nguyễn Đức Chung: Hoàn tất nghiệm thu đóng cửa mỏ địa bàn Nghi Sơn'] }
     ];
 
     let SCHEDULE = [
-      { id: 's1', userId: 'u1', day: 0, slot: 'Sáng', type: 'Họp', text: 'Giao ban Lãnh đạo Sở đầu tuần', isNew: false },
-      { id: 's2', userId: 'u1', day: 1, slot: 'Sáng', type: 'Họp', text: 'Họp Hội đồng thẩm định trữ lượng', isNew: false },
-      { id: 's3', userId: 'u1', day: 3, slot: 'Chiều', type: 'Họp', text: 'Báo cáo UBND tỉnh quy hoạch KS', isNew: false },
-      { id: 's4', userId: 'u2', day: 0, slot: 'Chiều', type: 'Họp', text: 'Rà soát hồ sơ Tổ Đấu giá QKT đợt 2', isNew: false },
-      { id: 's5', userId: 'u2', day: 2, slot: 'Sáng', type: 'Thực địa', text: 'Kiểm tra thực địa mỏ đất Triệu Sơn', isNew: false },
-      { id: 's6', userId: 'u4', day: 1, slot: 'Chiều', type: 'Thực địa', text: 'Đo đạc tọa độ mỏ cát Thiệu Vũ (NV-0398)', isNew: false },
-      { id: 's7', userId: 'u5', day: 2, slot: 'Sáng', type: 'Thực địa', text: 'Đi thực địa mỏ Hà Lĩnh cùng Sở NN&PTNT', isNew: true },
-      { id: 's8', userId: 'u5', day: 4, slot: 'Chiều', type: 'Họp', text: 'Họp Tổ Cấp phép tổng kết tuần', isNew: false },
-      { id: 's9', userId: 'u6', day: 3, slot: 'Sáng', type: 'Công tác', text: 'Tập huấn hệ thống một cửa điện tử', isNew: false },
-      { id: 's10', userId: 'u9', day: 5, slot: 'Sáng', type: 'Công tác', text: 'Trực tiếp nhận phản ánh khai thác trái phép (Thứ 7)', isNew: false },
-      { id: 's11', userId: 'u12', day: 3, slot: 'Sáng', type: 'Nghỉ phép', text: 'Nghỉ phép năm (cả ngày T5–T6)', isNew: false },
-      { id: 's12', userId: 'u12', day: 4, slot: 'Sáng', type: 'Nghỉ phép', text: 'Nghỉ phép năm', isNew: false }
+      { id: 's1', userId: 'u1', day: 0, slot: 'Sáng', type: 'Họp', text: 'Giao ban Phòng đầu tuần (Điều 13.2) & Giao ban Lãnh đạo Sở', isNew: false },
+      { id: 's2', userId: 'u1', day: 1, slot: 'Sáng', type: 'Họp', text: 'Chủ trì họp Tổ KH 403/KH-UBND rà soát 139 mỏ', isNew: false },
+      { id: 's3', userId: 'u1', day: 3, slot: 'Chiều', type: 'Họp', text: 'Báo cáo UBND tỉnh phương án quản lý ĐCKS', isNew: false },
+      { id: 's4', userId: 'u2', day: 0, slot: 'Chiều', type: 'Họp', text: 'Họp Hội đồng thẩm định trữ lượng khoáng sản', isNew: false },
+      { id: 's5', userId: 'u2', day: 2, slot: 'Sáng', type: 'Thực địa', text: 'Kiểm tra thực địa mỏ đất phục vụ dự án tại Nghi Sơn', isNew: false },
+      { id: 's6', userId: 'u3', day: 1, slot: 'Chiều', type: 'Họp', text: 'Làm việc với Thuế tỉnh & Sở Tài chính về tiền cấp quyền', isNew: false },
+      { id: 's7', userId: 'u4', day: 2, slot: 'Chiều', type: 'Thực địa', text: 'Phối hợp đoàn kiểm tra hoạt động KS tại Vĩnh Lộc', isNew: false },
+      { id: 's8', userId: 'u5', day: 2, slot: 'Sáng', type: 'Thực địa', text: 'Đo đạc tọa độ mỏ cát Thiệu Quang (NV-0398)', isNew: true },
+      { id: 's9', userId: 'u9', day: 3, slot: 'Sáng', type: 'Thực địa', text: 'Kiểm tra đột xuất mỏ đất xã Yên Trường, Yên Định (NV-0410)', isNew: false },
+      { id: 's10', userId: 'u12', day: 5, slot: 'Sáng', type: 'Công tác', text: 'Trực tiếp nhận phản ánh khai thác trái phép (Thứ 7)', isNew: false },
+      { id: 's11', userId: 'u6', day: 3, slot: 'Sáng', type: 'Nghỉ phép', text: 'Nghỉ phép năm (đã báo cáo TP & bàn giao công việc theo Đ18)', isNew: false },
+      { id: 's12', userId: 'u6', day: 4, slot: 'Sáng', type: 'Nghỉ phép', text: 'Nghỉ phép năm', isNew: false }
     ];
     let scheduleApproved = true;
 
@@ -922,35 +939,35 @@
       delegateId: 'u2',
       from: '2026-12-14T08:00',
       to: '2026-12-18T17:00',
-      reason: 'Trưởng phòng đi công tác tập huấn tại Bộ Công Thương (Hà Nội)',
-      permissions: { assign: true, approve: true, schedule: true, mines: true, reports: true },
+      reason: 'Quyền Trưởng phòng đi công tác tập huấn tại Bộ Công Thương (Hà Nội)',
+      permissions: { assign: true, approve: true, schedule: true, mines: false, reports: true },
       history: [
-        { range: '14/12/2026 08:00 – 18/12/2026 17:00', to: 'Trần Thị Lan (Phó phòng)', reason: 'Công tác Bộ Công Thương', status: 'Đang hiệu lực' },
-        { range: '02/11/2026 08:00 – 04/11/2026 17:00', to: 'Vũ Quốc Tuấn (Phó phòng)', reason: 'Nghỉ phép việc gia đình', status: 'Đã hết hạn' }
+        { range: '14/12/2026 08:00 – 18/12/2026 17:00', to: 'Nguyễn Đức Chung (Phó Trưởng phòng)', reason: 'Công tác Bộ Công Thương', status: 'Đang hiệu lực' },
+        { range: '02/11/2026 08:00 – 04/11/2026 17:00', to: 'Nguyễn Văn Tĩnh (Phó Trưởng phòng)', reason: 'Nghỉ phép việc gia đình', status: 'Đã hết hạn' }
       ]
     };
 
     let NOTIFICATIONS = [
-      { id: 'n1', taskId: 'NV-0381', text: 'NV-0381 đã quá hạn 2 ngày và có cờ Vướng mắc cần Trưởng phòng xử lý.', time: '15 phút trước', read: false, type: 'danger' },
-      { id: 'n2', taskId: 'NV-0405', text: 'Lê Hoàng Nam đã xác nhận NV-0405, đang chờ Trưởng phòng xác nhận hoàn thành (chờ 2 ngày).', time: '1 giờ trước', read: false, type: 'purple' },
-      { id: 'n3', taskId: 'NV-0411', text: 'Phạm Minh Tuấn vừa tự thêm nhiệm vụ NV-0411 (Báo cáo định kỳ tháng 12).', time: '2 giờ trước', read: false, type: 'info' },
-      { id: 'n4', taskId: null, text: 'Phạm Minh Tuấn vừa cập nhật Lịch công tác tuần (Thứ 4 – Đi thực địa mỏ Hà Lĩnh).', time: '3 giờ trước', read: false, type: 'warning' },
-      { id: 'n5', taskId: 'NV-0402', text: 'Bùi Thị Mai đã báo cáo hoàn thành NV-0402 (Số VB: 412/TTr-ĐCKS).', time: 'Hôm qua', read: true, type: 'teal' }
+      { id: 'n1', taskId: 'NV-0381', text: 'NV-0381 (KH 403/KH-UBND) quá hạn 2 ngày và có vướng mắc cần Quyền TP xử lý.', time: '15 phút trước', read: false, type: 'danger' },
+      { id: 'n2', taskId: 'NV-0405', text: 'Phó TP Nguyễn Văn Tĩnh đã xác nhận NV-0405, chờ Quyền TP xác nhận hoàn thành (24h – Đ10.3).', time: '1 giờ trước', read: false, type: 'purple' },
+      { id: 'n3', taskId: 'NV-0411', text: 'Đới Xuân Anh tự thêm nhiệm vụ NV-0411 (Hồ sơ điện tử PDF theo Điều 14.1).', time: '2 giờ trước', read: false, type: 'info' },
+      { id: 'n4', taskId: null, text: 'Đới Xuân Anh cập nhật Lịch công tác tuần (Thứ 4 – Đo đạc mỏ cát Thiệu Quang).', time: '3 giờ trước', read: false, type: 'warning' },
+      { id: 'n5', taskId: 'NV-0402', text: 'Nguyễn Thị Phương Thảo báo cáo hoàn thành NV-0402 (Số VB: 412/TTr-ĐCKS).', time: 'Hôm qua', read: true, type: 'teal' }
     ];
 
     const SYSTEM_LOGS = [
-      { time: '10/12/2026 09:15', user: 'Phạm Minh Tuấn', action: 'Cập nhật tiến độ', target: 'NV-0398', detail: 'Tiến độ 70% → 85%' },
-      { time: '09/12/2026 16:50', user: 'Đặng Xuân Hùng', action: 'Đánh dấu vướng mắc', target: 'NV-0410', detail: 'Đề xuất xin ý kiến phối hợp địa chính xã' },
-      { time: '09/12/2026 16:10', user: 'Lê Hoàng Nam', action: 'Tổ trưởng xác nhận', target: 'NV-0414', detail: 'Chuyển Trưởng phòng xác nhận hoàn thành' },
-      { time: '09/12/2026 14:20', user: 'Phạm Minh Tuấn', action: 'Sửa CSDL mỏ', target: 'Mỏ đá vôi Hà Lĩnh', detail: 'Trữ lượng còn lại: 450.000 → 420.000 m³' },
-      { time: '08/12/2026 11:20', user: 'Trần Thị Lan (thay mặt TP)', action: 'Xác nhận hoàn thành', target: 'NV-0375', detail: 'Chấm 5/5 sao · Đóng nhiệm vụ' }
+      { time: '10/12/2026 09:15', user: 'Đới Xuân Anh', action: 'Cập nhật tiến độ', target: 'NV-0398', detail: 'Tiến độ 70% → 85%' },
+      { time: '09/12/2026 16:10', user: 'Nguyễn Đức Chung', action: 'Tổ trưởng xác nhận', target: 'NV-0414', detail: 'Chuyển Quyền Trưởng phòng xác nhận hoàn thành (Điều 7.4)' },
+      { time: '09/12/2026 14:20', user: 'Hoàng Thị Thu Thủy', action: 'Sửa CSDL mỏ', target: 'Mỏ đá vôi Hà Lĩnh', detail: 'Trữ lượng còn lại: 450.000 → 420.000 m³ (Điều 14.2)' },
+      { time: '08/12/2026 16:50', user: 'Vũ Đình Hùng', action: 'Đánh dấu vướng mắc', target: 'NV-0410', detail: 'Xin ý kiến phối hợp Công an xã & địa chính xã Yên Trường' },
+      { time: '08/12/2026 11:20', user: 'Nguyễn Đức Chung (thay mặt TP)', action: 'Xác nhận hoàn thành', target: 'NV-0375', detail: 'Chấm 5/5 sao · Đóng nhiệm vụ theo ủy quyền Điều 5.7' }
     ];
 
     const EOFFICE_SAMPLE_ROWS = [
-      { id: 1, docNo: '2140/UBND-CN', date: '10/12/2026', org: 'UBND tỉnh Thanh Hóa', title: 'Về việc thẩm định hồ sơ cấp GP khai thác đất san lấp tại xã Xuân Phú, Thọ Xuân', directive: 'Giao Phòng ĐCKS thẩm định trước 25/12', due: '2026-12-25', ownerId: 'u5', teamId: 't1', status: 'Mới', selected: true },
-      { id: 2, docNo: '2145/SCT-VP', date: '10/12/2026', org: 'Văn phòng Sở', title: 'Rà soát nghĩa vụ nộp tiền cấp quyền khai thác khoáng sản Quý IV/2026', directive: 'Phòng ĐCKS tổng hợp báo cáo Giám đốc', due: '2026-12-22', ownerId: 'u8', teamId: 't2', status: 'Mới', selected: true },
-      { id: 3, docNo: '1842/UBND-CN', date: '12/11/2026', org: 'UBND tỉnh Thanh Hóa', title: 'Cấp GP khai thác đá xây dựng mỏ Hà Lĩnh – Công ty TNHH Minh Sơn', directive: 'Đã nhập thành NV-0381', due: '2026-12-08', ownerId: 'u5', teamId: 't1', status: 'Nghi trùng', selected: false },
-      { id: 4, docNo: '2152/STNMT-KS', date: '10/12/2026', org: 'Sở Tài nguyên & Môi trường', title: 'Phối hợp cung cấp tọa độ ranh giới khu vực cấm hoạt động khoáng sản', directive: 'Chưa ghi hạn trên eOffice', due: '', ownerId: 'u6', teamId: '', status: 'Thiếu hạn', selected: true }
+      { id: 1, docNo: '2140/UBND-CN', date: '10/12/2026', org: 'UBND tỉnh Thanh Hóa', title: 'Thẩm định hồ sơ cấp GP khai thác đất san lấp tại xã Xuân Hòa, Thọ Xuân', directive: 'Giao Phòng ĐCKS thẩm định trước 25/12', due: '2026-12-25', ownerId: 'u6', teamId: 't3', status: 'Mới', selected: true },
+      { id: 2, docNo: '2145/SCT-VP', date: '10/12/2026', org: 'Văn phòng Sở', title: 'Rà soát nghĩa vụ nộp tiền cấp quyền khai thác khoáng sản Quý IV/2026', directive: 'Phòng ĐCKS tổng hợp báo cáo Giám đốc', due: '2026-12-22', ownerId: 'u8', teamId: 't4', status: 'Mới', selected: true },
+      { id: 3, docNo: '403/KH-UBND', date: '25/11/2026', org: 'UBND tỉnh Thanh Hóa', title: 'Rà soát, xử lý vi phạm mỏ đá vôi Hà Lĩnh (Nhóm 2 – KH 403)', directive: 'Đã nhập thành NV-0381', due: '2026-12-08', ownerId: 'u11', teamId: 't1', status: 'Nghi trùng', selected: false },
+      { id: 4, docNo: '2152/STNMT-KS', date: '10/12/2026', org: 'Sở Nông nghiệp & Môi trường', title: 'Phối hợp cung cấp tọa độ ranh giới khu vực cấm hoạt động khoáng sản', directive: 'Văn bản không ghi hạn → Mặc định 07 ngày lịch (Điều 10.2)', due: '2026-12-17', ownerId: 'u9', teamId: 't6', status: 'Thiếu hạn', selected: true }
     ];
 
     // =========================================================================
@@ -975,11 +992,11 @@
     };
 
     function getCurrentUser() {
-      if (state.role === 'tp') return USERS.find(u => u.id === 'u1');
-      if (state.role === 'pp' || state.role === 'pp_delegated') return USERS.find(u => u.id === 'u2');
-      if (state.role === 'tt') return USERS.find(u => u.id === 'u4');
-      if (state.role === 'cv') return USERS.find(u => u.id === 'u5');
-      return USERS.find(u => u.id === 'lds1');
+      if (state.role === 'tp') return USERS.find(u => u.id === 'u1'); // Nguyễn Văn Thành - Quyền Trưởng phòng
+      if (state.role === 'pp' || state.role === 'pp_delegated') return USERS.find(u => u.id === 'u2'); // Nguyễn Đức Chung - Phó Trưởng phòng
+      if (state.role === 'tt') return USERS.find(u => u.id === 'u9'); // Vũ Đình Hùng - CV được giao Tổ trưởng (Điều 7.1)
+      if (state.role === 'cv') return USERS.find(u => u.id === 'u5'); // Đới Xuân Anh - Chuyên viên
+      return USERS.find(u => u.id === 'lds1'); // Đỗ Quang Hùng - Lãnh đạo Sở
     }
 
     function isTPOrDelegated() {
@@ -1000,12 +1017,130 @@
       return TEAMS.some(tm => tm.leaderId === user.id);
     }
 
-    // Strict visibility scoping per role (Yêu cầu 1, 2, 3)
+    // =========================================================================
+    // MA TRẬN PHÂN QUYỀN NGHIÊM NGẶT THEO QUY CHẾ (CHỐNG LẠM QUYỀN / LEO THANG)
+    // =========================================================================
+    function canDo(action, ctx = {}) {
+      const me = getCurrentUser();
+      const isTP = state.role === 'tp';
+      const isDel = state.role === 'pp_delegated' && DELEGATION.active;
+      const dp = DELEGATION.permissions || {};
+
+      switch (action) {
+        case 'assign_any':
+          return isTP || (isDel && !!dp.assign);
+        case 'import_eoffice':
+          return isTP || (isDel && !!dp.assign);
+        case 'create_team':
+          return isTP || (isDel && !!dp.assign);
+        case 'change_team_leader':
+          return isTP; // Chỉ Trưởng phòng đổi cơ cấu Tổ trưởng (Điều 5.2 & 7.1)
+        case 'edit_team': {
+          const team = ctx.team;
+          if (!team) return false;
+          return isTP || (isDel && !!dp.assign) || isLeaderOfTeam(team, me);
+        }
+        case 'assign_in_team': {
+          const team = ctx.team;
+          if (!team) return false;
+          return isTP || (isDel && !!dp.assign) || isLeaderOfTeam(team, me);
+        }
+        case 'self_create_task':
+          return state.role !== 'lds'; // Điều 9.3: Công chức tự thêm việc của mình
+        case 'edit_task_execution': {
+          const t = ctx.task;
+          if (!t || t.status === 'Hoàn thành' || t.status === 'Đã hủy' || state.role === 'lds') return false;
+          if (isTP || (isDel && !!dp.assign)) return true;
+          if (t.ownerId === me.id) return true; // Người chủ trì (Điều 4.2 & 8.1)
+          const tm = getTeam(t.teamId);
+          return !!(tm && isLeaderOfTeam(tm, me)); // Tổ trưởng điều hành việc trong Tổ (Điều 7.2)
+        }
+        case 'report_complete': {
+          const t = ctx.task;
+          if (!t || t.status !== 'Đang xử lý' || state.role === 'lds') return false;
+          // Chỉ người chủ trì báo cáo hoàn thành nhiệm vụ của mình (Điều 4.2 & 12.3)
+          return t.ownerId === me.id;
+        }
+        case 'give_coord_opinion': {
+          const t = ctx.task;
+          if (!t || t.status === 'Hoàn thành' || state.role === 'lds') return false;
+          const tm = getTeam(t.teamId);
+          return !!(tm && isLeaderOfTeam(tm, me)) || state.role === 'pp' || isTP || isDel;
+        }
+        case 'approve_tt': {
+          const t = ctx.task;
+          if (!t || t.status !== 'Chờ Tổ trưởng xác nhận') return false;
+          const tm = getTeam(t.teamId);
+          // Chỉ đúng Tổ trưởng của Tổ đó mới được xác nhận/trả lại (Điều 7.4)
+          return !!(tm && isLeaderOfTeam(tm, me) && tm.leaderId !== 'u1');
+        }
+        case 'approve_tp': {
+          const t = ctx.task;
+          if (t && t.status !== 'Chờ Trưởng phòng xác nhận') return false;
+          return isTP || (isDel && !!dp.approve); // Điều 5.4, 5.7, 12.3
+        }
+        case 'cancel_task':
+          return isTP; // Chỉ Trưởng phòng hủy nhiệm vụ
+        case 'approve_schedule':
+          return isTP || (isDel && !!dp.schedule); // Điều 13.1
+        case 'edit_own_schedule':
+          return state.role !== 'lds'; // Điều 13.1
+        case 'edit_mine':
+          return state.role !== 'lds'; // Điều 14.2: Công chức cập nhật CSDL mỏ, tự động báo TP
+        case 'delete_mine':
+          return isTP; // Chỉ Trưởng phòng xóa/hoàn tác CSDL mỏ
+        case 'create_mine_review_task':
+          return isTP || (isDel && !!dp.assign);
+        case 'manage_delegation':
+          return isTP; // Điều 5.7: Chỉ TP lập/hủy ủy quyền; người được ủy quyền KHÔNG được ủy quyền tiếp!
+        case 'admin_system':
+          return isTP; // Điều 5 & Phụ lục I.1đ: Quản trị hệ thống chỉ dành riêng cho TP
+        case 'give_lds_directive':
+          return state.role === 'lds'; // Điều 15
+        default:
+          return false;
+      }
+    }
+
+    const ACTION_RULE_DESC = {
+      assign_any: 'Điều 5.2 Quy chế: Chỉ Trưởng phòng (hoặc Phó TP được ủy quyền giao việc) mới có quyền giao việc toàn phòng.',
+      import_eoffice: 'Điều 5.3 & 9.1 Quy chế: Chỉ Trưởng phòng (hoặc Phó TP được ủy quyền) mới được tiếp nhận, phân công từ eOffice.',
+      create_team: 'Điều 5.2 & 7.1 Quy chế: Chỉ Trưởng phòng mới có quyền thành lập Tổ công tác mới.',
+      change_team_leader: 'Điều 7.1 Quy chế: Chỉ Trưởng phòng mới được chỉ định hoặc thay đổi Tổ trưởng.',
+      edit_team: 'Điều 7.2 Quy chế: Chỉ Trưởng phòng hoặc đúng Tổ trưởng của Tổ đó mới được sửa thông tin Tổ.',
+      assign_in_team: 'Điều 7.2 Quy chế: Chỉ Trưởng phòng hoặc đúng Tổ trưởng của Tổ đó mới được giao việc cho thành viên trong Tổ.',
+      edit_task_execution: 'Điều 4.2 & 8.1 Quy chế: Chỉ người chủ trì, Tổ trưởng Tổ phụ trách hoặc Trưởng phòng mới được thao tác xử lý nhiệm vụ này.',
+      report_complete: 'Điều 4.2 & 12.3 Quy chế: Chỉ người được giao CHỦ TRÌ mới được báo cáo hoàn thành nhiệm vụ.',
+      approve_tt: 'Điều 7.4 Quy chế: Chỉ đúng Tổ trưởng phụ trách Tổ mới được xác nhận kết quả thành viên trong Tổ.',
+      approve_tp: 'Điều 5.4 & 12.3 Quy chế: Nhiệm vụ chỉ hoàn thành khi Trưởng phòng (hoặc Phó TP được ủy quyền duyệt) xác nhận.',
+      approve_schedule: 'Điều 13.1 Quy chế: Chỉ Trưởng phòng (hoặc Phó TP được ủy quyền) mới được duyệt lịch công tác tuần chung.',
+      edit_own_schedule: 'Điều 15 Quy chế: Lãnh đạo Sở chỉ xem lịch công tác, không chỉnh sửa dữ liệu Phòng.',
+      edit_mine: 'Điều 14.2 & 15 Quy chế: Lãnh đạo Sở chỉ xem CSDL mỏ, không thêm/sửa dữ liệu.',
+      delete_mine: 'Điều 14.2 Quy chế: Chỉ Trưởng phòng mới có quyền xóa hoặc hoàn tác dữ liệu mỏ.',
+      create_mine_review_task: 'Điều 5.2 Quy chế: Chỉ Trưởng phòng (hoặc Phó TP được ủy quyền) mới giao nhiệm vụ rà soát mỏ.',
+      manage_delegation: 'Điều 5.7 Quy chế: Chỉ Trưởng phòng được lập/hủy ủy quyền; người được ủy quyền KHÔNG được ủy quyền tiếp.',
+      admin_system: 'Phụ lục I.1đ Quy chế: Quản trị hệ thống & tài khoản chỉ thuộc thẩm quyền Trưởng phòng.'
+    };
+
+    function guardAction(action, ctx = {}) {
+      if (canDo(action, ctx)) return true;
+      const reason = ACTION_RULE_DESC[action] || 'Hành động vượt quá thẩm quyền được phân công theo Quy chế Phòng ĐCKS.';
+      showToast('Chặn vượt thẩm quyền · ' + reason, 'danger');
+      SYSTEM_LOGS.unshift({
+        time: '10/12/2026 11:10',
+        user: getCurrentUser().name,
+        action: 'Bị chặn vượt quyền',
+        target: action,
+        detail: reason
+      });
+      return false;
+    }
+
+    // Strict visibility scoping per role
     function getVisibleTeams() {
       const me = getCurrentUser();
       if (isTPOrDelegated() || state.role === 'pp' || state.role === 'lds') return TEAMS;
       if (state.role === 'tt') return TEAMS.filter(tm => tm.leaderId === me.id || tm.members.includes(me.id));
-      // Chuyên viên: chỉ hiển thị Tổ công tác có chuyên viên là thành viên
       return TEAMS.filter(tm => tm.members.includes(me.id));
     }
 
@@ -1016,7 +1151,6 @@
         const myTeamIds = new Set(getLeaderTeams(me).map(tm => tm.id));
         return TASKS.filter(t => myTeamIds.has(t.teamId) || t.ownerId === me.id || t.coOwners.includes(me.id) || t.watchers.includes(me.id));
       }
-      // Chuyên viên: chỉ hiển thị việc do chuyên viên chủ trì và phối hợp
       return TASKS.filter(t => t.ownerId === me.id || t.coOwners.includes(me.id));
     }
 
@@ -1092,13 +1226,14 @@
         { id: 'tasks', label: state.role === 'tt' ? 'Nhiệm vụ Tổ & của tôi' : 'Danh sách nhiệm vụ', shortLabel: 'Nhiệm vụ', icon: 'list', roles: ['tp','pp','pp_delegated','tt','lds'] },
         { id: 'my_tasks', label: 'Việc của tôi', shortLabel: 'Việc tôi', icon: 'check', roles: ['tp','pp','pp_delegated','tt','cv'] },
         { id: 'tthc', label: 'Hồ sơ TTHC (Kanban)', shortLabel: 'TTHC', icon: 'kanban', roles: ['tp','pp','pp_delegated','tt','cv','lds'] },
-        { id: 'teams', label: 'Tổ công tác', shortLabel: 'Tổ CT', icon: 'users', badge: !isTPOrDelegated() && waitTT ? waitTT : 0, roles: ['tp','pp','pp_delegated','tt','cv','lds'] },
-        ...(canSeeApprovals ? [{ id: 'approvals', label: isTPOrDelegated() ? 'Chờ TP xác nhận' : 'Chờ Tổ trưởng duyệt', shortLabel: 'Duyệt', icon: 'badge', badge: isTPOrDelegated() ? waitTP : waitTT, roles: ['tp','pp','pp_delegated','tt'] }] : []),
-        { id: 'eoffice', label: 'Nhập từ eOffice', shortLabel: 'eOffice', icon: 'upload', roles: ['tp','pp_delegated'] },
+        { id: 'teams', label: 'Tổ công tác', shortLabel: 'Tổ CT', icon: 'users', badge: !canDo('approve_tp') && waitTT ? waitTT : 0, roles: ['tp','pp','pp_delegated','tt','cv','lds'] },
+        ...(canDo('approve_tp') || isAnyTeamLeader(me) ? [{ id: 'approvals', label: canDo('approve_tp') ? 'Chờ TP xác nhận' : 'Chờ Tổ trưởng duyệt', shortLabel: 'Duyệt', icon: 'badge', badge: canDo('approve_tp') ? waitTP : waitTT, roles: ['tp','pp','pp_delegated','tt'] }] : []),
+        ...(canDo('import_eoffice') ? [{ id: 'eoffice', label: 'Nhập từ eOffice', shortLabel: 'eOffice', icon: 'upload', roles: ['tp','pp_delegated'] }] : []),
         { id: 'schedule', label: 'Lịch công tác tuần', shortLabel: 'Lịch tuần', icon: 'calendar', roles: ['tp','pp','pp_delegated','tt','cv','lds'] },
         { id: 'mines', label: 'CSDL Mỏ khoáng sản', shortLabel: 'CSDL Mỏ', icon: 'db', roles: ['tp','pp','pp_delegated','tt','cv','lds'] },
         { id: 'reports', label: 'Báo cáo & Đánh giá', shortLabel: 'Báo cáo', icon: 'chart', roles: ['tp','pp','pp_delegated','tt','lds'] },
         { id: 'delegation', label: 'Ủy quyền điều hành', shortLabel: 'Ủy quyền', icon: 'key', roles: ['tp','pp_delegated'] },
+        { id: 'quyche', label: 'Quy chế & Phân quyền', shortLabel: 'Quy chế', icon: 'badge', roles: ['tp','pp','pp_delegated','tt','cv','lds'] },
         { id: 'admin', label: 'Quản trị hệ thống', shortLabel: 'Quản trị', icon: 'settings', roles: ['tp'] }
       ];
       return items.filter(i => i.roles.includes(state.role));
@@ -1171,13 +1306,19 @@
       document.getElementById('role-switcher').value = state.role;
 
       const delBanner = document.getElementById('delegation-banner');
-      if (state.role === 'pp_delegated' && DELEGATION.active) delBanner.classList.remove('hidden');
-      else delBanner.classList.add('hidden');
+      if (state.role === 'pp_delegated' && DELEGATION.active) {
+        delBanner.classList.remove('hidden');
+        const permNames = [];
+        if (DELEGATION.permissions.assign) permNames.push('Giao việc/eOffice');
+        if (DELEGATION.permissions.approve) permNames.push('Duyệt hoàn thành');
+        if (DELEGATION.permissions.schedule) permNames.push('Duyệt lịch tuần');
+        document.getElementById('delegation-banner-text').textContent = `Đang điều hành thay Quyền TP Nguyễn Văn Thành (14/12 – 18/12) · Phạm vi: ${permNames.join(', ') || 'Chỉ theo dõi'} · Cấm ủy quyền tiếp & quản trị tài khoản (Điều 5.7)`;
+      } else delBanner.classList.add('hidden');
 
       const btnTopCreate = document.getElementById('btn-top-create');
       btnTopCreate.style.display = state.role === 'lds' ? 'none' : 'inline-flex';
       const topCreateSpan = btnTopCreate.querySelector('span:last-child');
-      if (topCreateSpan) topCreateSpan.textContent = (state.role === 'cv' || (state.role === 'pp' && !isTPOrDelegated())) ? 'Tự thêm việc' : 'Tạo nhiệm vụ';
+      if (topCreateSpan) topCreateSpan.textContent = canDo('assign_any') ? 'Tạo nhiệm vụ' : (isAnyTeamLeader(user) && state.role === 'tt' ? 'Giao việc Tổ' : 'Tự thêm việc');
       document.getElementById('btn-top-quick-update').style.display = state.role === 'lds' ? 'none' : '';
 
       const items = getNavItems();
@@ -1335,7 +1476,8 @@
         case 'reports': container.innerHTML = renderReports(); break;
         case 'delegation': container.innerHTML = renderDelegation(); break;
         case 'account': container.innerHTML = renderAccount(); break;
-        case 'admin': container.innerHTML = renderAdmin(); break;
+        case 'quyche': container.innerHTML = renderQuyChe(); break;
+        case 'admin': container.innerHTML = canDo('admin_system') ? renderAdmin() : `<div class="bg-white rounded-2xl p-8 text-center text-rose-600 font-semibold text-sm">Từ chối truy cập: ${ACTION_RULE_DESC.admin_system}</div>`; break;
       }
     }
 
@@ -1449,7 +1591,7 @@
             <div class="inline-flex items-center gap-1.5 px-3 py-1.5 sm:py-2 rounded-xl bg-white border border-slate-200/80 shadow-soft text-xs font-medium text-slate-700">
               ${uiIcon('calendar')} 01/12 – 31/12/2026
             </div>
-            ${isTPOrDelegated() ? `<button onclick="navigate('eoffice')" class="inline-flex items-center gap-1.5 px-3 py-1.5 sm:py-2 rounded-xl bg-white border border-blue-200 text-blue-600 hover:bg-blue-50 text-xs font-semibold shadow-soft transition">${uiIcon('inbox')} Nhập eOffice</button>` : ''}
+            ${canDo('import_eoffice') ? `<button onclick="navigate('eoffice')" class="inline-flex items-center gap-1.5 px-3 py-1.5 sm:py-2 rounded-xl bg-white border border-blue-200 text-blue-600 hover:bg-blue-50 text-xs font-semibold shadow-soft transition">${uiIcon('inbox')} Nhập eOffice</button>` : ''}
           </div>
         </div>
 
@@ -1626,7 +1768,7 @@
               </div>
             </div>
             <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between text-xs text-amber-700">
-              <span class="inline-flex items-center gap-1">${uiIcon('clock')} Hạn lập lịch: 17h00 T6</span>
+              <span class="inline-flex items-center gap-1">${uiIcon('clock')} Hạn lập lịch: 16h30 T6 (Đ13.1)</span>
               <span class="font-bold">13/15 đã lập</span>
             </div>
           </div>
@@ -1774,7 +1916,7 @@
         { key: 'done', label: 'Hoàn thành', dot: '#3B82F6', activeCls: 'bg-blue-600 text-white border-blue-600', idleCls: 'bg-blue-50/70 text-blue-700 border-blue-200 hover:bg-blue-100' }
       ];
 
-      const canAssignOthers = isTPOrDelegated() || state.role === 'tt';
+      const canAssignOthers = canDo('assign_any');
 
       return `
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
@@ -1784,7 +1926,7 @@
           </div>
           <div class="flex flex-wrap gap-2">
             <button onclick="openExportExcelModal()" class="flex-1 sm:flex-none px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold shadow-sm transition">${uiIcon('excel')} Xuất Excel</button>
-            ${canAssignOthers ? `<button onclick="openCreateTaskModal()" class="flex-1 sm:flex-none px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold shadow-sm transition">+ Tạo nhiệm vụ</button>` : (state.role === 'pp' ? `<button onclick="openCreateTaskModal(true)" class="flex-1 sm:flex-none px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold shadow-sm transition">+ Tự thêm việc</button>` : '')}
+            ${canAssignOthers ? `<button onclick="openCreateTaskModal()" class="flex-1 sm:flex-none px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold shadow-sm transition">+ Tạo nhiệm vụ</button>` : (canDo('self_create_task') ? `<button onclick="openCreateTaskModal(true)" class="flex-1 sm:flex-none px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold shadow-sm transition">+ Tự thêm việc</button>` : '')}
           </div>
         </div>
 
@@ -2253,6 +2395,7 @@
 
     function advanceStep(taskId) {
       const t = TASKS.find(x => x.id === taskId);
+      if (!guardAction('edit_task_execution', { task: t })) return;
       const proc = TTHC_PROCEDURES.find(p => p.id === t.procId);
       if (t && proc && t.stepIndex < proc.steps.length - 1) {
         t.stepIndex++;
@@ -2276,8 +2419,8 @@
       state.selectedTeamId = team.id;
 
       const isLeaderHere = isLeaderOfTeam(team, me);
-      const canManageTeam = isTPOrDelegated() || isLeaderHere;
-      const canAssignInTeam = isTPOrDelegated() || isLeaderHere;
+      const canManageTeam = canDo('edit_team', { team });
+      const canAssignInTeam = canDo('assign_in_team', { team });
 
       // Filter tasks inside team by visibility (CV only sees own owned/co-owned tasks!)
       const visibleTaskIds = new Set(getVisibleTasks().map(t => t.id));
@@ -2427,7 +2570,7 @@
             </div>
             <div class="flex flex-wrap gap-2">
               ${canManageTeam ? `<button onclick="openTeamModal('${team.id}')" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 hover:bg-slate-50 text-slate-700 text-xs font-semibold shadow-sm">${uiIcon('cog')} Sửa thông tin Tổ</button>` : ''}
-              ${isTPOrDelegated() ? `<button onclick="openTeamModal(null)" class="px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold shadow-sm">+ Tạo Tổ công tác</button>` : ''}
+              ${canDo('create_team') ? `<button onclick="openTeamModal(null)" class="px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold shadow-sm">+ Tạo Tổ công tác</button>` : ''}
             </div>
           </div>
 
@@ -2473,9 +2616,10 @@
 
     // Modal Tạo / Chỉnh sửa Tổ công tác (Trưởng phòng tạo/sửa; Tổ trưởng sửa thông tin Tổ mình)
     function openTeamModal(teamId = null) {
+      if (teamId) { if (!guardAction('edit_team', { team: getTeam(teamId) })) return; } else { if (!guardAction('create_team')) return; }
       const isEdit = Boolean(teamId);
       const team = isEdit ? getTeam(teamId) : { name: '', type: 'Thường xuyên', desc: '', leaderId: 'u4', members: ['u4', 'u5'], progress: 0, startDate: TODAY, endDate: '2026-12-31', milestones: [] };
-      const canChangeLeader = isTPOrDelegated();
+      const canChangeLeader = canDo('change_team_leader');
       const allStaff = USERS.filter(u => u.role !== 'lds');
       openModal(`
         <div class="bg-white rounded-t-3xl sm:rounded-3xl shadow-2xl border border-slate-200 max-w-lg w-full p-5 sm:p-6 pb-safe space-y-4 text-xs max-h-[90dvh] overflow-y-auto">
@@ -2531,6 +2675,7 @@
     }
 
     function saveTeamModal(teamId) {
+      if (teamId) { if (!guardAction('edit_team', { team: getTeam(teamId) })) return; } else { if (!guardAction('create_team')) return; }
       const name = document.getElementById('tm-name').value.trim();
       if (!name) { showToast('Vui lòng nhập tên Tổ công tác!', 'danger'); return; }
       const type = document.getElementById('tm-type').value;
@@ -2543,7 +2688,7 @@
         const tm = getTeam(teamId);
         tm.name = name;
         tm.type = type;
-        if (isTPOrDelegated()) tm.leaderId = leaderId;
+        if (canDo('change_team_leader')) tm.leaderId = leaderId;
         tm.desc = desc;
         tm.members = members;
         const progEl = document.getElementById('tm-progress');
@@ -2577,7 +2722,7 @@
       const myLeaderTeamIds = new Set(getLeaderTeams(me).map(tm => tm.id));
       const waitTP = TASKS.filter(t => t.status === 'Chờ Trưởng phòng xác nhận');
       const waitTT = TASKS.filter(t => t.status === 'Chờ Tổ trưởng xác nhận' && myLeaderTeamIds.has(t.teamId));
-      const isTP = isTPOrDelegated();
+      const isTP = canDo('approve_tp');
       const list = isTP ? waitTP : waitTT;
 
       return `
@@ -2745,6 +2890,7 @@
     }
 
     function commitEOfficeImport() {
+      if (!guardAction('import_eoffice')) return;
       const chosen = state.eofficeRows.filter(r => r.selected);
       if (!chosen.length) { showToast('Vui lòng chọn ít nhất 1 dòng để nhập', 'warning'); return; }
       chosen.forEach(r => {
@@ -2783,18 +2929,18 @@
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div>
             <h1 class="text-lg sm:text-xl font-bold text-slate-900">Lịch công tác tuần (Đủ 7 ngày)</h1>
-            <p class="text-xs text-slate-500">Hạn lập lịch tuần sau: 17h00 Thứ Sáu · Sửa sau duyệt gắn nhãn "MỚI" & báo TP</p>
+            <p class="text-xs text-slate-500">Hạn lập lịch tuần sau: 16h30 Thứ Sáu (Điều 13.1) · Giao ban sáng Thứ Hai (Điều 13.2) · Sửa sau duyệt gắn nhãn "MỚI" & báo TP</p>
           </div>
           <div class="flex flex-wrap gap-2">
             ${state.role !== 'lds' ? `<button onclick="openAddScheduleModal()" class="flex-1 sm:flex-none px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold shadow-sm">+ Đăng ký lịch</button>` : ''}
-            ${isTPOrDelegated() ? `<button onclick="scheduleApproved=true; showToast('Đã duyệt & công bố lịch tuần!', 'success'); renderPage()" class="flex-1 sm:flex-none px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold">${uiIcon('check')} ${scheduleApproved ? 'Đã duyệt' : 'Duyệt tuần'}</button>` : ''}
+            ${canDo('approve_schedule') ? `<button onclick="approveWeeklySchedule()" class="flex-1 sm:flex-none px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold">${uiIcon('check')} ${scheduleApproved ? 'Đã duyệt' : 'Duyệt tuần'}</button>` : ''}
             <button onclick="showToast('Đang xuất PDF mẫu niêm yết gửi Văn phòng Sở...', 'info')" class="px-3 py-2 rounded-xl bg-white border border-slate-200 text-slate-700 text-xs font-semibold">${uiIcon('print')} PDF</button>
           </div>
         </div>
 
         <div class="bg-amber-50 border border-amber-200 rounded-2xl px-3.5 py-2.5 text-xs text-amber-800 flex flex-col sm:flex-row sm:items-center justify-between gap-1.5">
-          <span>${uiIcon('clock')} <strong>Nhắc 17h00 Thứ 6:</strong> Còn 2 người chưa lập lịch tuần sau (Kiên, Mai).</span>
-          <span class="text-rose-700 font-semibold">${uiIcon('alert')} Đức Anh nghỉ phép T5–T6</span>
+          <span>${uiIcon('clock')} <strong>Nhắc 16h30 Thứ 6 (Điều 13.1):</strong> Còn 2 người chưa lập lịch tuần sau (Lương Văn Hải, Trịnh Thị Quyên).</span>
+          <span class="text-rose-700 font-semibold">${uiIcon('alert')} Lương Văn Hải nghỉ phép T5–T6 (đã bàn giao việc theo Đ18)</span>
         </div>
 
         <!-- Mobile Day-by-Day View (< md) -->
@@ -2928,7 +3074,7 @@
                 <div class="text-xs text-slate-400 pt-1 border-t border-slate-100">Cập nhật: ${m.updatedBy} (${m.updatedAt})</div>
                 <div class="flex gap-2 pt-1">
                   <button onclick="openMineDetail('${m.id}')" class="flex-1 py-2 rounded-xl border border-slate-200 text-slate-700 font-semibold">Chi tiết mỏ</button>
-                  ${isTPOrDelegated() && expWarn ? `<button onclick="createReviewTaskFromMine('${m.id}')" class="flex-1 py-2 rounded-xl bg-amber-500 text-white font-semibold">+ Tạo NV rà soát</button>` : ''}
+                  ${canDo('create_mine_review_task') && expWarn ? `<button onclick="createReviewTaskFromMine('${m.id}')" class="flex-1 py-2 rounded-xl bg-amber-500 text-white font-semibold">+ Tạo NV rà soát</button>` : ''}
                 </div>
               </div>
             `;
@@ -2954,7 +3100,7 @@
                     <td class="p-3 whitespace-nowrap text-xs text-slate-600"><div class="font-semibold text-slate-800">${m.updatedBy}</div><div>${m.updatedAt}</div></td>
                     <td class="p-3 text-right whitespace-nowrap space-x-1">
                       <button onclick="openMineDetail('${m.id}')" class="px-2.5 py-1 rounded-lg border border-slate-200 hover:bg-slate-100 font-semibold text-slate-700">Chi tiết</button>
-                      ${isTPOrDelegated() && expWarn ? `<button onclick="createReviewTaskFromMine('${m.id}')" class="px-2.5 py-1 rounded-lg bg-amber-500 hover:bg-amber-600 text-white font-semibold">+ NV rà soát</button>` : ''}
+                      ${canDo('create_mine_review_task') && expWarn ? `<button onclick="createReviewTaskFromMine('${m.id}')" class="px-2.5 py-1 rounded-lg bg-amber-500 hover:bg-amber-600 text-white font-semibold">+ NV rà soát</button>` : ''}
                     </td>
                   </tr>
                 `;
@@ -2966,6 +3112,7 @@
     }
 
     function createReviewTaskFromMine(mineId) {
+      if (!guardAction('create_mine_review_task')) return;
       const m = MINES.find(x => x.id === mineId);
       const newId = `NV-0${nextTaskNum++}`;
       TASKS.unshift({
@@ -3095,18 +3242,26 @@
               </div>
             ` : `<div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 text-xs text-slate-600">Chưa có ủy quyền nào đang hiệu lực.</div>`}
 
-            ${state.role === 'tp' ? `
+            ${canDo('manage_delegation') ? `
               <div class="pt-3 border-t border-slate-100 space-y-3 text-xs">
-                <div class="font-bold text-slate-800">Thiết lập ủy quyền mới</div>
-                <select id="del-user" class="w-full px-3 py-2.5 rounded-xl border border-slate-200 bg-slate-50"><option value="u2">Trần Thị Lan – Phó phòng</option><option value="u3">Vũ Quốc Tuấn – Phó phòng</option></select>
+                <div class="font-bold text-slate-800">Thiết lập ủy quyền mới (Điều 5.7 – Chỉ ủy quyền cho Phó Trưởng phòng)</div>
+                <select id="del-user" class="w-full px-3 py-2.5 rounded-xl border border-slate-200 bg-slate-50">
+                  ${USERS.filter(u => u.role === 'pp').map(u => `<option value="${u.id}" ${DELEGATION.delegateId===u.id?'selected':''}>${u.name} – Phó Trưởng phòng (${u.area})</option>`).join('')}
+                </select>
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
                   <div><label class="block text-slate-500 mb-1">Từ ngày/giờ</label><input id="del-from" type="datetime-local" value="${DELEGATION.from}" class="w-full px-2.5 py-2 rounded-xl border border-slate-200 bg-slate-50" /></div>
                   <div><label class="block text-slate-500 mb-1">Đến ngày/giờ</label><input id="del-to" type="datetime-local" value="${DELEGATION.to}" class="w-full px-2.5 py-2 rounded-xl border border-slate-200 bg-slate-50" /></div>
                 </div>
                 <input id="del-reason" type="text" value="${DELEGATION.reason}" class="w-full px-3 py-2.5 rounded-xl border border-slate-200 bg-slate-50" />
+                <div class="space-y-1.5 p-3 rounded-xl bg-slate-50 border border-slate-200">
+                  <div class="font-semibold text-slate-700">Phạm vi quyền ủy quyền (Không bao gồm ủy quyền tiếp & quản trị tài khoản):</div>
+                  <label class="flex items-center gap-2 cursor-pointer"><input id="del-p-assign" type="checkbox" ${DELEGATION.permissions.assign?'checked':''} class="accent-purple-600 w-4 h-4"/> Phân công, điều phối việc & nhập eOffice</label>
+                  <label class="flex items-center gap-2 cursor-pointer"><input id="del-p-approve" type="checkbox" ${DELEGATION.permissions.approve?'checked':''} class="accent-purple-600 w-4 h-4"/> Xác nhận hoàn thành nhiệm vụ cấp Trưởng phòng</label>
+                  <label class="flex items-center gap-2 cursor-pointer"><input id="del-p-schedule" type="checkbox" ${DELEGATION.permissions.schedule?'checked':''} class="accent-purple-600 w-4 h-4"/> Duyệt lịch công tác tuần chung của Phòng</label>
+                </div>
                 <button onclick="activateDelegation()" class="w-full py-2.5 rounded-xl bg-purple-600 hover:bg-purple-700 text-white font-semibold">Kích hoạt ủy quyền điều hành</button>
               </div>
-            ` : ''}
+            ` : `<div class="p-3 rounded-xl bg-amber-50 border border-amber-200 text-xs text-amber-800">${uiIcon('alert')} Theo Điều 5.7 Quy chế, người được ủy quyền <strong>không được ủy quyền tiếp</strong> và không được hủy/sửa phạm vi ủy quyền.</div>`}
           </div>
 
           <div class="lg:col-span-6 bg-white rounded-2xl p-4 sm:p-5 shadow-soft border border-slate-200/70">
@@ -3125,11 +3280,33 @@
       `;
     }
 
+    function approveWeeklySchedule() {
+      if (!guardAction('approve_schedule')) return;
+      scheduleApproved = true;
+      showToast('Đã duyệt & công bố lịch công tác tuần chung của Phòng (Điều 13.1)!', 'success');
+      renderPage();
+    }
+
     function activateDelegation() {
+      if (!guardAction('manage_delegation')) return;
+      const targetUser = getUser(document.getElementById('del-user').value);
+      if (targetUser.role !== 'pp') {
+        showToast('Vi phạm Điều 5.7 Quy chế: Chỉ được ủy quyền điều hành cho Phó Trưởng phòng!', 'danger');
+        return;
+      }
       DELEGATION.active = true;
-      DELEGATION.delegateId = document.getElementById('del-user').value;
+      DELEGATION.delegateId = targetUser.id;
+      DELEGATION.from = document.getElementById('del-from').value;
+      DELEGATION.to = document.getElementById('del-to').value;
       DELEGATION.reason = document.getElementById('del-reason').value;
-      showToast('Đã kích hoạt ủy quyền điều hành và thông báo toàn phòng!', 'success');
+      DELEGATION.permissions = {
+        assign: document.getElementById('del-p-assign').checked,
+        approve: document.getElementById('del-p-approve').checked,
+        schedule: document.getElementById('del-p-schedule').checked,
+        mines: false,
+        reports: true
+      };
+      showToast(`Đã ủy quyền điều hành cho Phó TP ${targetUser.name} theo Điều 5.7 Quy chế!`, 'success');
       renderShell();
       renderPage();
     }
@@ -3179,11 +3356,191 @@
       `;
     }
 
+
+    // =========================================================================
+    // 12. QUY CHẾ LÀM VIỆC & MA TRẬN PHÂN QUYỀN (CHỐNG LẠM QUYỀN, LEO THANG)
+    // =========================================================================
+    function renderQuyChe() {
+      const me = getCurrentUser();
+      const myLedTeams = getLeaderTeams(me);
+      const roleRights = {
+        tp: {
+          title: 'Quyền Trưởng phòng – Điều 5 Quy chế',
+          allowed: [
+            'Điều phối chung toàn Phòng; tiếp nhận & phân công văn bản từ eOffice trong ngày (Đ5.2, Đ5.3).',
+            'Thành lập Tổ công tác, chỉ định/điều chỉnh Tổ trưởng; điều chỉnh phân công toàn Phòng (Đ5.2, Đ7.1).',
+            'Ký nháy (24h) và xác nhận hoàn thành nhiệm vụ cấp cuối; chấm điểm đánh giá công chức (Đ5.4, Đ10.3, Đ12.3).',
+            'Duyệt lịch công tác tuần chung; ủy quyền điều hành cho 01 Phó Trưởng phòng khi vắng mặt và hủy trước hạn (Đ5.7, Đ13.1).',
+            'Quản trị phần mềm, tài khoản công chức; xóa/hoàn tác CSDL mỏ (Phụ lục I.1đ).'
+          ],
+          blocked: ['Mọi thao tác điều chỉnh đều được ghi nhật ký hệ thống minh bạch (Đ4.5).']
+        },
+        pp: {
+          title: 'Phó Trưởng phòng – Điều 6 Quy chế',
+          allowed: [
+            'Xem đầy đủ thông tin hoạt động trong toàn Phòng để giúp Trưởng phòng theo dõi, đôn đốc.',
+            'Thực hiện đầy đủ quyền Chuyên viên cho các hồ sơ, địa bàn trực tiếp phụ trách (Đ6.2 – trình thẳng Trưởng phòng).',
+            'Cho ý kiến phối hợp trong 24 giờ trên eOffice đối với lĩnh vực phụ trách (Đ6.2, Đ10.3).',
+            `Khi được giao làm Tổ trưởng (${myLedTeams.map(t=>t.name).join(', ') || 'chưa giao'}): có quyền quản lý Tổ, giao việc cho thành viên trong Tổ và xác nhận kết quả thành viên trước khi chuyển TP (Đ7.2, Đ7.4).`
+          ],
+          blocked: [
+            'KHÔNG được tạo/giao việc toàn phòng ngoài Tổ mình làm Tổ trưởng; KHÔNG nhập eOffice.',
+            'KHÔNG được tạo Tổ công tác mới hoặc tự đổi Tổ trưởng.',
+            'KHÔNG được xác nhận hoàn thành cấp Trưởng phòng, không duyệt lịch tuần chung, không xóa mỏ, không ủy quyền, không vào Quản trị hệ thống.'
+          ]
+        },
+        pp_delegated: {
+          title: 'Phó Trưởng phòng được ủy quyền điều hành – Điều 5.7 & 6.4',
+          allowed: [
+            'Thực hiện các quyền điều hành đúng theo phạm vi Trưởng phòng đã chọn trong thời hạn ủy quyền.',
+            'Mọi thao tác tự động ghi nhận "thay mặt Trưởng phòng" và báo cáo kết quả sau kỳ ủy quyền (Đ6.4).'
+          ],
+          blocked: [
+            'TUYỆT ĐỐI KHÔNG được ủy quyền tiếp cho người khác hoặc sửa/hủy cấu hình ủy quyền (Đ5.7).',
+            'KHÔNG được truy cập Quản trị hệ thống, tạo/khóa tài khoản, đổi cơ cấu Tổ trưởng hay xóa mỏ.',
+            'Mọi quyền chưa được Trưởng phòng tích chọn trong kỳ ủy quyền đều bị chặn tự động.'
+          ]
+        },
+        tt: {
+          title: 'Tổ trưởng Tổ công tác (Chuyên viên được giao) – Điều 7 Quy chế',
+          allowed: [
+            `Phạm vi xem: Chỉ hiển thị nhiệm vụ thuộc Tổ phụ trách (${myLedTeams.map(t=>t.name).join(', ') || '—'}) và việc của bản thân.`,
+            'Phân công nhiệm vụ cho thành viên TRONG Tổ (tự động thông báo TP theo Đ7.2); sửa thông tin/mô tả/tiến độ Tổ.',
+            'Cho ý kiến phối hợp (24h) và xác nhận/trả lại kết quả thành viên trong Tổ trước khi đẩy lên Trưởng phòng (Đ7.4, Đ10.3).'
+          ],
+          blocked: [
+            'KHÔNG xem việc của Phòng/Tổ khác không liên quan.',
+            'KHÔNG được giao việc cho người ngoài Tổ; KHÔNG tạo Tổ mới; KHÔNG tự đổi Tổ trưởng.',
+            'KHÔNG được xác nhận hoàn thành cuối cùng (chỉ Trưởng phòng đóng việc theo Đ12.3), không nhập eOffice, không duyệt lịch tuần.'
+          ]
+        },
+        cv: {
+          title: 'Chuyên viên / Viên chức biệt phái – Điều 8 Quy chế',
+          allowed: [
+            'Phạm vi xem: Chỉ hiển thị việc mình chủ trì, phối hợp và Tổ công tác có mình là thành viên (việc phối hợp đã xong chuyển vào Hoàn thành).',
+            'Tự thêm nhiệm vụ cho chính mình (thông báo TP theo Đ9.3); cập nhật tiến độ hằng ngày trước 16h30 (Xanh/Vàng/Đỏ – Đ12.1).',
+            'Kiểm tra thành phần TTHC (2 ngày lịch), tạm dừng đồng hồ & báo cáo hoàn thành bằng số hiệu VB eOffice cho việc mình CHỦ TRÌ.',
+            `Lập lịch tuần của mình trước 16h30 Thứ Sáu (Đ13.1); cập nhật CSDL mỏ theo địa bàn (${me.area}) (Đ14.2).`
+          ],
+          blocked: [
+            'KHÔNG xem việc của người khác hoặc Tổ không tham gia.',
+            'KHÔNG giao việc cho người khác; KHÔNG báo cáo hoàn thành hoặc sửa tiến độ thay người chủ trì trên việc chỉ phối hợp.',
+            'KHÔNG sửa Tổ, không duyệt cấp TT/TP, không duyệt lịch tuần, không xóa mỏ, không xem báo cáo đánh giá của người khác.'
+          ]
+        },
+        lds: {
+          title: 'Lãnh đạo Sở Công Thương – Điều 15 Quy chế',
+          allowed: [
+            'Xem tổng hợp tình hình toàn Phòng, theo dõi nhiệm vụ LĐS/UBND tỉnh giao, lịch công tác, CSDL mỏ và báo cáo đánh giá.',
+            'Ghi ý kiến chỉ đạo trực tiếp trên nhiệm vụ (tự động gửi thông báo tới Quyền TP và chuyên viên chủ trì).'
+          ],
+          blocked: [
+            'Chế độ CHỈ XEM: Không tạo/giao việc, không chỉnh sửa checklist/tiến độ, không tạm dừng/duyệt việc, không sửa lịch tuần hay CSDL mỏ.'
+          ]
+        }
+      };
+
+      const info = roleRights[state.role] || roleRights.cv;
+      const matrix = [
+        ['Xem toàn bộ nhiệm vụ & Tổ trong Phòng', 'Có', 'Có', 'Có', 'Chỉ Tổ & mình', 'Chỉ việc mình', 'Chỉ xem'],
+        ['Phân công / Điều phối việc toàn Phòng & Nhập eOffice', 'Có', 'Theo phạm vi UQ', 'Không', 'Không', 'Không', 'Không'],
+        ['Tạo Tổ công tác mới & Chỉ định Tổ trưởng (Đ7.1)', 'Có', 'Tạo Tổ (nếu UQ)', 'Không', 'Không', 'Không', 'Không'],
+        ['Quản lý, sửa thông tin & giao việc TRONG Tổ mình (Đ7.2)', 'Có', 'Có (nếu UQ)', 'Nếu là Tổ trưởng', 'Chỉ Tổ mình', 'Không', 'Không'],
+        ['Tự thêm việc của mình & Cập nhật 16h30 (Đ9.3, Đ12.1)', 'Có', 'Có', 'Có', 'Có', 'Có', 'Không'],
+        ['Báo cáo hoàn thành bằng số hiệu VB eOffice (Đ12.3)', 'Việc chủ trì', 'Việc chủ trì', 'Trình thẳng TP', 'Việc chủ trì', 'Chỉ việc chủ trì', 'Không'],
+        ['Tổ trưởng xác nhận kết quả thành viên (Đ7.4)', 'Tổ TP bỏ qua', 'Nếu là Tổ trưởng', 'Chỉ Tổ mình làm TT', 'Chỉ Tổ mình', 'Không', 'Không'],
+        ['Trưởng phòng xác nhận hoàn thành & Chấm điểm (Đ5.4)', 'Có', 'Theo phạm vi UQ', 'Không', 'Không', 'Không', 'Không'],
+        ['Duyệt lịch công tác tuần chung (Đ13.1)', 'Có', 'Theo phạm vi UQ', 'Không', 'Không', 'Không', 'Chỉ xem'],
+        ['Cập nhật CSDL mỏ (Đ14.2) / Xóa mỏ', 'Cập nhật + Xóa', 'Chỉ cập nhật', 'Chỉ cập nhật', 'Chỉ cập nhật', 'Chỉ cập nhật', 'Chỉ xem'],
+        ['Ủy quyền điều hành (Đ5.7) & Quản trị hệ thống', 'Có (Chỉ cho PP)', 'CẤM leo thang', 'Không', 'Không', 'Không', 'Không']
+      ];
+
+      return `
+        <div class="space-y-4">
+          <div>
+            <h1 class="text-lg sm:text-xl font-bold text-slate-900">Quy chế làm việc & Phân quyền Phòng ĐCKS (Tháng 12/2026)</h1>
+            <p class="text-xs text-slate-500">Ban hành kèm phân công công tác theo địa bàn xã/phường (Phụ lục I, II, III) · Kiểm soát chặt chống lạm quyền, leo thang quyền</p>
+          </div>
+
+          <!-- Current Role Permissions Card -->
+          <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-soft border border-blue-200/80 space-y-3 text-xs">
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-slate-100">
+              <div>
+                <div class="text-sm font-bold text-slate-900">${info.title}</div>
+                <div class="text-slate-500 mt-0.5">Đang đăng nhập: <strong class="text-slate-800">${me.name}</strong> · Địa bàn: <strong class="text-blue-700">${me.area}</strong></div>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-blue-50 text-blue-700 font-bold border border-blue-200">Kiểm soát quyền đang bật</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+              <div class="p-3.5 rounded-xl bg-emerald-50/70 border border-emerald-200 space-y-1.5">
+                <div class="font-bold text-emerald-800">${uiIcon('check')} Phạm vi được phép thực hiện</div>
+                ${info.allowed.map(x => `<div class="text-slate-700">• ${x}</div>`).join('')}
+              </div>
+              <div class="p-3.5 rounded-xl bg-rose-50/70 border border-rose-200 space-y-1.5">
+                <div class="font-bold text-rose-700">${uiIcon('alert')} Giới hạn thẩm quyền (Chặn lạm quyền)</div>
+                ${info.blocked.map(x => `<div class="text-slate-700">• ${x}</div>`).join('')}
+              </div>
+            </div>
+          </div>
+
+          <!-- Key Deadlines (Chương III) -->
+          <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-soft border border-slate-200/70 space-y-3 text-xs">
+            <h3 class="font-bold text-slate-900 text-sm">Các mốc thời hạn bắt buộc theo Chương III Quy chế</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5">
+              ${[
+                ['Điều 10.1 – TTHC', 'Kiểm tra thành phần hồ sơ trong 02 ngày lịch; chờ bổ sung tạm dừng đồng hồ.'],
+                ['Điều 10.2 – Văn bản', 'Văn bản không ghi hạn: xử lý xong trong 07 ngày lịch; khẩn xử lý ngay.'],
+                ['Điều 10.3 – Phối hợp', 'Ý kiến phối hợp Phó TP/Tổ trưởng và ký nháy của TP không quá 24 giờ.'],
+                ['Điều 10.4 & 12.1 & 13.1', 'Báo trễ hạn trước 02 ngày LV; cập nhật tiến độ trước 16h30; lập lịch tuần trước 16h30 T6.']
+              ].map(c => `<div class="p-3 rounded-xl bg-slate-50 border border-slate-200"><div class="font-bold text-blue-700 mb-1">${c[0]}</div><div class="text-slate-600">${c[1]}</div></div>`).join('')}
+            </div>
+          </div>
+
+          <!-- Authorization Matrix -->
+          <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-soft border border-slate-200/70 space-y-3">
+            <h3 class="font-bold text-slate-900 text-sm">Ma trận Phân quyền chuẩn theo Quy chế (Điều 5 – Điều 15)</h3>
+            <div class="overflow-x-auto">
+              <table class="w-full text-xs text-left min-w-[760px]">
+                <thead class="bg-slate-50 border-b border-slate-200 font-semibold text-slate-600">
+                  <tr><th class="p-2.5">Nghiệp vụ / Chức năng</th><th class="p-2.5">Trưởng phòng</th><th class="p-2.5">Phó TP (Ủy quyền)</th><th class="p-2.5">Phó TP</th><th class="p-2.5">Tổ trưởng</th><th class="p-2.5">Chuyên viên</th><th class="p-2.5">LĐ Sở</th></tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100">
+                  ${matrix.map(r => `<tr class="hover:bg-slate-50">${r.map((cell, i) => `<td class="p-2.5 ${i===0?'font-semibold text-slate-800':(cell.includes('CẤM')||cell==='Không'?'text-rose-600 font-medium':cell==='Có'?'text-emerald-700 font-semibold':'text-slate-600')}">${cell}</td>`).join('')}</tr>`).join('')}
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Phụ lục II: Địa bàn phụ trách -->
+          <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-soft border border-slate-200/70 space-y-3">
+            <h3 class="font-bold text-slate-900 text-sm">Phụ lục II – Phân công theo dõi địa bàn theo đơn vị hành chính cấp xã (12 cán bộ)</h3>
+            <div class="overflow-x-auto">
+              <table class="w-full text-xs text-left min-w-[700px]">
+                <thead class="bg-slate-50 border-b border-slate-200 font-semibold text-slate-600">
+                  <tr><th class="p-2.5">Họ và tên</th><th class="p-2.5">Chức vụ</th><th class="p-2.5">Địa bàn tham chiếu</th><th class="p-2.5">Xã, phường phụ trách (Nguyên tắc "một xuyên suốt")</th></tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100">
+                  ${USERS.filter(u => u.role !== 'lds').map(u => `
+                    <tr class="hover:bg-slate-50 ${u.id===me.id?'bg-blue-50/50':''}">
+                      <td class="p-2.5 font-bold text-slate-900 whitespace-nowrap">${u.name}</td>
+                      <td class="p-2.5 text-slate-600 whitespace-nowrap">${u.officialTitle}</td>
+                      <td class="p-2.5 font-semibold text-blue-700 whitespace-nowrap">${u.area}</td>
+                      <td class="p-2.5 text-slate-600">${u.communes}</td>
+                    </tr>
+                  `).join('')}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
     function renderAdmin() {
       return `
         <div>
           <h1 class="text-lg sm:text-xl font-bold text-slate-900">Quản trị hệ thống</h1>
-          <p class="text-xs text-slate-500">Quản lý 15 tài khoản, 6 quy trình mẫu TTHC, tham số & nhật ký hệ thống</p>
+          <p class="text-xs text-slate-500">Quản lý 12 công chức Phòng + Lãnh đạo Sở, 6 quy trình mẫu TTHC, quy định Chương III Quy chế, tham số & nhật ký hệ thống</p>
         </div>
 
         <div class="flex gap-2 overflow-x-auto pb-1 no-scrollbar">
@@ -3217,7 +3574,7 @@
             </div>
           ` : state.adminTab === 'params' ? `
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
-              ${[['Thời hạn Tổ trưởng xác nhận','1 ngày'],['Thời hạn Trưởng phòng xác nhận','2 ngày'],['Ngưỡng nhắc tạm dừng','30 ngày'],['Ngưỡng lâu chưa cập nhật','2 ngày LV'],['Giờ nhắc tiến độ','16:30'],['Không gửi Zalo','21:00–06:30'],['Hạn lập lịch tuần','17:00 T6'],['Tự đăng xuất','30 phút']].map(p => `<div class="p-3 rounded-xl border border-slate-200 flex justify-between items-center"><span class="text-slate-600">${p[0]}</span><span class="font-bold text-slate-900 bg-slate-100 px-2.5 py-1 rounded-lg">${p[1]}</span></div>`).join('')}
+              ${[['Kiểm tra thành phần TTHC (Đ10.1)','02 ngày lịch'],['Văn bản không ghi hạn (Đ10.2)','07 ngày lịch'],['Ý kiến phối hợp TT / Phó TP (Đ10.3)','24 giờ'],['Trưởng phòng ký nháy/duyệt (Đ10.3)','24 giờ'],['Báo cáo nguy cơ trễ hạn (Đ10.4)','Trước 02 ngày LV'],['Cập nhật tiến độ hằng ngày (Đ12.1)','Trước 16:30'],['Hạn lập lịch tuần sau (Đ13.1)','16:30 Thứ Sáu'],['Giao ban Phòng định kỳ (Đ13.2)','Sáng Thứ Hai']].map(p => `<div class="p-3 rounded-xl border border-slate-200 flex justify-between items-center"><span class="text-slate-600">${p[0]}</span><span class="font-bold text-slate-900 bg-slate-100 px-2.5 py-1 rounded-lg">${p[1]}</span></div>`).join('')}
             </div>
           ` : `
             <div class="space-y-2 text-xs">
@@ -3250,7 +3607,7 @@
       const vs = getTaskVisualStatus(t);
       const proc = t.procId ? TTHC_PROCEDURES.find(p => p.id === t.procId) : null;
       const me = getCurrentUser();
-      const canEdit = t.status !== 'Hoàn thành' && state.role !== 'lds';
+      const canEdit = canDo('edit_task_execution', { task: t });
       const isOwner = t.ownerId === me.id;
 
       openModal(`
@@ -3340,9 +3697,9 @@
               ${canEdit && t.status === 'Đang xử lý' ? `<button onclick="openPauseClockModal('${t.id}')" class="px-3 py-2 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-800 font-semibold">${uiIcon('pause')} Tạm dừng</button>` : ''}
             </div>
             <div class="flex flex-wrap gap-2">
-              ${t.status === 'Đang xử lý' && (isOwner || isTPOrDelegated()) ? `<button onclick="openReportCompleteModal('${t.id}')" class="px-3.5 py-2 rounded-xl bg-emerald-600 text-white font-semibold shadow-sm">${uiIcon('check')} Báo cáo xong</button>` : ''}
-              ${t.status === 'Chờ Tổ trưởng xác nhận' && isLeaderOfTeam(getTeam(t.teamId), me) ? `<button onclick="openTTApproveModal('${t.id}')" class="px-3.5 py-2 rounded-xl bg-teal-600 text-white font-semibold">${uiIcon('check')} TT xác nhận</button>` : ''}
-              ${t.status === 'Chờ Trưởng phòng xác nhận' && isTPOrDelegated() ? `<button onclick="openTPApproveModal('${t.id}')" class="px-3.5 py-2 rounded-xl bg-purple-600 text-white font-semibold">${uiIcon('star')} TP xác nhận</button>` : ''}
+              ${canDo('report_complete', { task: t }) ? `<button onclick="openReportCompleteModal('${t.id}')" class="px-3.5 py-2 rounded-xl bg-emerald-600 text-white font-semibold shadow-sm">${uiIcon('check')} Báo cáo xong</button>` : ''}
+              ${canDo('approve_tt', { task: t }) ? `<button onclick="openTTApproveModal('${t.id}')" class="px-3.5 py-2 rounded-xl bg-teal-600 text-white font-semibold">${uiIcon('check')} TT xác nhận</button>` : ''}
+              ${canDo('approve_tp', { task: t }) ? `<button onclick="openTPApproveModal('${t.id}')" class="px-3.5 py-2 rounded-xl bg-purple-600 text-white font-semibold">${uiIcon('star')} TP xác nhận</button>` : ''}
               <button onclick="closeModal()" class="px-3.5 py-2 rounded-xl border border-slate-200 bg-white text-slate-700 font-semibold">Đóng</button>
             </div>
           </div>
@@ -3352,6 +3709,7 @@
 
     function toggleChecklist(taskId, idx) {
       const t = TASKS.find(x => x.id === taskId);
+      if (!guardAction('edit_task_execution', { task: t })) return;
       if (t) { t.checklist[idx].done = !t.checklist[idx].done; openTaskDetail(taskId); }
     }
 
@@ -3367,6 +3725,8 @@
     }
 
     function openPauseClockModal(taskId) {
+      const t = TASKS.find(x => x.id === taskId);
+      if (!guardAction('edit_task_execution', { task: t })) return;
       openModal(`
         <div class="bg-white rounded-t-3xl sm:rounded-3xl shadow-2xl border border-slate-200 max-w-md w-full p-5 sm:p-6 pb-safe space-y-4 text-xs">
           <h3 class="text-base font-bold text-slate-900">${uiIcon('pause','w-4 h-4')} Tạm dừng đồng hồ (${taskId})</h3>
@@ -3382,6 +3742,8 @@
     }
 
     function confirmPauseClock(taskId) {
+      const tGuard = TASKS.find(x => x.id === taskId);
+      if (!guardAction('edit_task_execution', { task: tGuard })) return;
       const doc = document.getElementById('pause-doc').value.trim();
       const reason = document.getElementById('pause-reason').value.trim();
       if (!doc || !reason) { showToast('Nhập đầy đủ số văn bản và lý do!', 'danger'); return; }
@@ -3396,6 +3758,7 @@
 
     function resumeClock(taskId) {
       const t = TASKS.find(x => x.id === taskId);
+      if (!guardAction('edit_task_execution', { task: t })) return;
       t.status = 'Đang xử lý';
       const d = new Date(t.dueDate + 'T00:00:00');
       d.setDate(d.getDate() + 7);
@@ -3408,6 +3771,7 @@
 
     function openReportCompleteModal(taskId) {
       const t = TASKS.find(x => x.id === taskId);
+      if (!guardAction('report_complete', { task: t })) return;
       const unfinished = t.checklist.filter(c => !c.done).length;
       if (unfinished > 0) {
         showToast(`Chưa thể báo cáo! Còn ${unfinished} mục checklist chưa hoàn thành.`, 'danger');
@@ -3434,6 +3798,7 @@
 
     function submitReportComplete(taskId) {
       const t = TASKS.find(x => x.id === taskId);
+      if (!guardAction('report_complete', { task: t })) return;
       const docNo = document.getElementById('rep-docno').value.trim();
       if (!docNo) { showToast('Bắt buộc nhập số hiệu văn bản!', 'danger'); return; }
       t.resultDocs = [{ number: docNo, date: '10/12/2026', summary: document.getElementById('rep-sum').value, eofficeStatus: document.getElementById('rep-status').value }];
@@ -3441,12 +3806,15 @@
       t.reportDate = TODAY;
       t.progress = 100;
       const team = getTeam(t.teamId);
-      if (team && team.leaderId !== t.ownerId) {
+      const owner = getUser(t.ownerId);
+      // Điều 6.2, 11.3, 11.4: Tổ do TP làm Tổ trưởng (u1), không thuộc Tổ, hoặc do PP / Tổ trưởng trực tiếp xử lý → trình thẳng Trưởng phòng!
+      const bypassTT = !team || team.leaderId === 'u1' || team.leaderId === t.ownerId || owner.role === 'pp';
+      if (!bypassTT) {
         t.status = 'Chờ Tổ trưởng xác nhận';
-        showToast(`${taskId} đã chuyển "Chờ Tổ trưởng xác nhận"!`, 'success');
+        showToast(`${taskId} đã chuyển "Chờ Tổ trưởng ${getUser(team.leaderId).name} xác nhận" (Điều 7.4 & 12.3)!`, 'success');
       } else {
         t.status = 'Chờ Trưởng phòng xác nhận';
-        showToast(`${taskId} đã chuyển "Chờ Trưởng phòng xác nhận"!`, 'success');
+        showToast(`${taskId} trình thẳng "Chờ Trưởng phòng xác nhận" (Điều 6.2 / 11.3 / 11.4)!`, 'success');
       }
       t.logs.unshift({ at: '10/12/2026 10:45', by: getCurrentUser().name, text: `Báo cáo hoàn thành kèm VB ${docNo}` });
       closeModal();
@@ -3455,6 +3823,7 @@
     }
 
     function openTTApproveModal(taskId) {
+      if (!guardAction('approve_tt', { task: TASKS.find(x => x.id === taskId) })) return;
       openModal(`
         <div class="bg-white rounded-t-3xl sm:rounded-3xl shadow-2xl border border-slate-200 max-w-md w-full p-5 sm:p-6 pb-safe space-y-4 text-xs">
           <h3 class="text-base font-bold text-teal-800">${uiIcon('check','w-4 h-4')} Tổ trưởng xác nhận (${taskId})</h3>
@@ -3469,6 +3838,7 @@
 
     function confirmTTApprove(taskId) {
       const t = TASKS.find(x => x.id === taskId);
+      if (!guardAction('approve_tt', { task: t })) return;
       t.ttNote = document.getElementById('tt-note').value;
       t.status = 'Chờ Trưởng phòng xác nhận';
       t.logs.unshift({ at: '10/12/2026 10:50', by: getCurrentUser().name, text: `Tổ trưởng xác nhận, chuyển TP: ${t.ttNote}` });
@@ -3479,10 +3849,11 @@
     }
 
     function openTPApproveModal(taskId) {
+      if (!guardAction('approve_tp', { task: TASKS.find(x => x.id === taskId) })) return;
       openModal(`
         <div class="bg-white rounded-t-3xl sm:rounded-3xl shadow-2xl border border-slate-200 max-w-md w-full p-5 sm:p-6 pb-safe space-y-4 text-xs">
           <h3 class="text-base font-bold text-purple-800">${uiIcon('star','w-4 h-4')} Trưởng phòng xác nhận (${taskId})</h3>
-          ${state.role === 'pp_delegated' && DELEGATION.active ? `<div class="p-2.5 rounded-xl bg-purple-50 text-purple-800 font-semibold">${uiIcon('bolt')} Ghi nhận: "Trần Thị Lan (thay mặt Trưởng phòng)"</div>` : ''}
+          ${state.role === 'pp_delegated' && DELEGATION.active ? `<div class="p-2.5 rounded-xl bg-purple-50 text-purple-800 font-semibold">${uiIcon('bolt')} Ghi nhận: "${getCurrentUser().name} (thay mặt Quyền Trưởng phòng)"</div>` : ''}
           <div><label class="block font-semibold text-slate-700 mb-1">Chấm điểm (1–5 sao)</label><select id="tp-rating" class="w-full px-3 py-2.5 rounded-xl border border-slate-200 bg-slate-50 font-bold text-amber-600"><option value="5">5/5 sao – Xuất sắc</option><option value="4">4/5 sao – Tốt</option><option value="3">3/5 sao – Đạt yêu cầu</option></select></div>
           <div><label class="block font-semibold text-slate-700 mb-1">Ý kiến TP</label><textarea id="tp-note" rows="2" class="w-full px-3 py-2.5 rounded-xl border border-slate-200 bg-slate-50">Đồng ý kết quả, đảm bảo tiến độ.</textarea></div>
           <div class="flex gap-2">
@@ -3495,6 +3866,7 @@
 
     function confirmTPApprove(taskId) {
       const t = TASKS.find(x => x.id === taskId);
+      if (!guardAction('approve_tp', { task: t })) return;
       const actor = state.role === 'pp_delegated' && DELEGATION.active ? `${getCurrentUser().name} (thay mặt TP)` : getCurrentUser().name;
       t.rating = parseInt(document.getElementById('tp-rating').value, 10);
       t.tpNote = document.getElementById('tp-note').value;
@@ -3509,6 +3881,7 @@
 
     function returnTask(taskId, byRole) {
       const t = TASKS.find(x => x.id === taskId);
+      if (byRole === 'Tổ trưởng') { if (!guardAction('approve_tt', { task: t })) return; } else { if (!guardAction('approve_tp', { task: t })) return; }
       t.status = 'Đang xử lý';
       t.returnedCount = (t.returnedCount || 0) + 1;
       t.logs.unshift({ at: '10/12/2026 10:52', by: getCurrentUser().name, text: `${byRole} trả lại bổ sung (lần ${t.returnedCount}).` });
@@ -3518,49 +3891,79 @@
     }
 
     function openCreateTaskModal(isSelf = false, presetTeam = '', presetOwner = '') {
+      if (!guardAction('self_create_task')) return;
       const me = getCurrentUser();
-      const presetTmObj = presetTeam ? getTeam(presetTeam) : null;
-      const isAssigningAsLeader = presetTmObj && isLeaderOfTeam(presetTmObj, me);
-      const forceSelf = isSelf || state.role === 'cv' || (state.role === 'pp' && !isTPOrDelegated() && !isAssigningAsLeader);
+      const canAny = canDo('assign_any');
+      const ledTeams = getLeaderTeams(me);
+      const presetTmObj = presetTeam ? getTeam(presetTeam) : (state.role === 'tt' && ledTeams.length ? ledTeams[0] : null);
+      const isAssigningAsLeader = !canAny && !isSelf && presetTmObj && isLeaderOfTeam(presetTmObj, me);
+      const forceSelf = isSelf || (!canAny && !isAssigningAsLeader);
+
+      // Chống leo thang quyền (Điều 7.2): Tổ trưởng CHỈ được chọn thành viên thuộc Tổ mình và khóa Tổ đó!
+      const allowedOwners = forceSelf
+        ? [me]
+        : (canAny ? USERS.filter(u => u.role !== 'lds') : USERS.filter(u => presetTmObj.members.includes(u.id)));
+      const allowedTeams = forceSelf
+        ? getVisibleTeams()
+        : (canAny ? TEAMS : [presetTmObj]);
+
       openModal(`
         <div class="bg-white rounded-t-3xl sm:rounded-3xl shadow-2xl border border-slate-200 max-w-lg w-full p-5 sm:p-6 pb-safe space-y-4 text-xs">
-          <h3 class="text-base font-bold text-slate-900">${forceSelf ? '+ Tự thêm nhiệm vụ cho tôi' : '+ Tạo & Giao nhiệm vụ mới'}</h3>
+          <h3 class="text-base font-bold text-slate-900">${forceSelf ? '+ Tự thêm nhiệm vụ cho tôi (Điều 9.3)' : (isAssigningAsLeader ? `+ Phân công trong ${presetTmObj.name} (Điều 7.2)` : '+ Tạo & Giao nhiệm vụ toàn phòng (Điều 5.2)')}</h3>
+          ${isAssigningAsLeader ? `<div class="p-2.5 rounded-xl bg-blue-50 border border-blue-200 text-blue-800">Theo Điều 7.2 Quy chế: Tổ trưởng chỉ phân công cho thành viên trong Tổ và hệ thống sẽ tự động thông báo cho Trưởng phòng.</div>` : ''}
           <div><label class="block font-semibold text-slate-700 mb-1">Tên nhiệm vụ *</label><input id="new-title" type="text" placeholder="Nhập nội dung nhiệm vụ..." class="w-full px-3 py-2.5 rounded-xl border border-slate-200 bg-slate-50" /></div>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
             <div><label class="block font-semibold text-slate-700 mb-1">Loại việc</label><select id="new-type" class="w-full px-3 py-2.5 rounded-xl border border-slate-200 bg-slate-50"><option value="TTHC">Hồ sơ TTHC</option><option value="Văn bản đến">Văn bản đến</option><option value="LĐ Sở giao">LĐ Sở giao</option><option value="UBND tỉnh giao">UBND tỉnh giao</option><option value="Nội bộ">Nội bộ</option><option value="Báo cáo định kỳ">Báo cáo định kỳ</option></select></div>
-            <div><label class="block font-semibold text-slate-700 mb-1">Hạn hoàn thành *</label><input id="new-due" type="date" value="2026-12-22" class="w-full px-3 py-2.5 rounded-xl border border-slate-200 bg-slate-50" /></div>
+            <div><label class="block font-semibold text-slate-700 mb-1">Hạn hoàn thành * (Đ10.2: 7 ngày)</label><input id="new-due" type="date" value="2026-12-17" class="w-full px-3 py-2.5 rounded-xl border border-slate-200 bg-slate-50" /></div>
           </div>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            <div><label class="block font-semibold text-slate-700 mb-1">Chủ trì</label><select id="new-owner" ${forceSelf?'disabled':''} class="w-full px-3 py-2.5 rounded-xl border border-slate-200 bg-slate-50">${USERS.filter(u=>u.role!=='lds').map(u => `<option value="${u.id}" ${(forceSelf ? u.id===me.id : (presetOwner ? u.id===presetOwner : u.id==='u5'))?'selected':''}>${u.name}</option>`).join('')}</select></div>
-            <div><label class="block font-semibold text-slate-700 mb-1">Tổ (Không bắt buộc)</label><select id="new-team" class="w-full px-3 py-2.5 rounded-xl border border-slate-200 bg-slate-50"><option value="">- (Không thuộc Tổ)</option>${TEAMS.map(tm => `<option value="${tm.id}" ${presetTeam===tm.id?'selected':''}>${tm.name}</option>`).join('')}</select></div>
+            <div><label class="block font-semibold text-slate-700 mb-1">Chủ trì</label><select id="new-owner" ${forceSelf?'disabled':''} class="w-full px-3 py-2.5 rounded-xl border border-slate-200 bg-slate-50">${allowedOwners.map(u => `<option value="${u.id}" ${(forceSelf ? u.id===me.id : (presetOwner ? u.id===presetOwner : u.id===allowedOwners[0].id))?'selected':''}>${u.name}</option>`).join('')}</select></div>
+            <div><label class="block font-semibold text-slate-700 mb-1">Tổ công tác</label><select id="new-team" ${isAssigningAsLeader?'disabled':''} class="w-full px-3 py-2.5 rounded-xl border border-slate-200 bg-slate-50">${!isAssigningAsLeader ? '<option value="">- (Không thuộc Tổ)</option>' : ''}${allowedTeams.map(tm => `<option value="${tm.id}" ${(presetTmObj && presetTmObj.id===tm.id)?'selected':''}>${tm.name}</option>`).join('')}</select></div>
           </div>
           <div class="flex gap-2 pt-2">
             <button onclick="closeModal()" class="flex-1 py-2.5 rounded-xl border border-slate-200 font-semibold">Hủy</button>
-            <button onclick="createNewTask(${forceSelf})" class="flex-1 py-2.5 rounded-xl bg-blue-600 text-white font-semibold">Lưu (NV-0${nextTaskNum})</button>
+            <button onclick="createNewTask(${forceSelf}, ${isAssigningAsLeader})" class="flex-1 py-2.5 rounded-xl bg-blue-600 text-white font-semibold">Lưu (NV-0${nextTaskNum})</button>
           </div>
         </div>
       `);
     }
 
-    function createNewTask(isSelf) {
+    function createNewTask(isSelf, isLeaderAssign = false) {
+      const me = getCurrentUser();
       const title = document.getElementById('new-title').value.trim();
       if (!title) { showToast('Vui lòng nhập tên nhiệm vụ!', 'danger'); return; }
+      const ownerId = isSelf ? me.id : document.getElementById('new-owner').value;
+      const teamId = document.getElementById('new-team').value || null;
+
+      // Hard server-style anti-escalation check
+      if (!isSelf) {
+        if (!canDo('assign_any')) {
+          const tm = getTeam(teamId);
+          if (!guardAction('assign_in_team', { team: tm })) return;
+          if (!tm.members.includes(ownerId)) {
+            showToast('Chặn vượt quyền (Điều 7.2): Tổ trưởng không được giao việc cho người ngoài Tổ!', 'danger');
+            return;
+          }
+        }
+      } else if (!guardAction('self_create_task')) return;
+
       const newId = `NV-0${nextTaskNum++}`;
       const type = document.getElementById('new-type').value;
+      const actor = state.role === 'pp_delegated' && DELEGATION.active ? `${me.name} (thay mặt TP)` : me.name;
       TASKS.unshift({
         id: newId, title, type, procId: type === 'TTHC' ? 'p1' : null,
-        source: isSelf ? 'Tự thêm' : (state.role === 'tt' ? 'Tổ trưởng giao' : 'TP giao'),
+        source: isSelf ? 'Tự thêm' : (isLeaderAssign ? 'Tổ trưởng giao' : 'TP giao'),
         docIn: '', oneStopCode: '',
-        ownerId: document.getElementById('new-owner').value, coOwners: [], watchers: ['u1'],
-        teamId: document.getElementById('new-team').value || null, priority: 'Trung bình',
+        ownerId, coOwners: [], watchers: ['u1'],
+        teamId, priority: 'Trung bình',
         startDate: TODAY, dueDate: document.getElementById('new-due').value, status: 'Đang xử lý', progress: 0, stepIndex: 0,
         mineId: null, hasBlocker: false, blockerNote: '', lastUpdated: TODAY, returnedCount: 0,
         checklist: [{ text: 'Thực hiện nhiệm vụ theo yêu cầu', done: false }],
-        logs: [{ at: '10/12/2026 11:00', by: getCurrentUser().name, text: isSelf ? 'CV tự thêm (thông báo TP)' : 'Tạo & giao nhiệm vụ mới' }],
+        logs: [{ at: '10/12/2026 11:00', by: actor, text: isSelf ? 'Công chức tự thêm nhiệm vụ (thông báo TP theo Đ9.3)' : (isLeaderAssign ? 'Tổ trưởng phân công trong Tổ (thông báo TP theo Đ7.2)' : 'Giao nhiệm vụ mới (Đ5.2)') }],
         resultDocs: [], pauseHistory: []
       });
       closeModal();
-      showToast(`Đã tạo nhiệm vụ ${newId}!`, 'success');
+      showToast(`Đã tạo nhiệm vụ ${newId}${isLeaderAssign || isSelf ? ' và thông báo Quyền Trưởng phòng!' : '!'}`, 'success');
       renderShell();
       renderPage();
     }
@@ -3617,6 +4020,7 @@
     }
 
     function openAddMineModal() {
+      if (!guardAction('edit_mine')) return;
       openModal(`
         <div class="bg-white rounded-t-3xl sm:rounded-3xl shadow-2xl border border-slate-200 max-w-md w-full p-5 sm:p-6 pb-safe space-y-3 text-xs">
           <h3 class="text-base font-bold text-slate-900">+ Thêm mỏ khoáng sản mới</h3>
@@ -3635,6 +4039,7 @@
     }
 
     function saveNewMine() {
+      if (!guardAction('edit_mine')) return;
       const name = document.getElementById('m-name').value.trim();
       const company = document.getElementById('m-comp').value.trim();
       if (!name || !company) { showToast('Nhập tên mỏ và doanh nghiệp!', 'danger'); return; }
@@ -3651,6 +4056,7 @@
     }
 
     function openAddScheduleModal() {
+      if (!guardAction('edit_own_schedule')) return;
       openModal(`
         <div class="bg-white rounded-t-3xl sm:rounded-3xl shadow-2xl border border-slate-200 max-w-md w-full p-5 sm:p-6 pb-safe space-y-3 text-xs">
           <h3 class="text-base font-bold text-slate-900">+ Đăng ký lịch công tác tuần</h3>
@@ -3671,6 +4077,7 @@
     }
 
     function saveScheduleItem() {
+      if (!guardAction('edit_own_schedule')) return;
       const text = document.getElementById('sc-text').value.trim();
       if (!text) return;
       SCHEDULE.push({ id: 's' + Date.now(), userId: getCurrentUser().id, day: parseInt(document.getElementById('sc-day').value, 10), slot: document.getElementById('sc-slot').value, type: document.getElementById('sc-type').value, text, isNew: scheduleApproved });
